@@ -493,14 +493,34 @@
       stPill.textContent = !att ? "לא נענתה" : att.lastCorrect ? "נענתה נכון" : "טעות";
       meta.appendChild(stPill);
 
+      const highlightTerms = terms.filter((t) => t.length >= 2);
+      const setHighlightedText = (el, rawText) => {
+        const safeText = rawText || "";
+        if (!highlightTerms.length) {
+          setMedicalText(el, safeText);
+          return;
+        }
+        const escaped = highlightTerms
+          .map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+          .sort((a, b) => b.length - a.length);
+        const rx = new RegExp(`(${escaped.join("|")})`, "gi");
+        const htmlSafe = safeText
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(rx, '<mark class="search-mark">$1</mark>');
+        el.innerHTML = htmlSafe;
+        applyBidiIsolation(el);
+      };
+
       const title = document.createElement("div");
       title.className = "search-hit-title medical-text";
-      setMedicalText(title, item.topic || item._stemPlain.slice(0, 90));
+      setHighlightedText(title, item.topic || item._stemPlain.slice(0, 90));
 
       const snippet = document.createElement("div");
       snippet.className = "search-hit-snippet medical-text";
-      const preview = item._stemPlain.length > 150 ? item._stemPlain.slice(0, 150) + "…" : item._stemPlain;
-      setMedicalText(snippet, preview);
+      const preview = item._stemPlain.length > 165 ? item._stemPlain.slice(0, 165) + "…" : item._stemPlain;
+      setHighlightedText(snippet, preview);
 
       btn.appendChild(meta);
       btn.appendChild(title);
