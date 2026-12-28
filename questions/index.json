@@ -55,6 +55,14 @@
       "file": "sleisenger-hdv-hev.json",
       "count": 10,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-neurogastro-motility",
+      "title": "נוירוגסטרואנטרולוגיה ותנועתיות — שלייזינגר (מהדורה 12, 20 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-neurogastro-motility.json",
+      "count": 20,
+      "kind": "practice"
     }
   ]
 }
