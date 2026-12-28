@@ -118,7 +118,7 @@
     {
       "id": "ngm-05",
       "n": 5,
-      "category": "stomach",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "אפידמיולוגיה ואבחון גסטרופרזיס — סינטיגרפיה של 4 שעות ונתוני Olmsted County",
@@ -146,7 +146,7 @@
     {
       "id": "ngm-06",
       "n": 6,
-      "category": "stomach",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "חפיפה בין דיספפסיה תפקודית (FD) לגסטרופרזיס ופינוי קיבה מהיר",
@@ -174,7 +174,7 @@
     {
       "id": "ngm-07",
       "n": 7,
-      "category": "stomach",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "טיפולים מתקדמים בגסטרופרזיס עמידה — GES, הזרקת בוטולינום ו-G-POEM",
@@ -202,7 +202,7 @@
     {
       "id": "ngm-08",
       "n": 8,
-      "category": "stomach",
+      "category": "small_bowel_nutrition",
       "difficulty": "medium",
       "lang": "he",
       "topic": "תסמונת הצפה (Dumping Syndrome) מוקדמת מול מאוחרת — מנגנון וטיפול",
@@ -230,7 +230,7 @@
     {
       "id": "ngm-09",
       "n": 9,
-      "category": "stomach",
+      "category": "small_bowel_nutrition",
       "difficulty": "medium",
       "lang": "he",
       "topic": "פרמקולוגיה פרוקינטית ואנטי-אמטית — Domperidone, Erythromycin ו-Metoclopramide",
@@ -258,7 +258,7 @@
     {
       "id": "ngm-10",
       "n": 10,
-      "category": "small-bowel",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "ארגון ותפקוד מערכת העצבים האנטרית (ENS) — מקלעות וכאב ויסצרלי",
@@ -286,7 +286,7 @@
     {
       "id": "ngm-11",
       "n": 11,
-      "category": "colon",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "פיזיולוגיית הקולון והרקטום — HAPCs, רפלקס הדגימה והיענות הרקטום",
@@ -314,7 +314,7 @@
     {
       "id": "ngm-12",
       "n": 12,
-      "category": "colon",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "אבחון הפרעות התרוקנות (Dyssynergic Defecation) — מנומטריה, בלון ותזמון Transit",
@@ -342,7 +342,7 @@
     {
       "id": "ngm-13",
       "n": 13,
-      "category": "colon",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "פרמקותרפיה מתקדמת לעצירות כרונית ו-IBS-C — מנגנוני פעולה והתוויות",
@@ -370,7 +370,7 @@
     {
       "id": "ngm-14",
       "n": 14,
-      "category": "colon",
+      "category": "small_bowel_nutrition",
       "difficulty": "medium",
       "lang": "he",
       "topic": "אנטגוניסטים פריפריים לאופיואידים (PAMORAs) — OIC מול אילאוס פוסט-ניתוחי",
@@ -398,7 +398,7 @@
     {
       "id": "ngm-15",
       "n": 15,
-      "category": "colon",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "תסמונת המעי הרגיז (IBS) — דיאטת Low-FODMAP וטיפולים לא-תרופתיים",
@@ -426,7 +426,7 @@
     {
       "id": "ngm-16",
       "n": 16,
-      "category": "colon",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "טיפול תרופתי ב-IBS-D — Eluxadoline, Alosetron וקושרני מלחי מרה",
@@ -454,7 +454,7 @@
     {
       "id": "ngm-17",
       "n": 17,
-      "category": "colon",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "אבחון הדמייתי ונוירופיזיולוגי של אי-שליטה בצואה — Endosonography, MRI ו-TAMS",
@@ -482,7 +482,7 @@
     {
       "id": "ngm-18",
       "n": 18,
-      "category": "colon",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "טיפול מדורג באי-שליטה בצואה ובפגיעות חוט שדרה (SNS מול PTNS ורמת הפגיעה)",
@@ -510,7 +510,7 @@
     {
       "id": "ngm-19",
       "n": 19,
-      "category": "colon",
+      "category": "small_bowel_nutrition",
       "difficulty": "hard",
       "lang": "he",
       "topic": "פסאודו-אובסטרוקציה חדה של הקולון (Ogilvie / ACPO) — טיפול ב-Neostigmine",
@@ -538,7 +538,7 @@
     {
       "id": "ngm-20",
       "n": 20,
-      "category": "stomach",
+      "category": "small_bowel_nutrition",
       "difficulty": "medium",
       "lang": "he",
       "topic": "תנועתיות אבדומינו-תורקלית — ביופידבק בנפיחות בטנית ובתסמונת העלאת גירה (Rumination)",
