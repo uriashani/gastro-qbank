@@ -1,11 +1,10 @@
 /* ==========================================================================
    Gastroenterology & Hepatology Phase A Question Bank — Service Worker
-   Stage (c): Full offline support (app shell, question sets, images, fonts)
-   + "New version available" update flow.
-   Bump APP_VERSION whenever you deploy updated app files.
+   Stage (d) v1.4.2: Network-First for App Shell & JSON (always fresh online,
+   instant offline fallback) + Cache-First for images & fonts.
    ========================================================================== */
 
-const APP_VERSION = "1.4.1";
+const APP_VERSION = "1.4.2";
 const SHELL_CACHE = `gastro-qbank-shell-v${APP_VERSION}`;
 const DATA_CACHE = "gastro-qbank-data-v1";
 const MEDIA_CACHE = "gastro-qbank-media-v1";
@@ -25,7 +24,8 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(SHELL_CACHE).then((cache) => cache.addAll(SHELL_ASSETS))
   );
-  // Wait for user to click "עדכן עכשיו" (SKIP_WAITING) when replacing an active SW
+  // Activate immediately so bug fixes and new versions never get stuck in old cache
+  self.skipWaiting();
 });
 
 /* -------------------- Activate: Clean Old Shell Caches -------------------- */
@@ -56,7 +56,6 @@ self.addEventListener("message", (event) => {
     return;
   }
 
-  // Proactively cache question images discovered after first load
   if (msg.type === "CACHE_URLS" && Array.isArray(msg.urls) && msg.urls.length > 0) {
     event.waitUntil(
       caches.open(MEDIA_CACHE).then(async (cache) => {
@@ -69,7 +68,7 @@ self.addEventListener("message", (event) => {
               if (resp && resp.ok) await cache.put(req, resp.clone());
             }
           } catch {
-            // Ignore unreachable optional assets without breaking offline cache
+            // Ignore unreachable optional assets
           }
         }
       })
@@ -129,26 +128,24 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // 3. Same-origin App Shell & Navigation: Cache-first with offline fallback to index.html
+  // 3. Same-origin App Shell & Navigation: Network-first with offline cache fallback
   if (url.origin === self.location.origin) {
     event.respondWith(
-      caches.match(request).then((cached) => {
-        if (cached) return cached;
-        return fetch(request)
-          .then((resp) => {
-            if (resp && resp.ok) {
-              const copy = resp.clone();
-              caches.open(SHELL_CACHE).then((cache) => cache.put(request, copy));
-            }
-            return resp;
-          })
-          .catch(() => {
-            if (request.mode === "navigate") {
-              return caches.match("./index.html");
-            }
+      fetch(request)
+        .then((resp) => {
+          if (resp && resp.ok) {
+            const copy = resp.clone();
+            caches.open(SHELL_CACHE).then((cache) => cache.put(request, copy));
+          }
+          return resp;
+        })
+        .catch(() =>
+          caches.match(request).then((cached) => {
+            if (cached) return cached;
+            if (request.mode === "navigate") return caches.match("./index.html");
             return Response.error();
-          });
-      })
+          })
+        )
     );
   }
 });

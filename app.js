@@ -2133,11 +2133,12 @@
 
     if (!("serviceWorker" in navigator)) return;
 
-    let refreshing = false;
+    let hadController = Boolean(navigator.serviceWorker.controller);
     navigator.serviceWorker.addEventListener("controllerchange", () => {
-      if (refreshing) return;
-      refreshing = true;
-      window.location.reload();
+      if (hadController) {
+        showUpdateBanner(null);
+      }
+      hadController = true;
     });
 
     navigator.serviceWorker
@@ -2411,7 +2412,8 @@
       });
     });
 
-    document.getElementById("btn-pencil-undo").addEventListener("click", () => {
+    const undoBtn = document.getElementById("btn-pencil-undo");
+    if (undoBtn) undoBtn.addEventListener("click", () => {
       const ann = getSessionAnnotations();
       if (!ann || !session) return;
       const qId = session.items[session.index].q.id;
@@ -2429,7 +2431,8 @@
       }
     });
 
-    document.getElementById("btn-pencil-clear").addEventListener("click", () => {
+    const clearBtn = document.getElementById("btn-pencil-clear");
+    if (clearBtn) clearBtn.addEventListener("click", () => {
       const ann = getSessionAnnotations();
       if (!ann || !session) return;
       const qId = session.items[session.index].q.id;
