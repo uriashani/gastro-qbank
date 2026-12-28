@@ -1,0 +1,37 @@
+{
+  "title": "שם הסט (לדוגמה: כבד — סט 1)",
+  "date": "2026-12-27",
+  "kind": "practice",
+  "questions": [
+    {
+      "id": "unique-question-id-01",
+      "n": 1,
+      "category": "liver",
+      "difficulty": "medium",
+      "lang": "he",
+      "topic": "נושא השאלה",
+      "stem": "<p>נוסח השאלה ב-HTML. ניתן לכלול טבלאות (&lt;table&gt;) או תמונות (&lt;img src=\"images/example.jpg\" alt=\"תיאור\"&gt;).</p>",
+      "options": [
+        "אפשרות א",
+        "אפשרות ב",
+        "אפשרות ג",
+        "אפשרות ד",
+        "אפשרות ה"
+      ],
+      "answer": 0,
+      "explanation": "<p>הסבר מלא לאחר המענה (תומך ב-HTML).</p>",
+      "why": [
+        "",
+        "מדוע אפשרות ב שגויה.",
+        "מדוע אפשרות ג שגויה.",
+        "מדוע אפשרות ד שגויה.",
+        "מדוע אפשרות ה שגויה."
+      ],
+      "takeaway": "משפט מפתח מסכם אחד לאחר המענה.",
+      "gist": "משפט מפתח קצר אחד למסך התוצאות.",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter XX",
+      "efig": [],
+      "vis": []
+    }
+  ]
+}
