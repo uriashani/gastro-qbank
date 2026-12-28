@@ -15,6 +15,14 @@
       "file": "sleisenger-mixed-01.json",
       "count": 30,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-mixed-02",
+      "title": "סט מעורב 02 — שלייזינגר (מהדורה 12, 30 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-mixed-02.json",
+      "count": 30,
+      "kind": "practice"
     }
   ]
 }
