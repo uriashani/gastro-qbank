@@ -34,6 +34,10 @@
             <span>סיכום יומי</span>
             <span id="daily-badge" class="badge-count" hidden>0</span>
           </button>
+          <button id="btn-sync" class="icon-btn" type="button" title="סנכרון אופציונלי בין מכשירים (Supabase)" aria-label="סנכרון בין מכשירים">
+            <span id="sync-dot" class="sync-dot" aria-hidden="true"></span>
+            <span>סנכרון</span>
+          </button>
           <button id="btn-export" class="icon-btn" type="button" title="גיבוי התקדמות לקובץ" aria-label="גיבוי התקדמות">
             <span>גיבוי</span>
           </button>
@@ -491,6 +495,53 @@
         </div>
         <p class="muted-text">הקבצים או השאלות הבאים לא נטענו עקב שגיאת מבנה. שאר המאגר ממשיך לעבוד כרגיל:</p>
         <ul id="errors-list" class="errors-list"></ul>
+      </div>
+    </div>
+
+    <!-- Optional Supabase Multi-Device Sync Modal (Stage e) -->
+    <div id="sync-modal" class="modal" hidden role="dialog" aria-modal="true" aria-label="סנכרון בין מכשירים">
+      <div class="modal-backdrop" data-close-modal="sync-modal"></div>
+      <div class="modal-card card">
+        <div class="card-header">
+          <h3>סנכרון בין מכשירים (אופציונלי — Supabase)</h3>
+          <button class="btn btn-sm btn-ghost" type="button" data-close-modal="sync-modal">✕</button>
+        </div>
+        <p class="muted-text">האפליקציה עובדת באופן מלא גם ללא סנכרון. אם ברצונך לסנכרן התקדמות בין אייפד, אייפון ומקבוק, הזן כאן את פרטי פרויקט ה-Supabase החינמי שלך (נשמר בדפדפן שלך בלבד — לעולם לא בקוד האתר).</p>
+
+        <div id="sync-status-box" class="sync-status-box">לא מחובר — ההתקדמות נשמרת מקומית בדפדפן זה.</div>
+
+        <!-- Logged-out form -->
+        <div id="sync-auth-form" class="sync-form">
+          <div class="sync-field">
+            <label for="sync-url">כתובת פרויקט Supabase (Project URL)</label>
+            <input id="sync-url" class="sync-input" type="url" dir="ltr" placeholder="https://xxxxx.supabase.co" autocomplete="off" />
+          </div>
+          <div class="sync-field">
+            <label for="sync-anon-key">מפתח ציבורי (Publishable / anon key)</label>
+            <input id="sync-anon-key" class="sync-input" type="text" dir="ltr" placeholder="eyJhbGciOi..." autocomplete="off" />
+          </div>
+          <div class="sync-field">
+            <label for="sync-email">כתובת אימייל</label>
+            <input id="sync-email" class="sync-input" type="email" dir="ltr" placeholder="doctor@example.com" autocomplete="email" />
+          </div>
+          <div class="sync-field">
+            <label for="sync-password">סיסמה (לפחות 6 תווים)</label>
+            <input id="sync-password" class="sync-input" type="password" dir="ltr" placeholder="••••••••" autocomplete="current-password" />
+          </div>
+          <div class="sync-actions-row">
+            <button id="btn-sync-signin" class="btn btn-primary" type="button">התחברות</button>
+            <button id="btn-sync-signup" class="btn btn-outline" type="button">הרשמה חדשה</button>
+          </div>
+        </div>
+
+        <!-- Logged-in controls -->
+        <div id="sync-connected-panel" class="sync-form" hidden>
+          <div class="sync-actions-row">
+            <button id="btn-sync-now" class="btn btn-primary" type="button">סנכרן עכשיו</button>
+            <button id="btn-sync-signout" class="btn btn-outline" type="button">התנתק</button>
+            <button id="btn-sync-clear-config" class="btn btn-ghost btn-sm" type="button">נקה הגדרות שרת</button>
+          </div>
+        </div>
       </div>
     </div>
 

@@ -1,10 +1,10 @@
 /* ==========================================================================
    Gastroenterology & Hepatology Phase A Question Bank — Service Worker
-   Stage (d) v1.4.2: Network-First for App Shell & JSON (always fresh online,
+   Stage (e) v1.5.0: Network-First for App Shell & JSON (always fresh online,
    instant offline fallback) + Cache-First for images & fonts.
    ========================================================================== */
 
-const APP_VERSION = "1.4.2";
+const APP_VERSION = "1.5.0";
 const SHELL_CACHE = `gastro-qbank-shell-v${APP_VERSION}`;
 const DATA_CACHE = "gastro-qbank-data-v1";
 const MEDIA_CACHE = "gastro-qbank-media-v1";

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Gastroenterology & Hepatology Phase A Question Bank — Stage (d)
+   Gastroenterology & Hepatology Phase A Question Bank — Stage (e)
    Plain JavaScript (ES2020+), zero dependencies, zero build step
    Includes: Core QBank, Bilingual Search, Category Progress, Recent Tests
    with Review, Resume Unfinished Test Banner, and Daily Mistakes Summary.
@@ -72,6 +72,7 @@
   function saveUserState() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(userState));
+      scheduleCloudSync();
     } catch {
       showToast("לא ניתן לשמור בדפדפן (אחסון מלא או מצב פרטי). מומלץ לבצע גיבוי לקובץ.");
     }
@@ -2057,6 +2058,7 @@
       } else if (e.key === "Escape") {
         document.getElementById("lightbox").hidden = true;
         document.getElementById("errors-modal").hidden = true;
+        document.getElementById("sync-modal").hidden = true;
       }
     });
   }
@@ -2449,12 +2451,309 @@
     });
   }
 
+  /* -------------------- Optional Supabase Multi-Device Sync (Stage e) -------------------- */
+  const SYNC_STORAGE_KEY = "gastro_qbank_sync_v1";
+  let syncConfig = loadSyncConfig();
+  let syncDebounceTimer = null;
+  let isSyncing = false;
+
+  function loadSyncConfig() {
+    try {
+      const raw = localStorage.getItem(SYNC_STORAGE_KEY);
+      if (!raw) return { url: "", anonKey: "", accessToken: "", refreshToken: "", userId: "", email: "", lastSyncAt: "" };
+      return Object.assign({ url: "", anonKey: "", accessToken: "", refreshToken: "", userId: "", email: "", lastSyncAt: "" }, JSON.parse(raw));
+    } catch {
+      return { url: "", anonKey: "", accessToken: "", refreshToken: "", userId: "", email: "", lastSyncAt: "" };
+    }
+  }
+
+  function saveSyncConfig() {
+    try {
+      localStorage.setItem(SYNC_STORAGE_KEY, JSON.stringify(syncConfig));
+    } catch {
+      // Ignore storage failure
+    }
+  }
+
+  function isSyncLoggedIn() {
+    return Boolean(syncConfig.url && syncConfig.anonKey && syncConfig.accessToken && syncConfig.userId);
+  }
+
+  function setSyncStatus(msg, tone = "") {
+    const box = document.getElementById("sync-status-box");
+    if (!box) return;
+    box.className = "sync-status-box" + (tone ? ` ${tone}` : "");
+    box.textContent = msg;
+  }
+
+  function updateSyncUI() {
+    const dot = document.getElementById("sync-dot");
+    const authForm = document.getElementById("sync-auth-form");
+    const connPanel = document.getElementById("sync-connected-panel");
+    const connected = isSyncLoggedIn();
+
+    if (dot) dot.classList.toggle("connected", connected);
+    if (authForm) authForm.hidden = connected;
+    if (connPanel) connPanel.hidden = !connected;
+
+    if (connected) {
+      const last = syncConfig.lastSyncAt ? ` · סנכרון אחרון: ${formatHebrewDateTime(syncConfig.lastSyncAt)}` : "";
+      setSyncStatus(`מחובר בתור ${syncConfig.email || "משתמש"}${last}`, "ok");
+    } else {
+      const urlEl = document.getElementById("sync-url");
+      const keyEl = document.getElementById("sync-anon-key");
+      const emailEl = document.getElementById("sync-email");
+      if (urlEl && syncConfig.url && !urlEl.value) urlEl.value = syncConfig.url;
+      if (keyEl && syncConfig.anonKey && !keyEl.value) keyEl.value = syncConfig.anonKey;
+      if (emailEl && syncConfig.email && !emailEl.value) emailEl.value = syncConfig.email;
+      setSyncStatus("לא מחובר — ההתקדמות נשמרת מקומית בדפדפן זה.");
+    }
+  }
+
+  function mergeUserStates(localSt, remoteSt) {
+    if (!remoteSt || typeof remoteSt !== "object") return localSt;
+    const merged = Object.assign(defaultUserState(), localSt);
+
+    // 1. Attempts: keep newest lastAttemptAt per question
+    const mergedAttempts = Object.assign({}, remoteSt.attempts || {});
+    Object.entries(localSt.attempts || {}).forEach(([qId, locAtt]) => {
+      const remAtt = mergedAttempts[qId];
+      if (!remAtt) {
+        mergedAttempts[qId] = locAtt;
+      } else {
+        const locTime = Date.parse(locAtt.lastAttemptAt || 0) || 0;
+        const remTime = Date.parse(remAtt.lastAttemptAt || 0) || 0;
+        mergedAttempts[qId] = locTime >= remTime ? locAtt : remAtt;
+      }
+    });
+    merged.attempts = mergedAttempts;
+
+    // 2. Flagged: union
+    merged.flagged = Array.from(new Set([...(remoteSt.flagged || []), ...(localSt.flagged || [])]));
+
+    // 3. Daily maps: union per date
+    ["dailyNew", "dailyMistakes"].forEach((field) => {
+      const out = Object.assign({}, remoteSt[field] || {});
+      Object.entries(localSt[field] || {}).forEach(([day, arr]) => {
+        out[day] = Array.from(new Set([...(out[day] || []), ...(Array.isArray(arr) ? arr : [])]));
+      });
+      merged[field] = out;
+    });
+
+    // 4. Recent tests: deduplicate by id, newest first, cap 30
+    const byId = new Map();
+    [...(remoteSt.tests || []), ...(localSt.tests || [])].forEach((t) => {
+      if (t && t.id) byId.set(t.id, t);
+    });
+    merged.tests = Array.from(byId.values())
+      .sort((a, b) => (Date.parse(b.date || 0) || 0) - (Date.parse(a.date || 0) || 0))
+      .slice(0, 30);
+
+    // Keep local theme & local activeSession
+    merged.theme = localSt.theme || remoteSt.theme || "light";
+    merged.activeSession = localSt.activeSession || remoteSt.activeSession || null;
+    return merged;
+  }
+
+  async function refreshSupabaseToken() {
+    if (!syncConfig.url || !syncConfig.anonKey || !syncConfig.refreshToken) return false;
+    const resp = await fetch(`${syncConfig.url}/auth/v1/token?grant_type=refresh_token`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        apikey: syncConfig.anonKey
+      },
+      body: JSON.stringify({ refresh_token: syncConfig.refreshToken })
+    });
+    if (!resp.ok) return false;
+    const data = await resp.json();
+    if (!data.access_token) return false;
+    syncConfig.accessToken = data.access_token;
+    if (data.refresh_token) syncConfig.refreshToken = data.refresh_token;
+    if (data.user && data.user.id) syncConfig.userId = data.user.id;
+    saveSyncConfig();
+    return true;
+  }
+
+  async function syncWithSupabase(silent = false) {
+    if (!isSyncLoggedIn() || isSyncing) return;
+    if (navigator.onLine === false) {
+      if (!silent) setSyncStatus("אין חיבור לאינטרנט — הסנכרון יתבצע אוטומטית כשתחזור לרשת.", "err");
+      return;
+    }
+
+    isSyncing = true;
+    if (!silent) setSyncStatus("מסנכרן...");
+
+    const doRequest = async (method, path, body) => {
+      const headers = {
+        apikey: syncConfig.anonKey,
+        Authorization: `Bearer ${syncConfig.accessToken}`,
+        "Content-Type": "application/json"
+      };
+      if (method === "POST") headers.Prefer = "resolution=merge-duplicates";
+      return fetch(`${syncConfig.url}${path}`, {
+        method,
+        headers,
+        body: body ? JSON.stringify(body) : undefined
+      });
+    };
+
+    try {
+      let getResp = await doRequest("GET", `/rest/v1/user_progress?user_id=eq.${encodeURIComponent(syncConfig.userId)}&select=state,updated_at`);
+      if (getResp.status === 401) {
+        const refreshed = await refreshSupabaseToken();
+        if (!refreshed) throw new Error("פג תוקף ההתחברות — יש להתחבר מחדש.");
+        getResp = await doRequest("GET", `/rest/v1/user_progress?user_id=eq.${encodeURIComponent(syncConfig.userId)}&select=state,updated_at`);
+      }
+      if (!getResp.ok) throw new Error(`שגיאת קריאה מהשרת (${getResp.status})`);
+
+      const rows = await getResp.json();
+      const remoteState = Array.isArray(rows) && rows[0] ? rows[0].state : null;
+      const merged = mergeUserStates(userState, remoteState);
+
+      // Save merged state locally without re-triggering sync loop
+      userState = merged;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(userState));
+
+      const putResp = await doRequest("POST", "/rest/v1/user_progress", {
+        user_id: syncConfig.userId,
+        state: merged,
+        updated_at: new Date().toISOString()
+      });
+      if (!putResp.ok) throw new Error(`שגיאת שמירה לשרת (${putResp.status})`);
+
+      syncConfig.lastSyncAt = new Date().toISOString();
+      saveSyncConfig();
+      updateSyncUI();
+      if (!document.getElementById("view-home").hidden) renderHome();
+      if (!silent) showToast("הסנכרון הושלם בהצלחה.");
+    } catch (err) {
+      if (!silent) setSyncStatus(`שגיאת סנכרון: ${err.message}`, "err");
+    } finally {
+      isSyncing = false;
+    }
+  }
+
+  function scheduleCloudSync() {
+    if (!isSyncLoggedIn()) return;
+    clearTimeout(syncDebounceTimer);
+    syncDebounceTimer = setTimeout(() => {
+      syncWithSupabase(true);
+    }, 2000);
+  }
+
+  async function handleSupabaseAuth(mode) {
+    const url = (document.getElementById("sync-url").value || "").trim().replace(/\/+$/, "");
+    const anonKey = (document.getElementById("sync-anon-key").value || "").trim();
+    const email = (document.getElementById("sync-email").value || "").trim();
+    const password = document.getElementById("sync-password").value || "";
+
+    if (!url.startsWith("https://") || !anonKey || !email || password.length < 6) {
+      setSyncStatus("יש להזין כתובת Supabase תקינה (https://...), מפתח ציבורי, אימייל וסיסמה בת 6 תווים לפחות.", "err");
+      return;
+    }
+
+    setSyncStatus(mode === "signup" ? "יוצר חשבון..." : "מתחבר...");
+    const endpoint = mode === "signup" ? "/auth/v1/signup" : "/auth/v1/token?grant_type=password";
+
+    try {
+      const resp = await fetch(`${url}${endpoint}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", apikey: anonKey },
+        body: JSON.stringify({ email, password })
+      });
+      const data = await resp.json();
+      if (!resp.ok) {
+        throw new Error(data.error_description || data.msg || data.message || `HTTP ${resp.status}`);
+      }
+
+      if (mode === "signup" && !data.access_token) {
+        syncConfig.url = url;
+        syncConfig.anonKey = anonKey;
+        syncConfig.email = email;
+        saveSyncConfig();
+        setSyncStatus("נשלח אימייל אימות — אשר אותו בתיבת הדואר ולאחר מכן לחץ על התחברות.", "ok");
+        return;
+      }
+
+      syncConfig = {
+        url,
+        anonKey,
+        accessToken: data.access_token || "",
+        refreshToken: data.refresh_token || "",
+        userId: (data.user && data.user.id) || "",
+        email: (data.user && data.user.email) || email,
+        lastSyncAt: ""
+      };
+      saveSyncConfig();
+      document.getElementById("sync-password").value = "";
+      updateSyncUI();
+      await syncWithSupabase(false);
+    } catch (err) {
+      setSyncStatus(`שגיאה: ${err.message}`, "err");
+    }
+  }
+
+  function initOptionalSync() {
+    updateSyncUI();
+
+    const btnSync = document.getElementById("btn-sync");
+    if (btnSync) {
+      btnSync.addEventListener("click", () => {
+        updateSyncUI();
+        document.getElementById("sync-modal").hidden = false;
+      });
+    }
+
+    const btnSignIn = document.getElementById("btn-sync-signin");
+    const btnSignUp = document.getElementById("btn-sync-signup");
+    const btnSyncNow = document.getElementById("btn-sync-now");
+    const btnSignOut = document.getElementById("btn-sync-signout");
+    const btnClearCfg = document.getElementById("btn-sync-clear-config");
+
+    if (btnSignIn) btnSignIn.addEventListener("click", () => handleSupabaseAuth("signin"));
+    if (btnSignUp) btnSignUp.addEventListener("click", () => handleSupabaseAuth("signup"));
+    if (btnSyncNow) btnSyncNow.addEventListener("click", () => syncWithSupabase(false));
+    if (btnSignOut) {
+      btnSignOut.addEventListener("click", () => {
+        syncConfig.accessToken = "";
+        syncConfig.refreshToken = "";
+        syncConfig.userId = "";
+        saveSyncConfig();
+        updateSyncUI();
+        showToast("התנתקת מהסנכרון. הנתונים המקומיים נשמרו.");
+      });
+    }
+    if (btnClearCfg) {
+      btnClearCfg.addEventListener("click", () => {
+        syncConfig = { url: "", anonKey: "", accessToken: "", refreshToken: "", userId: "", email: "", lastSyncAt: "" };
+        saveSyncConfig();
+        ["sync-url", "sync-anon-key", "sync-email", "sync-password"].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.value = "";
+        });
+        updateSyncUI();
+        showToast("הגדרות השרת נמחקו.");
+      });
+    }
+
+    window.addEventListener("online", () => {
+      if (isSyncLoggedIn()) syncWithSupabase(true);
+    });
+
+    if (isSyncLoggedIn()) {
+      syncWithSupabase(true);
+    }
+  }
+
   /* -------------------- Init -------------------- */
   document.addEventListener("DOMContentLoaded", () => {
     applyTheme(userState.theme || "light");
     bindEvents();
     initPencilAnnotations();
     initPWA();
+    initOptionalSync();
     loadQuestionBank();
   });
 })();
