@@ -1342,3 +1342,411 @@ bdi[dir="ltr"] {
   font-size: 0.92rem;
   box-shadow: var(--shadow);
 }
+
+/* ==========================================================================
+   Stage (b): Resume Banner, Search, Category Progress, Recent Tests, Daily Summary
+   ========================================================================== */
+
+.icon-btn-daily {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.badge-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 99px;
+  background: var(--wrong);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Resume Unfinished Test Banner */
+.resume-banner {
+  margin-bottom: 1.15rem;
+  border-right: 4px solid var(--primary);
+  background: var(--primary-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+}
+
+.resume-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.25rem;
+}
+
+.resume-info p {
+  margin: 0;
+  font-size: 0.93rem;
+}
+
+.resume-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Search Card */
+.search-card {
+  margin-bottom: 1.15rem;
+}
+
+.search-input-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.search-input {
+  flex: 1;
+  min-height: 46px;
+  padding: 0.65rem 0.95rem;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-alt);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: var(--surface);
+}
+
+.search-results-wrap {
+  margin-top: 0.9rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border);
+}
+
+.search-actions-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 0.85rem;
+}
+
+.search-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.search-hit {
+  width: 100%;
+  text-align: right;
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-height: 44px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.search-hit:hover {
+  border-color: var(--primary);
+  background: var(--surface);
+}
+
+.search-hit-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+}
+
+.search-hit-title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.96rem;
+}
+
+.search-hit-snippet {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.status-pill-ok {
+  background: var(--correct-soft);
+  color: var(--correct);
+}
+
+.status-pill-bad {
+  background: var(--wrong-soft);
+  color: var(--wrong);
+}
+
+.status-pill-new {
+  background: var(--surface);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+/* Progress Table by Category */
+.stats-card,
+.recent-tests-card {
+  margin-top: 1.15rem;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.progress-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+
+.progress-table th,
+.progress-table td {
+  padding: 0.7rem 0.65rem;
+  border-bottom: 1px solid var(--border);
+  text-align: right;
+  vertical-align: middle;
+}
+
+.progress-table th {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.progress-table tr:last-child td {
+  border-bottom: none;
+}
+
+.cat-pct-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 125px;
+}
+
+.cat-mini-bar {
+  flex: 1;
+  height: 7px;
+  background: var(--surface-alt);
+  border-radius: 99px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.cat-mini-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 99px;
+}
+
+.cat-actions-cell {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.mistakes-num-bad {
+  color: var(--wrong);
+  font-weight: 700;
+}
+
+/* Recent Tests List */
+.recent-tests-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.recent-test-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+
+.recent-test-main {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.recent-score-pill {
+  min-width: 58px;
+  text-align: center;
+  padding: 0.35rem 0.6rem;
+  border-radius: 8px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.96rem;
+}
+
+.recent-score-pill.good {
+  background: var(--correct-soft);
+  color: var(--correct);
+}
+
+.recent-score-pill.mid {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.recent-score-pill.low {
+  background: var(--wrong-soft);
+  color: var(--wrong);
+}
+
+.recent-test-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.recent-test-meta strong {
+  font-family: var(--font-heading);
+  font-size: 0.96rem;
+}
+
+.recent-test-meta small {
+  color: var(--text-muted);
+  font-size: 0.84rem;
+}
+
+.recent-test-actions {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+/* Daily Summary View */
+.daily-hero {
+  margin-bottom: 1.15rem;
+}
+
+.daily-hero-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.daily-hero h2 {
+  margin: 0 0 0.25rem;
+}
+
+.daily-hero p {
+  margin: 0;
+}
+
+.daily-hero-actions {
+  display: flex;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.daily-mistakes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.daily-mistake-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  border-right: 4px solid var(--wrong);
+}
+
+.daily-mistake-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.daily-mistake-badges {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.daily-mistake-stem {
+  margin: 0;
+  font-size: 0.97rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.daily-answer-box {
+  padding: 0.7rem 0.9rem;
+  border-radius: 10px;
+  background: var(--correct-soft);
+  border: 1px solid var(--correct);
+  font-size: 0.96rem;
+}
+
+.daily-answer-box strong {
+  color: var(--correct);
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.86rem;
+}
+
+.daily-takeaway-box {
+  padding: 0.7rem 0.9rem;
+  border-radius: 10px;
+  background: var(--primary-soft);
+  border: 1px solid var(--primary);
+  font-size: 0.95rem;
+}
+
+.daily-takeaway-box strong {
+  color: var(--primary);
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.86rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 1.6rem 1rem;
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}

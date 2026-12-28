@@ -23,6 +23,10 @@
         </button>
 
         <div class="header-actions">
+          <button id="btn-daily-summary" class="icon-btn icon-btn-daily" type="button" title="סיכום טעויות היום" aria-label="סיכום יומי">
+            <span>סיכום יומי</span>
+            <span id="daily-badge" class="badge-count" hidden>0</span>
+          </button>
           <button id="btn-export" class="icon-btn" type="button" title="גיבוי התקדמות לקובץ" aria-label="גיבוי התקדמות">
             <span>גיבוי</span>
           </button>
@@ -62,6 +66,21 @@
     <main class="main-container">
       <!-- ==================== HOME VIEW ==================== -->
       <section id="view-home" class="view">
+        <!-- Resume Unfinished Test Banner -->
+        <div id="resume-banner" class="card resume-banner" hidden>
+          <div class="resume-info">
+            <div class="resume-title-row">
+              <span class="pill pill-teal" id="resume-mode-pill">תרגול</span>
+              <strong>יש לך מבחן פתוח שלא הושלם</strong>
+            </div>
+            <p id="resume-meta" class="muted-text"></p>
+          </div>
+          <div class="resume-actions">
+            <button id="btn-resume-session" class="btn btn-primary" type="button">המשך מבחן</button>
+            <button id="btn-discard-session" class="btn btn-ghost btn-sm" type="button">מחק מבחן פתוח</button>
+          </div>
+        </div>
+
         <!-- KPI Tiles -->
         <div class="tiles-grid" aria-label="סיכום התקדמות">
           <div class="tile card">
@@ -79,6 +98,32 @@
           <div class="tile card">
             <span class="tile-label">שאלות חדשות היום</span>
             <strong id="tile-today" class="tile-value">0</strong>
+          </div>
+        </div>
+
+        <!-- Bilingual Search Card -->
+        <div class="card search-card">
+          <div class="card-header">
+            <h2>חיפוש במאגר השאלות</h2>
+            <span id="search-count-pill" class="pill pill-muted" hidden>0 תוצאות</span>
+          </div>
+          <div class="search-input-row">
+            <input
+              id="input-search"
+              type="search"
+              class="search-input"
+              placeholder="חיפוש בעברית או באנגלית בנוסח, אפשרויות והסבר (לדוגמה: 5-ASA, HVPG, אדנומה, Barrett)..."
+              autocomplete="off"
+            />
+            <button id="btn-clear-search" class="btn btn-ghost btn-sm" type="button" hidden aria-label="נקה חיפוש">✕</button>
+          </div>
+
+          <div id="search-results-wrap" class="search-results-wrap" hidden>
+            <div class="search-actions-bar">
+              <button id="btn-practice-search" class="btn btn-primary btn-sm" type="button">תרגל את התוצאות</button>
+              <button id="btn-sim-search" class="btn btn-outline btn-sm" type="button">סימולציה לתוצאות</button>
+            </div>
+            <div id="search-results-list" class="search-results-list"></div>
           </div>
         </div>
 
@@ -190,6 +235,37 @@
             </button>
           </div>
         </div>
+
+        <!-- Progress Table by Category -->
+        <div class="card stats-card">
+          <div class="card-header">
+            <h2>התקדמות לפי קטגוריה</h2>
+            <button id="btn-toggle-empty-cats" class="link-btn" type="button">הצג את כל 13 הקטגוריות</button>
+          </div>
+          <div class="table-scroll">
+            <table class="progress-table">
+              <thead>
+                <tr>
+                  <th>קטגוריה</th>
+                  <th>נענו / סה״כ</th>
+                  <th>הצלחה (אחרון)</th>
+                  <th>טעויות</th>
+                  <th>פעולה</th>
+                </tr>
+              </thead>
+              <tbody id="cat-progress-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Recent Tests with Review -->
+        <div class="card recent-tests-card">
+          <div class="card-header">
+            <h2>מבחנים ותרגולים אחרונים</h2>
+            <span id="recent-tests-count" class="pill pill-muted">0</span>
+          </div>
+          <div id="recent-tests-list" class="recent-tests-list"></div>
+        </div>
       </section>
 
       <!-- ==================== QUESTION VIEW ==================== -->
@@ -299,6 +375,7 @@
               <div class="results-actions">
                 <button id="btn-review-all" class="btn btn-primary" type="button">סקור את כל השאלות</button>
                 <button id="btn-retry-mistakes" class="btn btn-outline" type="button">תרגל טעויות בלבד</button>
+                <button id="btn-res-daily" class="btn btn-outline" type="button">סיכום טעויות היום</button>
                 <button id="btn-res-home" class="btn btn-ghost" type="button">חזרה למסך הבית</button>
               </div>
             </div>
@@ -322,6 +399,24 @@
           <h3>משפט מפתח לכל שאלה</h3>
           <div id="res-gist-list" class="gist-list"></div>
         </div>
+      </section>
+
+      <!-- ==================== DAILY SUMMARY VIEW ==================== -->
+      <section id="view-daily" class="view" hidden>
+        <div class="card daily-hero">
+          <div class="daily-hero-row">
+            <div>
+              <h2>סיכום יומי — טעויות היום</h2>
+              <p id="daily-subtitle" class="muted-text"></p>
+            </div>
+            <div class="daily-hero-actions">
+              <button id="btn-practice-daily-mistakes" class="btn btn-primary" type="button">תרגל את טעויות היום</button>
+              <button id="btn-daily-home" class="btn btn-ghost" type="button">חזרה למסך הבית</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="daily-mistakes-list" class="daily-mistakes-list"></div>
       </section>
     </main>
 

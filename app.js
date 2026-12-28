@@ -1,6 +1,8 @@
 /* ==========================================================================
-   Gastroenterology & Hepatology Phase A Question Bank — Stage (a)
+   Gastroenterology & Hepatology Phase A Question Bank — Stage (b)
    Plain JavaScript (ES2020+), zero dependencies, zero build step
+   Includes: Core QBank, Bilingual Search, Category Progress, Recent Tests
+   with Review, Resume Unfinished Test Banner, and Daily Mistakes Summary.
    ========================================================================== */
 
 (function () {
@@ -43,13 +45,14 @@
   /* -------------------- Persistent State -------------------- */
   function defaultUserState() {
     return {
-      version: 1,
+      version: 2,
       theme: "light",
-      attempts: {},     // qId -> { lastAnswer, lastCorrect, attemptsCount, correctCount, firstAttemptDate, lastAttemptAt }
-      flagged: [],      // array of qId
-      dailyNew: {},     // YYYY-MM-DD -> [qId, ...]
-      dailyMistakes: {},// YYYY-MM-DD -> [qId, ...]
-      tests: []         // completed tests history
+      attempts: {},       // qId -> { lastAnswer, lastCorrect, attemptsCount, correctCount, firstAttemptDate, lastAttemptAt }
+      flagged: [],        // array of qId
+      dailyNew: {},       // YYYY-MM-DD -> [qId, ...]
+      dailyMistakes: {},  // YYYY-MM-DD -> [qId, ...]
+      tests: [],          // completed tests history (with item snapshots for review)
+      activeSession: null // serialized unfinished session for resume banner
     };
   }
 
@@ -86,7 +89,10 @@
   const setCache = new Map();
   let loadedSets = [];
   let allQuestions = [];
+  let questionById = new Map();
   let validationErrors = [];
+  let showEmptyCategories = false;
+  let currentSearchMatches = [];
 
   const builderState = {
     mode: "practice",
@@ -102,10 +108,11 @@
 
   let session = null; // Active test/review session
   let timerInterval = null;
+  let timerSaveTicks = 0;
 
   /* -------------------- Bidi Isolation (Critical) -------------------- */
-  // Isolates numbers, ranges (2–3), inequalities+units (≥10 mm), drug/chemical tokens (5-ASA),
-  // ratios+units (22/16 mmHg), and Latin abbreviations in mixed Hebrew/English medical text.
+  // Isolates drug/chemical tokens (5-ASA), numbers, ranges (2–3), inequalities+units (≥10 mm),
+  // and ratios+units (22/16 mmHg) in mixed Hebrew/English medical text.
   const BIDI_TOKEN_RE =
     /(?:\b\d+-[A-Za-z][A-Za-z0-9-]*\b|\b[A-Za-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)+\b|(?:[≤≥<>±~]\s*)?\d+(?:[.,]\d+)?(?:\s*[\/–—-]\s*\d+(?:[.,]\d+)?)*(?:\s*[%×]|\s*(?:mmHg|mm\s*Hg|mL\/kg\/h|mL\/kg|mg\/dL|mg\/L|mg\/kg|g\/day|g\/d|ng\/mL|IU\/L|U\/L|mEq\/L|mmol\/L|\/µL|\/uL|kPa|cm|mm|mL|mg|g|kg|L|hr|min|sec|h|d|yr|years|months|weeks|days)\b)?)/g;
 
@@ -167,10 +174,14 @@
   function setMedicalHTML(el, html) {
     el.innerHTML = html || "";
     applyBidiIsolation(el);
-    // Make any images clickable to enlarge
     el.querySelectorAll("img").forEach((img) => {
       img.addEventListener("click", () => openLightbox(img.src, img.alt || ""));
     });
+  }
+
+  function stripHtml(html) {
+    if (!html) return "";
+    return String(html).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
   }
 
   /* -------------------- Data Validation & Batched Loader -------------------- */
@@ -215,6 +226,18 @@
     return null;
   }
 
+  function buildSearchIndexText(q) {
+    const parts = [
+      q.topic || "",
+      stripHtml(q.stem),
+      ...(Array.isArray(q.options) ? q.options : []),
+      stripHtml(q.explanation),
+      q.takeaway || "",
+      q.gist || ""
+    ];
+    return parts.join(" ").toLowerCase();
+  }
+
   async function loadQuestionBank() {
     const loadingBanner = document.getElementById("loading-banner");
     const loadingText = document.getElementById("loading-text");
@@ -227,6 +250,7 @@
     validationErrors = [];
     loadedSets = [];
     allQuestions = [];
+    questionById = new Map();
 
     let indexData;
     try {
@@ -260,7 +284,6 @@
     };
     updateProgress();
 
-    // Parallel worker pool (up to 8 files concurrently)
     let cursor = 0;
     const seenIds = new Set();
 
@@ -296,13 +319,17 @@
                 return;
               }
               seenIds.add(rawQ.id);
-              validInSet.push({
+              const qObj = {
                 ...rawQ,
                 category: normalizeCategory(rawQ.category),
                 _setId: setMeta.id,
                 _setTitle: data.title || setMeta.title || setMeta.id,
-                _setKind: data.kind || setMeta.kind || "practice"
-              });
+                _setKind: data.kind || setMeta.kind || "practice",
+                _stemPlain: stripHtml(rawQ.stem),
+                _searchText: buildSearchIndexText(rawQ)
+              };
+              validInSet.push(qObj);
+              questionById.set(qObj.id, qObj);
             });
 
             loadedSets.push({
@@ -389,6 +416,101 @@
     });
   }
 
+  /* -------------------- Bilingual Search (Stage b) -------------------- */
+  function runSearch(rawQuery) {
+    const q = String(rawQuery || "").trim();
+    const clearBtn = document.getElementById("btn-clear-search");
+    const countPill = document.getElementById("search-count-pill");
+    const wrap = document.getElementById("search-results-wrap");
+    const list = document.getElementById("search-results-list");
+    const btnPractice = document.getElementById("btn-practice-search");
+    const btnSim = document.getElementById("btn-sim-search");
+
+    clearBtn.hidden = !q;
+
+    if (!q) {
+      currentSearchMatches = [];
+      countPill.hidden = true;
+      wrap.hidden = true;
+      list.innerHTML = "";
+      return;
+    }
+
+    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    currentSearchMatches = allQuestions.filter((item) =>
+      terms.every((t) => item._searchText.includes(t))
+    );
+
+    countPill.textContent = `${currentSearchMatches.length} תוצאות`;
+    countPill.hidden = false;
+    wrap.hidden = false;
+
+    btnPractice.disabled = currentSearchMatches.length === 0;
+    btnSim.disabled = currentSearchMatches.length === 0;
+    btnPractice.textContent = `תרגל את התוצאות (${currentSearchMatches.length})`;
+
+    list.innerHTML = "";
+    if (currentSearchMatches.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state";
+      empty.textContent = `לא נמצאו שאלות עבור "${q}". נסה מונח אחר בעברית או באנגלית.`;
+      list.appendChild(empty);
+      return;
+    }
+
+    const displayCap = 50;
+    currentSearchMatches.slice(0, displayCap).forEach((item) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "search-hit";
+
+      const meta = document.createElement("div");
+      meta.className = "search-hit-meta";
+
+      const catObj = CATEGORY_MAP.get(item.category);
+      const catPill = document.createElement("span");
+      catPill.className = "pill pill-teal";
+      catPill.textContent = catObj ? catObj.label : item.category;
+      meta.appendChild(catPill);
+
+      const diffPill = document.createElement("span");
+      diffPill.className = "pill pill-muted";
+      diffPill.textContent = DIFF_LABELS[item.difficulty] || item.difficulty;
+      meta.appendChild(diffPill);
+
+      const att = userState.attempts[item.id];
+      const stPill = document.createElement("span");
+      stPill.className = "pill " + (!att ? "status-pill-new" : att.lastCorrect ? "status-pill-ok" : "status-pill-bad");
+      stPill.textContent = !att ? "לא נענתה" : att.lastCorrect ? "נענתה נכון" : "טעות";
+      meta.appendChild(stPill);
+
+      const title = document.createElement("div");
+      title.className = "search-hit-title medical-text";
+      setMedicalText(title, item.topic || item._stemPlain.slice(0, 90));
+
+      const snippet = document.createElement("div");
+      snippet.className = "search-hit-snippet medical-text";
+      const preview = item._stemPlain.length > 150 ? item._stemPlain.slice(0, 150) + "…" : item._stemPlain;
+      setMedicalText(snippet, preview);
+
+      btn.appendChild(meta);
+      btn.appendChild(title);
+      btn.appendChild(snippet);
+      btn.addEventListener("click", () => {
+        startSession([item], "practice", false, builderState.shuffleOptions, { ignoreLimit: true });
+      });
+      list.appendChild(btn);
+    });
+
+    if (currentSearchMatches.length > displayCap) {
+      const note = document.createElement("p");
+      note.className = "muted-text";
+      note.style.margin = "0.4rem 0 0";
+      note.textContent = `מוצגות ${displayCap} התוצאות הראשונות מתוך ${currentSearchMatches.length}. לחיצה על "תרגל את התוצאות" תכלול את כולן.`;
+      list.appendChild(note);
+    }
+  }
+
   /* -------------------- Home Screen Rendering -------------------- */
   function populateSetDropdown() {
     const sel = document.getElementById("select-set");
@@ -399,6 +521,244 @@
       const kindTag = s.kind === "exam" ? " [מבחן]" : "";
       opt.textContent = `${s.title}${kindTag} (${s.count})`;
       sel.appendChild(opt);
+    });
+  }
+
+  function updateDailyBadge() {
+    const todayMistakes = getValidTodayMistakeQuestions();
+    const badge = document.getElementById("daily-badge");
+    if (todayMistakes.length > 0) {
+      badge.textContent = String(todayMistakes.length);
+      badge.hidden = false;
+    } else {
+      badge.hidden = true;
+    }
+  }
+
+  function renderResumeBanner() {
+    const banner = document.getElementById("resume-banner");
+    const saved = userState.activeSession;
+    if (!saved || !Array.isArray(saved.items) || saved.items.length === 0) {
+      banner.hidden = true;
+      return;
+    }
+
+    const validItems = saved.items.filter((it) => questionById.has(it.qId));
+    if (validItems.length === 0) {
+      banner.hidden = true;
+      return;
+    }
+
+    const answered = validItems.filter((it) => it.selectedDisplayIdx !== null).length;
+    const pos = Math.min((saved.index || 0) + 1, validItems.length);
+    document.getElementById("resume-mode-pill").textContent = MODE_LABELS[saved.mode] || "תרגול";
+
+    let metaText = `שאלה ${pos} מתוך ${validItems.length} · נענו ${answered} מתוך ${validItems.length}`;
+    if (saved.mode === "timed" && typeof saved.remainingSec === "number") {
+      const m = Math.floor(saved.remainingSec / 60);
+      const s = saved.remainingSec % 60;
+      metaText += ` · זמן שנותר: ${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+    document.getElementById("resume-meta").textContent = metaText;
+    banner.hidden = false;
+  }
+
+  function renderCategoryProgressTable() {
+    const tbody = document.getElementById("cat-progress-tbody");
+    const toggleBtn = document.getElementById("btn-toggle-empty-cats");
+    tbody.innerHTML = "";
+
+    const stats = {};
+    CATEGORIES.forEach((c) => {
+      stats[c.id] = { total: 0, answered: 0, correct: 0, mistakes: 0, questions: [], mistakeQs: [] };
+    });
+
+    allQuestions.forEach((q) => {
+      const st = stats[q.category];
+      if (!st) return;
+      st.total++;
+      st.questions.push(q);
+      const att = userState.attempts[q.id];
+      if (att) {
+        st.answered++;
+        if (att.lastCorrect) st.correct++;
+        else {
+          st.mistakes++;
+          st.mistakeQs.push(q);
+        }
+      }
+    });
+
+    const hasAnyPopulated = CATEGORIES.some((c) => stats[c.id].total > 0);
+    const catsToShow = CATEGORIES.filter((c) => showEmptyCategories || !hasAnyPopulated || stats[c.id].total > 0);
+    toggleBtn.textContent = showEmptyCategories ? "הצג רק קטגוריות עם שאלות" : "הצג את כל 13 הקטגוריות";
+    toggleBtn.hidden = !hasAnyPopulated || CATEGORIES.every((c) => stats[c.id].total > 0);
+
+    catsToShow.forEach((c) => {
+      const st = stats[c.id];
+      const pct = st.answered > 0 ? Math.round((st.correct / st.answered) * 100) : null;
+
+      const tr = document.createElement("tr");
+
+      const tdName = document.createElement("td");
+      tdName.innerHTML = `<strong>${c.label}</strong>`;
+
+      const tdCount = document.createElement("td");
+      tdCount.textContent = `${st.answered} / ${st.total}`;
+
+      const tdPct = document.createElement("td");
+      if (pct === null) {
+        tdPct.innerHTML = '<span class="muted-text">—</span>';
+      } else {
+        tdPct.innerHTML = `
+          <div class="cat-pct-cell">
+            <strong>${pct}%</strong>
+            <div class="cat-mini-bar"><div class="cat-mini-fill" style="width:${pct}%"></div></div>
+          </div>
+        `;
+      }
+
+      const tdMist = document.createElement("td");
+      tdMist.innerHTML = st.mistakes > 0 ? `<span class="mistakes-num-bad">${st.mistakes}</span>` : "0";
+
+      const tdAct = document.createElement("td");
+      const actWrap = document.createElement("div");
+      actWrap.className = "cat-actions-cell";
+
+      if (st.total > 0) {
+        const btnPrac = document.createElement("button");
+        btnPrac.type = "button";
+        btnPrac.className = "btn btn-sm btn-outline";
+        btnPrac.textContent = "תרגל";
+        btnPrac.addEventListener("click", () => {
+          const priority = st.questions.filter((q) => {
+            const att = userState.attempts[q.id];
+            return !att || !att.lastCorrect;
+          });
+          const pool = priority.length > 0 ? priority : st.questions;
+          startSession(pool, "practice", true, builderState.shuffleOptions, { ignoreLimit: true });
+        });
+        actWrap.appendChild(btnPrac);
+      }
+
+      if (st.mistakes > 0) {
+        const btnMist = document.createElement("button");
+        btnMist.type = "button";
+        btnMist.className = "btn btn-sm btn-ghost";
+        btnMist.textContent = `טעויות (${st.mistakes})`;
+        btnMist.addEventListener("click", () => {
+          startSession(st.mistakeQs, "practice", true, builderState.shuffleOptions, { ignoreLimit: true });
+        });
+        actWrap.appendChild(btnMist);
+      }
+
+      tdAct.appendChild(actWrap);
+
+      tr.appendChild(tdName);
+      tr.appendChild(tdCount);
+      tr.appendChild(tdPct);
+      tr.appendChild(tdMist);
+      tr.appendChild(tdAct);
+      tbody.appendChild(tr);
+    });
+  }
+
+  function formatHebrewDateTime(isoStr) {
+    try {
+      const d = new Date(isoStr);
+      return d.toLocaleString("he-IL", {
+        day: "2-digit",
+        month: "2-digit",
+        year: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit"
+      });
+    } catch {
+      return isoStr || "";
+    }
+  }
+
+  function renderRecentTests() {
+    const list = document.getElementById("recent-tests-list");
+    const countPill = document.getElementById("recent-tests-count");
+    const tests = Array.isArray(userState.tests) ? userState.tests : [];
+
+    countPill.textContent = String(tests.length);
+    list.innerHTML = "";
+
+    if (tests.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state";
+      empty.textContent = "עדיין לא הושלמו מבחנים או תרגולים. המבחנים שתסיים יופיעו כאן עם אפשרות לסקירה מלאה.";
+      list.appendChild(empty);
+      return;
+    }
+
+    tests.slice(0, 15).forEach((t) => {
+      const pct = t.total > 0 ? Math.round((t.correct / t.total) * 100) : 0;
+      const tier = pct >= 80 ? "good" : pct >= 60 ? "mid" : "low";
+      const durMin = Math.floor((t.durationSec || 0) / 60);
+      const durRem = (t.durationSec || 0) % 60;
+
+      const row = document.createElement("div");
+      row.className = "recent-test-row";
+
+      const main = document.createElement("div");
+      main.className = "recent-test-main";
+
+      const scorePill = document.createElement("div");
+      scorePill.className = `recent-score-pill ${tier}`;
+      scorePill.textContent = `${pct}%`;
+
+      const meta = document.createElement("div");
+      meta.className = "recent-test-meta";
+      const title = document.createElement("strong");
+      title.textContent = `${MODE_LABELS[t.mode] || "תרגול"} · ${t.correct}/${t.total} נכונות`;
+      const sub = document.createElement("small");
+      sub.textContent = `${formatHebrewDateTime(t.date)} · משך: ${durMin} דק׳ ו-${durRem} שנ׳`;
+      meta.appendChild(title);
+      meta.appendChild(sub);
+
+      main.appendChild(scorePill);
+      main.appendChild(meta);
+
+      const actions = document.createElement("div");
+      actions.className = "recent-test-actions";
+
+      const canReview = Array.isArray(t.items) && t.items.some((it) => questionById.has(it.qId));
+      if (canReview) {
+        const btnRev = document.createElement("button");
+        btnRev.type = "button";
+        btnRev.className = "btn btn-sm btn-outline";
+        btnRev.textContent = "סקירת מבחן";
+        btnRev.addEventListener("click", () => openHistoricalTestReview(t));
+        actions.appendChild(btnRev);
+
+        const wrongQs = t.items
+          .map((it) => {
+            const q = questionById.get(it.qId);
+            if (!q) return null;
+            const order = Array.isArray(it.optionOrder) ? it.optionOrder : [0, 1, 2, 3, 4];
+            const correctDisp = order.indexOf(q.answer);
+            return it.selectedDisplayIdx !== correctDisp ? q : null;
+          })
+          .filter(Boolean);
+
+        if (wrongQs.length > 0) {
+          const btnRetry = document.createElement("button");
+          btnRetry.type = "button";
+          btnRetry.className = "btn btn-sm btn-ghost";
+          btnRetry.textContent = `תרגל טעויות (${wrongQs.length})`;
+          btnRetry.addEventListener("click", () => {
+            startSession(wrongQs, "practice", true, builderState.shuffleOptions, { ignoreLimit: true });
+          });
+          actions.appendChild(btnRetry);
+        }
+      }
+
+      row.appendChild(main);
+      row.appendChild(actions);
+      list.appendChild(row);
     });
   }
 
@@ -415,12 +775,15 @@
       if (att.lastCorrect) correctLast++;
     });
 
-    const todayList = userState.dailyNew[todayKey()] || [];
+    const todayList = (userState.dailyNew[todayKey()] || []).filter((id) => validIds.has(id));
     document.getElementById("tile-total").textContent = String(total);
     document.getElementById("tile-answered").textContent = String(answered);
     document.getElementById("tile-accuracy").textContent =
       answered > 0 ? `${Math.round((correctLast / answered) * 100)}%` : "—";
     document.getElementById("tile-today").textContent = String(todayList.length);
+
+    updateDailyBadge();
+    renderResumeBanner();
 
     // Category Chips with counts
     const catCounts = {};
@@ -447,6 +810,13 @@
     });
 
     updateBuilderMatchCount();
+    renderCategoryProgressTable();
+    renderRecentTests();
+
+    const searchInput = document.getElementById("input-search");
+    if (searchInput && searchInput.value.trim()) {
+      runSearch(searchInput.value);
+    }
   }
 
   function updateBuilderMatchCount() {
@@ -465,6 +835,71 @@
     startBtn.textContent = modeLabel;
   }
 
+  /* -------------------- Session Persistence (Resume Banner) -------------------- */
+  function persistActiveSession() {
+    if (!session || session.isReview) return;
+    userState.activeSession = {
+      mode: session.mode,
+      index: session.index,
+      startedAt: session.startedAt,
+      remainingSec: session.remainingSec,
+      items: session.items.map((it) => ({
+        qId: it.q.id,
+        optionOrder: it.optionOrder,
+        selectedDisplayIdx: it.selectedDisplayIdx,
+        locked: it.locked,
+        struck: Array.from(it.struck)
+      }))
+    };
+    saveUserState();
+  }
+
+  function clearActiveSession() {
+    userState.activeSession = null;
+    saveUserState();
+  }
+
+  function resumeSavedSession() {
+    const saved = userState.activeSession;
+    if (!saved || !Array.isArray(saved.items)) return;
+
+    const restoredItems = [];
+    saved.items.forEach((it) => {
+      const q = questionById.get(it.qId);
+      if (!q) return;
+      restoredItems.push({
+        q,
+        optionOrder: Array.isArray(it.optionOrder) && it.optionOrder.length === 5 ? it.optionOrder : [0, 1, 2, 3, 4],
+        selectedDisplayIdx: typeof it.selectedDisplayIdx === "number" ? it.selectedDisplayIdx : null,
+        locked: Boolean(it.locked),
+        struck: new Set(Array.isArray(it.struck) ? it.struck : [])
+      });
+    });
+
+    if (restoredItems.length === 0) {
+      clearActiveSession();
+      renderResumeBanner();
+      showToast("השאלות במבחן הפתוח אינן זמינות עוד במאגר.");
+      return;
+    }
+
+    session = {
+      mode: saved.mode || "practice",
+      isReview: false,
+      returnTo: "results",
+      items: restoredItems,
+      index: Math.min(saved.index || 0, restoredItems.length - 1),
+      startedAt: saved.startedAt || Date.now(),
+      finishedAt: null,
+      remainingSec: saved.mode === "timed" ? Math.max(1, saved.remainingSec ?? restoredItems.length * 120) : null
+    };
+
+    clearTimer();
+    if (session.mode === "timed") startTimer();
+    showView("question");
+    renderQuestion();
+  }
+
   /* -------------------- Session Creation & Execution -------------------- */
   function shuffleArray(arr) {
     const copy = arr.slice();
@@ -475,12 +910,12 @@
     return copy;
   }
 
-  function startSession(questionsPool, mode, shuffleQ, shuffleOpt) {
+  function startSession(questionsPool, mode, shuffleQ, shuffleOpt, opts = {}) {
     if (!questionsPool.length) return;
 
     let selected = shuffleQ ? shuffleArray(questionsPool) : questionsPool.slice();
 
-    if (mode !== "retry") {
+    if (mode !== "retry" && !opts.ignoreLimit) {
       let limit = selected.length;
       if (builderState.count === "custom") {
         limit = Math.max(1, parseInt(builderState.customCount, 10) || 1);
@@ -496,16 +931,17 @@
       const order = shuffleOpt ? shuffleArray([0, 1, 2, 3, 4]) : [0, 1, 2, 3, 4];
       return {
         q,
-        optionOrder: order, // displayIndex -> originalIndex
+        optionOrder: order,
         selectedDisplayIdx: null,
         locked: false,
-        struck: new Set()   // display indices struck out
+        struck: new Set()
       };
     });
 
     session = {
       mode: actualMode,
       isReview: false,
+      returnTo: "results",
       items,
       index: 0,
       startedAt: Date.now(),
@@ -513,6 +949,7 @@
       remainingSec: actualMode === "timed" ? items.length * 120 : null
     };
 
+    persistActiveSession();
     clearTimer();
     if (actualMode === "timed") {
       startTimer();
@@ -522,8 +959,46 @@
     renderQuestion();
   }
 
+  function openHistoricalTestReview(testRecord) {
+    if (!testRecord || !Array.isArray(testRecord.items)) return;
+    const reviewItems = testRecord.items
+      .map((it) => {
+        const q = questionById.get(it.qId);
+        if (!q) return null;
+        return {
+          q,
+          optionOrder: Array.isArray(it.optionOrder) && it.optionOrder.length === 5 ? it.optionOrder : [0, 1, 2, 3, 4],
+          selectedDisplayIdx: typeof it.selectedDisplayIdx === "number" ? it.selectedDisplayIdx : null,
+          locked: true,
+          struck: new Set()
+        };
+      })
+      .filter(Boolean);
+
+    if (!reviewItems.length) {
+      showToast("לא ניתן לטעון את שאלות המבחן הזה.");
+      return;
+    }
+
+    clearTimer();
+    session = {
+      mode: testRecord.mode || "practice",
+      isReview: true,
+      returnTo: "home",
+      items: reviewItems,
+      index: 0,
+      startedAt: Date.now(),
+      finishedAt: Date.now(),
+      remainingSec: null
+    };
+
+    showView("question");
+    renderQuestion();
+  }
+
   function startTimer() {
     updateTimerDisplay();
+    timerSaveTicks = 0;
     timerInterval = setInterval(() => {
       if (!session || session.isReview || session.mode !== "timed") {
         clearTimer();
@@ -531,6 +1006,11 @@
       }
       session.remainingSec = Math.max(0, session.remainingSec - 1);
       updateTimerDisplay();
+      timerSaveTicks++;
+      if (timerSaveTicks >= 5) {
+        timerSaveTicks = 0;
+        persistActiveSession();
+      }
       if (session.remainingSec <= 0) {
         clearTimer();
         showToast("הזמן הסתיים — המבחן הוגש אוטומטית.");
@@ -594,6 +1074,7 @@
     }
 
     saveUserState();
+    updateDailyBadge();
   }
 
   /* -------------------- Question Screen Rendering -------------------- */
@@ -604,13 +1085,11 @@
     const total = session.items.length;
     const showFeedback = session.isReview || (session.mode === "practice" && item.locked);
 
-    // Top bar
     document.getElementById("q-counter").textContent = `שאלה ${session.index + 1} מתוך ${total}`;
     document.getElementById("q-mode-badge").textContent = session.isReview
       ? MODE_LABELS.review
       : MODE_LABELS[session.mode];
 
-    // Sample marker
     const isSample = q.sample === true || (q.topic && q.topic.includes("דוגמה")) || q._setId === "sample-sleisenger";
     document.getElementById("q-sample-badge").hidden = !isSample;
 
@@ -635,7 +1114,6 @@
       : Math.round((answeredCount / total) * 100);
     document.getElementById("q-progress-fill").style.width = `${pct}%`;
 
-    // Timer
     updateTimerDisplay();
 
     // Simulation Grid button
@@ -701,6 +1179,7 @@
         if (item.struck.has(dispIdx)) item.struck.delete(dispIdx);
         else item.struck.add(dispIdx);
         row.classList.toggle("struck");
+        persistActiveSession();
       });
 
       row.appendChild(btn);
@@ -728,6 +1207,14 @@
 
     btnPrev.disabled = session.index === 0;
     btnFinishReview.hidden = !session.isReview;
+    if (session.isReview) {
+      btnFinishReview.textContent =
+        session.returnTo === "daily"
+          ? "חזרה לסיכום היומי"
+          : session.returnTo === "home"
+          ? "חזרה למסך הבית"
+          : "חזרה לתוצאות";
+    }
 
     if (session.isReview) {
       btnSubmit.hidden = true;
@@ -740,7 +1227,6 @@
       btnNext.disabled = false;
       btnNext.textContent = session.index === total - 1 ? "סיום וצפייה בתוצאות" : "הבאה ←";
     } else {
-      // Timed or untimed simulation
       btnSubmit.hidden = false;
       btnNext.hidden = false;
       btnNext.disabled = session.index === total - 1;
@@ -758,9 +1244,11 @@
       item.locked = true;
       const origChoice = item.optionOrder[dispIdx];
       recordAttempt(item.q, origChoice);
+      persistActiveSession();
       renderQuestion();
     } else {
       item.selectedDisplayIdx = dispIdx;
+      persistActiveSession();
       renderQuestion();
     }
   }
@@ -811,7 +1299,7 @@
       figsWrap.hidden = true;
     }
 
-    // Optional visual blocks (vis: table, threshold, flowchart, timeline)
+    // Optional visual blocks (vis)
     const visWrap = document.getElementById("exp-vis");
     visWrap.innerHTML = "";
     if (Array.isArray(q.vis) && q.vis.length > 0) {
@@ -824,7 +1312,7 @@
       visWrap.hidden = true;
     }
 
-    // Why other options are wrong (mapped to current displayed letters א–ה)
+    // Why other options are wrong
     const whyList = document.getElementById("exp-why-list");
     whyList.innerHTML = "";
     let hasWhy = false;
@@ -952,6 +1440,7 @@
 
       b.addEventListener("click", () => {
         session.index = idx;
+        persistActiveSession();
         renderQuestion();
       });
       grid.appendChild(b);
@@ -964,7 +1453,6 @@
     clearTimer();
     session.finishedAt = Date.now();
 
-    // Record attempts for all answered simulation questions
     if (session.mode !== "practice") {
       session.items.forEach((it) => {
         if (it.selectedDisplayIdx !== null) {
@@ -973,7 +1461,6 @@
       });
     }
 
-    // Save test summary
     const total = session.items.length;
     let correct = 0;
     session.items.forEach((it) => {
@@ -987,10 +1474,15 @@
       mode: session.mode,
       total,
       correct,
-      durationSec: Math.round((session.finishedAt - session.startedAt) / 1000)
+      durationSec: Math.round((session.finishedAt - session.startedAt) / 1000),
+      items: session.items.map((it) => ({
+        qId: it.q.id,
+        optionOrder: it.optionOrder,
+        selectedDisplayIdx: it.selectedDisplayIdx
+      }))
     });
-    if (userState.tests.length > 50) userState.tests.length = 50;
-    saveUserState();
+    if (userState.tests.length > 30) userState.tests.length = 30;
+    clearActiveSession();
 
     renderResults();
     showView("results");
@@ -1033,10 +1525,9 @@
     const retryBtn = document.getElementById("btn-retry-mistakes");
     retryBtn.disabled = mistakes.length === 0;
     retryBtn.onclick = () => {
-      if (mistakes.length) startSession(mistakes, "retry", true, builderState.shuffleOptions);
+      if (mistakes.length) startSession(mistakes, "retry", true, builderState.shuffleOptions, { ignoreLimit: true });
     };
 
-    // Breakdown by Category
     const catWrap = document.getElementById("res-by-category");
     catWrap.innerHTML = "";
     Object.entries(byCat).forEach(([catId, stats]) => {
@@ -1044,7 +1535,6 @@
       catWrap.appendChild(createBreakdownRow(catObj ? catObj.label : catId, stats.correct, stats.total));
     });
 
-    // Breakdown by Difficulty
     const diffWrap = document.getElementById("res-by-difficulty");
     diffWrap.innerHTML = "";
     ["easy", "medium", "hard"].forEach((d) => {
@@ -1052,7 +1542,6 @@
       diffWrap.appendChild(createBreakdownRow(DIFF_LABELS[d], byDiff[d].correct, byDiff[d].total));
     });
 
-    // Key sentence (gist) per question
     const gistWrap = document.getElementById("res-gist-list");
     gistWrap.innerHTML = "";
     session.items.forEach((it, idx) => {
@@ -1080,6 +1569,7 @@
       btn.appendChild(textWrap);
       btn.addEventListener("click", () => {
         session.isReview = true;
+        session.returnTo = "results";
         session.index = idx;
         showView("question");
         renderQuestion();
@@ -1104,11 +1594,143 @@
     return row;
   }
 
+  /* -------------------- Daily Summary View (Stage b) -------------------- */
+  function getValidTodayMistakeQuestions() {
+    const ids = userState.dailyMistakes[todayKey()] || [];
+    return ids.map((id) => questionById.get(id)).filter(Boolean);
+  }
+
+  function renderDailySummary() {
+    const today = todayKey();
+    const mistakes = getValidTodayMistakeQuestions();
+    const newTodayCount = (userState.dailyNew[today] || []).filter((id) => questionById.has(id)).length;
+
+    const dateLabel = new Date().toLocaleDateString("he-IL", {
+      weekday: "long",
+      day: "numeric",
+      month: "long",
+      year: "numeric"
+    });
+    document.getElementById("daily-subtitle").textContent =
+      `${dateLabel} · ${newTodayCount} שאלות חדשות היום · ${mistakes.length} טעויות לסקירה`;
+
+    const btnPractice = document.getElementById("btn-practice-daily-mistakes");
+    btnPractice.disabled = mistakes.length === 0;
+    btnPractice.textContent = `תרגל את טעויות היום (${mistakes.length})`;
+    btnPractice.onclick = () => {
+      if (mistakes.length) startSession(mistakes, "practice", true, builderState.shuffleOptions, { ignoreLimit: true });
+    };
+
+    const list = document.getElementById("daily-mistakes-list");
+    list.innerHTML = "";
+
+    if (mistakes.length === 0) {
+      const card = document.createElement("div");
+      card.className = "card empty-state";
+      card.textContent = "אין טעויות רשומות להיום! כל הכבוד — או שטרם ענית על שאלות היום.";
+      list.appendChild(card);
+      return;
+    }
+
+    mistakes.forEach((q) => {
+      const card = document.createElement("div");
+      card.className = "card daily-mistake-card";
+
+      const head = document.createElement("div");
+      head.className = "daily-mistake-head";
+
+      const badges = document.createElement("div");
+      badges.className = "daily-mistake-badges";
+
+      const catObj = CATEGORY_MAP.get(q.category);
+      const catPill = document.createElement("span");
+      catPill.className = "pill pill-teal";
+      catPill.textContent = catObj ? catObj.label : q.category;
+      badges.appendChild(catPill);
+
+      const diffPill = document.createElement("span");
+      diffPill.className = "pill pill-muted";
+      diffPill.textContent = DIFF_LABELS[q.difficulty] || q.difficulty;
+      badges.appendChild(diffPill);
+
+      if (q.topic) {
+        const topicEl = document.createElement("strong");
+        topicEl.className = "medical-text";
+        setMedicalText(topicEl, q.topic);
+        badges.appendChild(topicEl);
+      }
+
+      const btnFull = document.createElement("button");
+      btnFull.type = "button";
+      btnFull.className = "btn btn-sm btn-outline";
+      btnFull.textContent = "הצג הסבר מלא";
+      btnFull.addEventListener("click", () => {
+        const att = userState.attempts[q.id];
+        clearTimer();
+        session = {
+          mode: "practice",
+          isReview: true,
+          returnTo: "daily",
+          items: [
+            {
+              q,
+              optionOrder: [0, 1, 2, 3, 4],
+              selectedDisplayIdx: att && typeof att.lastAnswer === "number" ? att.lastAnswer : null,
+              locked: true,
+              struck: new Set()
+            }
+          ],
+          index: 0,
+          startedAt: Date.now(),
+          finishedAt: Date.now(),
+          remainingSec: null
+        };
+        showView("question");
+        renderQuestion();
+      });
+
+      head.appendChild(badges);
+      head.appendChild(btnFull);
+
+      const stemP = document.createElement("p");
+      stemP.className = "daily-mistake-stem medical-text";
+      const preview = q._stemPlain.length > 220 ? q._stemPlain.slice(0, 220) + "…" : q._stemPlain;
+      setMedicalText(stemP, preview);
+
+      const ansBox = document.createElement("div");
+      ansBox.className = "daily-answer-box";
+      const ansTitle = document.createElement("strong");
+      ansTitle.textContent = "התשובה הנכונה:";
+      const ansText = document.createElement("span");
+      ansText.className = "medical-text";
+      setMedicalText(ansText, q.options[q.answer]);
+      ansBox.appendChild(ansTitle);
+      ansBox.appendChild(ansText);
+
+      const tkBox = document.createElement("div");
+      tkBox.className = "daily-takeaway-box";
+      const tkTitle = document.createElement("strong");
+      tkTitle.textContent = "שורה תחתונה:";
+      const tkText = document.createElement("span");
+      tkText.className = "medical-text";
+      setMedicalText(tkText, q.takeaway);
+      tkBox.appendChild(tkTitle);
+      tkBox.appendChild(tkText);
+
+      card.appendChild(head);
+      card.appendChild(stemP);
+      card.appendChild(ansBox);
+      card.appendChild(tkBox);
+      list.appendChild(card);
+    });
+  }
+
   /* -------------------- View Switching, Modals, Theme, Backup -------------------- */
   function showView(name) {
     document.getElementById("view-home").hidden = name !== "home";
     document.getElementById("view-question").hidden = name !== "question";
     document.getElementById("view-results").hidden = name !== "results";
+    document.getElementById("view-daily").hidden = name !== "daily";
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
@@ -1169,14 +1791,25 @@
 
   /* -------------------- Event Listeners -------------------- */
   function bindEvents() {
-    // Header
-    document.getElementById("btn-logo-home").addEventListener("click", () => {
+    function exitToHome() {
       if (session && !session.isReview && !document.getElementById("view-question").hidden) {
-        if (!confirm("לצאת מהמבחן הנוכחי ולחזור למסך הבית?")) return;
+        persistActiveSession();
+        showToast("המבחן נשמר — ניתן להמשיך ממסך הבית.");
       }
       clearTimer();
       renderHome();
       showView("home");
+    }
+
+    document.getElementById("btn-logo-home").addEventListener("click", exitToHome);
+
+    document.getElementById("btn-daily-summary").addEventListener("click", () => {
+      if (session && !session.isReview && !document.getElementById("view-question").hidden) {
+        persistActiveSession();
+      }
+      clearTimer();
+      renderDailySummary();
+      showView("daily");
     });
 
     document.getElementById("btn-theme").addEventListener("click", () => {
@@ -1191,6 +1824,40 @@
       const file = e.target.files && e.target.files[0];
       if (file) importProgress(file);
       e.target.value = "";
+    });
+
+    // Resume Banner
+    document.getElementById("btn-resume-session").addEventListener("click", resumeSavedSession);
+    document.getElementById("btn-discard-session").addEventListener("click", () => {
+      if (!confirm("למחוק את המבחן הפתוח?")) return;
+      clearActiveSession();
+      renderResumeBanner();
+      showToast("המבחן הפתוח נמחק.");
+    });
+
+    // Search
+    const searchInput = document.getElementById("input-search");
+    searchInput.addEventListener("input", (e) => runSearch(e.target.value));
+    document.getElementById("btn-clear-search").addEventListener("click", () => {
+      searchInput.value = "";
+      runSearch("");
+      searchInput.focus();
+    });
+    document.getElementById("btn-practice-search").addEventListener("click", () => {
+      if (currentSearchMatches.length) {
+        startSession(currentSearchMatches, "practice", builderState.shuffleQuestions, builderState.shuffleOptions, { ignoreLimit: true });
+      }
+    });
+    document.getElementById("btn-sim-search").addEventListener("click", () => {
+      if (currentSearchMatches.length) {
+        startSession(currentSearchMatches, "untimed", builderState.shuffleQuestions, builderState.shuffleOptions, { ignoreLimit: true });
+      }
+    });
+
+    // Category progress toggle
+    document.getElementById("btn-toggle-empty-cats").addEventListener("click", () => {
+      showEmptyCategories = !showEmptyCategories;
+      renderCategoryProgressTable();
     });
 
     // Validation banner
@@ -1296,18 +1963,12 @@
       panel.hidden = !panel.hidden;
     });
 
-    document.getElementById("btn-exit-test").addEventListener("click", () => {
-      if (session && !session.isReview) {
-        if (!confirm("לצאת מהמבחן הנוכחי ולחזור למסך הבית?")) return;
-      }
-      clearTimer();
-      renderHome();
-      showView("home");
-    });
+    document.getElementById("btn-exit-test").addEventListener("click", exitToHome);
 
     document.getElementById("btn-prev").addEventListener("click", () => {
       if (!session || session.index <= 0) return;
       session.index--;
+      persistActiveSession();
       renderQuestion();
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
@@ -1316,6 +1977,7 @@
       if (!session) return;
       if (session.index < session.items.length - 1) {
         session.index++;
+        persistActiveSession();
         renderQuestion();
         window.scrollTo({ top: 0, behavior: "smooth" });
       } else if (session.mode === "practice" && !session.isReview) {
@@ -1334,19 +1996,43 @@
     });
 
     document.getElementById("btn-finish-review").addEventListener("click", () => {
-      showView("results");
+      if (!session) {
+        showView("home");
+        return;
+      }
+      if (session.returnTo === "daily") {
+        renderDailySummary();
+        showView("daily");
+      } else if (session.returnTo === "home") {
+        renderHome();
+        showView("home");
+      } else {
+        showView("results");
+      }
     });
 
     // Results Screen Controls
     document.getElementById("btn-review-all").addEventListener("click", () => {
       if (!session) return;
       session.isReview = true;
+      session.returnTo = "results";
       session.index = 0;
       showView("question");
       renderQuestion();
     });
 
+    document.getElementById("btn-res-daily").addEventListener("click", () => {
+      renderDailySummary();
+      showView("daily");
+    });
+
     document.getElementById("btn-res-home").addEventListener("click", () => {
+      renderHome();
+      showView("home");
+    });
+
+    // Daily Summary Controls
+    document.getElementById("btn-daily-home").addEventListener("click", () => {
       renderHome();
       showView("home");
     });
