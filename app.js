@@ -306,7 +306,7 @@
           if (setCache.has(filePath)) {
             data = setCache.get(filePath);
           } else {
-            const resp = await fetch(filePath);
+            const resp = await fetch(filePath, { cache: "no-cache" });
             if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
             data = await resp.json();
             setCache.set(filePath, data);
