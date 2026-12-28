@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>מאגר שאלות גסטרואנטרולוגיה וכבד — שלב א׳</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-inner">
+        <button id="btn-logo-home" class="brand-btn" type="button" aria-label="חזרה למסך הבית">
+          <span class="brand-icon" aria-hidden="true">GI</span>
+          <span class="brand-text">
+            <strong>גסטרו וכבד — שלב א׳</strong>
+            <small>מבוסס Sleisenger &amp; Fordtran 12th Ed.</small>
+          </span>
+        </button>
+
+        <div class="header-actions">
+          <button id="btn-export" class="icon-btn" type="button" title="גיבוי התקדמות לקובץ" aria-label="גיבוי התקדמות">
+            <span>גיבוי</span>
+          </button>
+          <button id="btn-import" class="icon-btn" type="button" title="שחזור התקדמות מקובץ" aria-label="שחזור התקדמות">
+            <span>שחזור</span>
+          </button>
+          <input id="input-import-file" type="file" accept=".json,application/json" hidden />
+          <button id="btn-theme" class="icon-btn" type="button" title="החלפת מצב תצוגה" aria-label="מצב כהה/בהיר">
+            <span id="theme-label">כהה</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Loading Progress Bar -->
+    <div id="loading-banner" class="banner banner-info" role="status" aria-live="polite" hidden>
+      <div class="banner-content">
+        <span id="loading-text">טוען מאגר שאלות...</span>
+        <div class="mini-progress">
+          <div id="loading-bar" class="mini-progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Validation Error Banner -->
+    <div id="error-banner" class="banner banner-warn" role="alert" hidden>
+      <div class="banner-content">
+        <span id="error-summary"></span>
+        <div class="banner-actions">
+          <button id="btn-show-errors" class="btn btn-sm btn-outline" type="button">הצג פרטים</button>
+          <button id="btn-dismiss-errors" class="btn btn-sm btn-ghost" type="button" aria-label="סגור">✕</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+    <main class="main-container">
+      <!-- ==================== HOME VIEW ==================== -->
+      <section id="view-home" class="view">
+        <!-- KPI Tiles -->
+        <div class="tiles-grid" aria-label="סיכום התקדמות">
+          <div class="tile card">
+            <span class="tile-label">סה״כ שאלות במאגר</span>
+            <strong id="tile-total" class="tile-value">0</strong>
+          </div>
+          <div class="tile card">
+            <span class="tile-label">שאלות שנענו</span>
+            <strong id="tile-answered" class="tile-value">0</strong>
+          </div>
+          <div class="tile card">
+            <span class="tile-label">אחוז הצלחה (ניסיון אחרון)</span>
+            <strong id="tile-accuracy" class="tile-value">—</strong>
+          </div>
+          <div class="tile card">
+            <span class="tile-label">שאלות חדשות היום</span>
+            <strong id="tile-today" class="tile-value">0</strong>
+          </div>
+        </div>
+
+        <!-- Test Builder -->
+        <div class="card builder-card">
+          <div class="card-header">
+            <h2>בניית מבחן או תרגול</h2>
+            <span id="builder-match-pill" class="pill pill-teal">0 שאלות מתאימות</span>
+          </div>
+
+          <!-- Mode -->
+          <div class="form-group">
+            <label class="group-label">מצב מבחן</label>
+            <div class="segmented-control" role="radiogroup" aria-label="מצב מבחן">
+              <button type="button" class="seg-btn active" data-mode="practice">
+                <strong>תרגול</strong>
+                <small>משוב והסבר מיידי</small>
+              </button>
+              <button type="button" class="seg-btn" data-mode="timed">
+                <strong>סימולציה מתוזמנת</strong>
+                <small><bdi dir="ltr">2</bdi> דק׳ לשאלה, הגשה אוטומטית</small>
+              </button>
+              <button type="button" class="seg-btn" data-mode="untimed">
+                <strong>סימולציה ללא שעון</strong>
+                <small>הסברים רק לאחר הגשה</small>
+              </button>
+            </div>
+          </div>
+
+          <!-- Filter -->
+          <div class="form-group">
+            <label class="group-label">סינון שאלות</label>
+            <div class="chip-row" id="filter-chips">
+              <button type="button" class="chip active" data-filter="unanswered_mistakes">לא נענו + טעויות שלי</button>
+              <button type="button" class="chip" data-filter="all">הכל</button>
+              <button type="button" class="chip" data-filter="unanswered">לא נענו בלבד</button>
+              <button type="button" class="chip" data-filter="mistakes">טעויות שלי בלבד</button>
+              <button type="button" class="chip" data-filter="flagged">מסומנות בדגל</button>
+            </div>
+          </div>
+
+          <!-- Categories -->
+          <div class="form-group">
+            <div class="group-header-row">
+              <label class="group-label">קטגוריות</label>
+              <div class="inline-links">
+                <button type="button" id="btn-cat-all" class="link-btn">בחר הכל</button>
+                <span aria-hidden="true">·</span>
+                <button type="button" id="btn-cat-none" class="link-btn">נקה</button>
+              </div>
+            </div>
+            <div class="chip-row" id="category-chips"></div>
+          </div>
+
+          <!-- Difficulty -->
+          <div class="form-group">
+            <label class="group-label">רמת קושי</label>
+            <div class="chip-row" id="difficulty-chips">
+              <button type="button" class="chip active" data-diff="all">הכל</button>
+              <button type="button" class="chip" data-diff="easy">קל</button>
+              <button type="button" class="chip" data-diff="medium">בינוני</button>
+              <button type="button" class="chip" data-diff="hard">קשה</button>
+            </div>
+          </div>
+
+          <!-- Question Set Filter -->
+          <div class="form-group">
+            <label class="group-label" for="select-set">קובץ / סט שאלות</label>
+            <select id="select-set" class="select-input">
+              <option value="all">כל הסטים הטעונים</option>
+            </select>
+          </div>
+
+          <!-- Question Count -->
+          <div class="form-group">
+            <label class="group-label">מספר שאלות</label>
+            <div class="chip-row" id="count-chips">
+              <button type="button" class="chip" data-count="1">1</button>
+              <button type="button" class="chip" data-count="3">3</button>
+              <button type="button" class="chip active" data-count="5">5</button>
+              <button type="button" class="chip" data-count="10">10</button>
+              <button type="button" class="chip" data-count="20">20</button>
+              <button type="button" class="chip" data-count="40">40</button>
+              <button type="button" class="chip" data-count="all">הכל</button>
+              <button type="button" class="chip" data-count="custom">מותאם</button>
+            </div>
+            <div id="custom-count-wrap" class="custom-count-wrap" hidden>
+              <label for="input-custom-count">הזן כמות:</label>
+              <input id="input-custom-count" type="number" min="1" max="2000" value="15" class="number-input" />
+            </div>
+          </div>
+
+          <!-- Shuffle Toggles -->
+          <div class="form-group toggles-row">
+            <label class="toggle-item">
+              <input type="checkbox" id="chk-shuffle-q" checked />
+              <span>ערבב סדר שאלות</span>
+            </label>
+            <label class="toggle-item">
+              <input type="checkbox" id="chk-shuffle-opt" checked />
+              <span>ערבב סדר תשובות (א–ה)</span>
+            </label>
+          </div>
+
+          <!-- Start CTA -->
+          <div class="builder-footer">
+            <button id="btn-start-test" class="btn btn-primary btn-lg" type="button" disabled>
+              התחל תרגול
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== QUESTION VIEW ==================== -->
+      <section id="view-question" class="view" hidden>
+        <!-- Top Status Bar -->
+        <div class="q-topbar card">
+          <div class="q-topbar-row">
+            <div class="q-meta-left">
+              <span id="q-counter" class="q-counter">שאלה 1 מתוך 5</span>
+              <span id="q-mode-badge" class="pill pill-muted">תרגול</span>
+              <span id="q-sample-badge" class="pill pill-sample" hidden>שאלת דוגמה</span>
+              <span id="q-category-badge" class="pill pill-teal" hidden></span>
+              <span id="q-diff-badge" class="pill pill-muted" hidden></span>
+            </div>
+            <div class="q-meta-right">
+              <div id="q-timer" class="timer-pill" hidden aria-live="off">00:00</div>
+              <button id="btn-toggle-grid" class="btn btn-sm btn-outline" type="button" hidden>
+                מפת שאלות
+              </button>
+              <button id="btn-flag" class="btn btn-sm btn-outline" type="button" aria-pressed="false">
+                <span class="flag-icon" aria-hidden="true">⚑</span>
+                <span id="flag-label">סמן בדגל</span>
+              </button>
+              <button id="btn-exit-test" class="btn btn-sm btn-ghost" type="button">יציאה</button>
+            </div>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div id="q-progress-fill" class="progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Simulation Question Grid Drawer -->
+        <div id="q-grid-panel" class="card q-grid-panel" hidden>
+          <div class="q-grid-header">
+            <strong>ניווט מהיר בין שאלות</strong>
+            <div class="q-grid-legend">
+              <span><i class="dot dot-answered"></i> נענתה</span>
+              <span><i class="dot dot-flagged"></i> בדגל</span>
+              <span><i class="dot dot-current"></i> נוכחית</span>
+            </div>
+          </div>
+          <div id="q-grid-buttons" class="q-grid-buttons"></div>
+        </div>
+
+        <!-- Two-Column Workspace (iPad landscape / desktop) -->
+        <div id="q-workspace" class="q-workspace">
+          <!-- Question & Options Column -->
+          <div class="q-column-main card">
+            <div id="q-stem" class="q-stem medical-text"></div>
+
+            <div id="q-options" class="q-options" role="list"></div>
+
+            <p class="kbd-hint">קיצורי מקלדת: <bdi dir="ltr">1–5</bdi> לבחירת תשובה · <bdi dir="ltr">Enter</bdi> לשאלה הבאה</p>
+          </div>
+
+          <!-- Explanation Column (shown when answered in Practice or in Review) -->
+          <aside id="q-explanation-panel" class="q-column-exp card" hidden>
+            <div id="exp-verdict" class="exp-verdict"></div>
+
+            <div class="exp-block exp-takeaway">
+              <h3>שורה תחתונה</h3>
+              <p id="exp-takeaway-text" class="medical-text"></p>
+            </div>
+
+            <div class="exp-block">
+              <h3>הסבר מלא</h3>
+              <div id="exp-full-text" class="medical-text"></div>
+            </div>
+
+            <div id="exp-figs" class="exp-figs" hidden></div>
+            <div id="exp-vis" class="exp-vis" hidden></div>
+
+            <div id="exp-why-block" class="exp-block">
+              <h3>מדוע שאר האפשרויות שגויות</h3>
+              <ul id="exp-why-list" class="why-list"></ul>
+            </div>
+
+            <div class="exp-source">
+              <strong>מקור:</strong>
+              <span id="exp-source-text" class="medical-text"></span>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Sticky Bottom Navigation Bar -->
+        <nav class="bottom-nav" aria-label="ניווט בשאלות">
+          <div class="bottom-nav-inner">
+            <button id="btn-prev" class="btn btn-outline nav-btn" type="button">→ הקודמת</button>
+            <button id="btn-submit-sim" class="btn btn-primary nav-btn" type="button" hidden>הגש מבחן</button>
+            <button id="btn-finish-review" class="btn btn-primary nav-btn" type="button" hidden>חזרה לתוצאות</button>
+            <button id="btn-next" class="btn btn-primary nav-btn" type="button">הבאה ←</button>
+          </div>
+        </nav>
+      </section>
+
+      <!-- ==================== RESULTS VIEW ==================== -->
+      <section id="view-results" class="view" hidden>
+        <div class="card results-hero">
+          <div class="results-score-wrap">
+            <div id="res-score-ring" class="score-ring">
+              <strong id="res-percent">0%</strong>
+              <small id="res-fraction">0 / 0</small>
+            </div>
+            <div class="results-meta">
+              <h2 id="res-title">סיכום מבחן</h2>
+              <p id="res-subtitle" class="muted-text"></p>
+              <div class="results-actions">
+                <button id="btn-review-all" class="btn btn-primary" type="button">סקור את כל השאלות</button>
+                <button id="btn-retry-mistakes" class="btn btn-outline" type="button">תרגל טעויות בלבד</button>
+                <button id="btn-res-home" class="btn btn-ghost" type="button">חזרה למסך הבית</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Breakdowns -->
+        <div class="results-grid">
+          <div class="card">
+            <h3>פירוט לפי קטגוריה</h3>
+            <div id="res-by-category" class="breakdown-list"></div>
+          </div>
+          <div class="card">
+            <h3>פירוט לפי רמת קושי</h3>
+            <div id="res-by-difficulty" class="breakdown-list"></div>
+          </div>
+        </div>
+
+        <!-- One key sentence per question -->
+        <div class="card">
+          <h3>משפט מפתח לכל שאלה</h3>
+          <div id="res-gist-list" class="gist-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Image Lightbox Modal -->
+    <div id="lightbox" class="modal" hidden role="dialog" aria-modal="true" aria-label="תצוגת תמונה מוגדלת">
+      <div class="modal-backdrop" data-close-modal="lightbox"></div>
+      <div class="lightbox-box">
+        <button id="btn-close-lightbox" class="lightbox-close" type="button" aria-label="סגור">✕</button>
+        <img id="lightbox-img" src="" alt="" />
+        <p id="lightbox-cap" class="lightbox-cap medical-text"></p>
+      </div>
+    </div>
+
+    <!-- Validation Details Modal -->
+    <div id="errors-modal" class="modal" hidden role="dialog" aria-modal="true" aria-label="שגיאות בקובצי השאלות">
+      <div class="modal-backdrop" data-close-modal="errors-modal"></div>
+      <div class="modal-card card">
+        <div class="card-header">
+          <h3>דוח תקינות קובצי שאלות</h3>
+          <button class="btn btn-sm btn-ghost" type="button" data-close-modal="errors-modal">✕</button>
+        </div>
+        <p class="muted-text">הקבצים או השאלות הבאים לא נטענו עקב שגיאת מבנה. שאר המאגר ממשיך לעבוד כרגיל:</p>
+        <ul id="errors-list" class="errors-list"></ul>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
