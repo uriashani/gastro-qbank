@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Gastroenterology & Hepatology Phase A Question Bank — Stage (c)
+   Gastroenterology & Hepatology Phase A Question Bank — Stage (d)
    Plain JavaScript (ES2020+), zero dependencies, zero build step
    Includes: Core QBank, Bilingual Search, Category Progress, Recent Tests
    with Review, Resume Unfinished Test Banner, and Daily Mistakes Summary.
@@ -1233,6 +1233,8 @@
       btnNext.disabled = session.index === total - 1;
       btnNext.textContent = "הבאה ←";
     }
+
+    requestAnimationFrame(() => syncAndRedrawAllInk());
   }
 
   function handleSelectOption(dispIdx) {
@@ -1740,6 +1742,7 @@
     document.getElementById("theme-label").textContent = theme === "dark" ? "בהיר" : "כהה";
     userState.theme = theme;
     saveUserState();
+    syncAndRedrawAllInk();
   }
 
   function openLightbox(src, cap) {
@@ -2158,10 +2161,296 @@
       });
   }
 
+  /* -------------------- Apple Pencil Annotations (Stage d — session-only) -------------------- */
+  let pencilTool = "highlighter"; // highlighter | pen | eraser | off
+  let inkHistoryStack = [];       // [{ key, stroke }] for undo on current question
+  const inkSurfaces = [];
+
+  function getSessionAnnotations() {
+    if (!session) return null;
+    if (!session.annotations) session.annotations = new Map();
+    return session.annotations;
+  }
+
+  function currentInkKey(surfaceId) {
+    if (!session || !session.items[session.index]) return null;
+    return `${session.items[session.index].q.id}:${surfaceId}`;
+  }
+
+  function getStrokeStyle(tool) {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (tool === "highlighter") {
+      return {
+        color: isDark ? "rgba(250, 204, 21, 0.30)" : "rgba(250, 204, 21, 0.42)",
+        width: 18,
+        composite: "source-over"
+      };
+    }
+    if (tool === "eraser") {
+      return {
+        color: "rgba(0,0,0,1)",
+        width: 22,
+        composite: "destination-out"
+      };
+    }
+    // pen
+    return {
+      color: isDark ? "#60a5fa" : "#1d4ed8",
+      width: 2.5,
+      composite: "source-over"
+    };
+  }
+
+  function resizeCanvasToHost(surface) {
+    const rect = surface.host.getBoundingClientRect();
+    const w = Math.max(1, Math.round(rect.width));
+    const h = Math.max(1, Math.round(rect.height));
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    if (surface.width !== w || surface.height !== h || surface.dpr !== dpr) {
+      surface.width = w;
+      surface.height = h;
+      surface.dpr = dpr;
+      surface.canvas.width = Math.round(w * dpr);
+      surface.canvas.height = Math.round(h * dpr);
+      surface.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+  }
+
+  function drawStrokeOnCtx(ctx, stroke, w, h) {
+    if (!stroke.points || stroke.points.length === 0) return;
+    const style = getStrokeStyle(stroke.tool);
+    ctx.save();
+    ctx.globalCompositeOperation = style.composite;
+    ctx.strokeStyle = style.color;
+    ctx.fillStyle = style.color;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+
+    const pts = stroke.points;
+    if (pts.length === 1) {
+      const p = pts[0];
+      const radius = (style.width * (p.p || 1)) / 2;
+      ctx.beginPath();
+      ctx.arc(p.x * w, p.y * h, Math.max(1, radius), 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      return;
+    }
+
+    ctx.beginPath();
+    ctx.moveTo(pts[0].x * w, pts[0].y * h);
+    for (let i = 1; i < pts.length; i++) {
+      const prev = pts[i - 1];
+      const curr = pts[i];
+      const midX = ((prev.x + curr.x) / 2) * w;
+      const midY = ((prev.y + curr.y) / 2) * h;
+      ctx.lineWidth = stroke.tool === "pen" ? style.width * (0.7 + 0.6 * (curr.p || 0.5)) : style.width;
+      ctx.quadraticCurveTo(prev.x * w, prev.y * h, midX, midY);
+    }
+    const last = pts[pts.length - 1];
+    ctx.lineTo(last.x * w, last.y * h);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  function redrawSurface(surface) {
+    resizeCanvasToHost(surface);
+    const { ctx, width, height } = surface;
+    ctx.clearRect(0, 0, width, height);
+
+    const ann = getSessionAnnotations();
+    const key = currentInkKey(surface.id);
+    if (!ann || !key) return;
+    const strokes = ann.get(key) || [];
+    strokes.forEach((st) => drawStrokeOnCtx(ctx, st, width, height));
+  }
+
+  function syncAndRedrawAllInk() {
+    inkSurfaces.forEach((surface) => {
+      if (!surface.host.hidden) redrawSurface(surface);
+    });
+  }
+
+  function shouldAcceptInkPointer(e) {
+    if (pencilTool === "off" || !session) return false;
+    // Fingers ("touch") NEVER draw — they always scroll and tap answers normally
+    if (e.pointerType === "touch") return false;
+    // Apple Pencil ("pen") always draws anywhere on the question/explanation card
+    if (e.pointerType === "pen") return true;
+    // Desktop mouse: allow drawing on text/blank areas without blocking buttons/inputs/images
+    if (e.pointerType === "mouse" && e.button === 0) {
+      const interactive = e.target && e.target.closest("button, a, input, select, textarea, img");
+      return !interactive;
+    }
+    return false;
+  }
+
+  function setupInkSurface(id, hostId, canvasId) {
+    const host = document.getElementById(hostId);
+    const canvas = document.getElementById(canvasId);
+    if (!host || !canvas) return;
+    const ctx = canvas.getContext("2d");
+
+    const surface = {
+      id,
+      host,
+      canvas,
+      ctx,
+      width: 0,
+      height: 0,
+      dpr: 1,
+      activePointerId: null,
+      activeStroke: null
+    };
+    inkSurfaces.push(surface);
+
+    // Prevent iPadOS Safari from scrolling ONLY when touch is Apple Pencil (stylus), never fingers
+    host.addEventListener(
+      "touchstart",
+      (e) => {
+        if (pencilTool === "off") return;
+        for (let i = 0; i < e.changedTouches.length; i++) {
+          if (e.changedTouches[i].touchType === "stylus") {
+            e.preventDefault();
+            break;
+          }
+        }
+      },
+      { passive: false }
+    );
+    host.addEventListener(
+      "touchmove",
+      (e) => {
+        if (pencilTool === "off") return;
+        for (let i = 0; i < e.changedTouches.length; i++) {
+          if (e.changedTouches[i].touchType === "stylus") {
+            e.preventDefault();
+            break;
+          }
+        }
+      },
+      { passive: false }
+    );
+
+    host.addEventListener("pointerdown", (e) => {
+      if (!shouldAcceptInkPointer(e)) return;
+      const key = currentInkKey(surface.id);
+      const ann = getSessionAnnotations();
+      if (!key || !ann) return;
+
+      e.preventDefault();
+      resizeCanvasToHost(surface);
+      const rect = host.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / Math.max(1, rect.width);
+      const y = (e.clientY - rect.top) / Math.max(1, rect.height);
+      const p = typeof e.pressure === "number" && e.pressure > 0 ? e.pressure : 0.5;
+
+      const stroke = { tool: pencilTool, points: [{ x, y, p }] };
+      if (!ann.has(key)) ann.set(key, []);
+      ann.get(key).push(stroke);
+      inkHistoryStack.push({ key, stroke });
+
+      surface.activePointerId = e.pointerId;
+      surface.activeStroke = stroke;
+      host.classList.add("pen-drawing");
+      try {
+        host.setPointerCapture(e.pointerId);
+      } catch {
+        // Ignore if capture not supported
+      }
+      redrawSurface(surface);
+    });
+
+    host.addEventListener("pointermove", (e) => {
+      if (surface.activePointerId !== e.pointerId || !surface.activeStroke) return;
+      e.preventDefault();
+      const rect = host.getBoundingClientRect();
+      const events = typeof e.getCoalescedEvents === "function" ? e.getCoalescedEvents() : [e];
+      events.forEach((ev) => {
+        const x = (ev.clientX - rect.left) / Math.max(1, rect.width);
+        const y = (ev.clientY - rect.top) / Math.max(1, rect.height);
+        const p = typeof ev.pressure === "number" && ev.pressure > 0 ? ev.pressure : 0.5;
+        surface.activeStroke.points.push({ x, y, p });
+      });
+      redrawSurface(surface);
+    });
+
+    function endStroke(e) {
+      if (surface.activePointerId !== e.pointerId) return;
+      surface.activePointerId = null;
+      surface.activeStroke = null;
+      host.classList.remove("pen-drawing");
+      try {
+        host.releasePointerCapture(e.pointerId);
+      } catch {
+        // Ignore
+      }
+    }
+
+    host.addEventListener("pointerup", endStroke);
+    host.addEventListener("pointercancel", endStroke);
+
+    if (typeof ResizeObserver !== "undefined") {
+      const ro = new ResizeObserver(() => {
+        if (!host.hidden) redrawSurface(surface);
+      });
+      ro.observe(host);
+    }
+  }
+
+  function initPencilAnnotations() {
+    setupInkSurface("main", "q-col-main", "ink-canvas-main");
+    setupInkSurface("exp", "q-explanation-panel", "ink-canvas-exp");
+
+    document.querySelectorAll("[data-pencil-tool]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-pencil-tool]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        pencilTool = btn.dataset.pencilTool;
+      });
+    });
+
+    document.getElementById("btn-pencil-undo").addEventListener("click", () => {
+      const ann = getSessionAnnotations();
+      if (!ann || !session) return;
+      const qId = session.items[session.index].q.id;
+      for (let i = inkHistoryStack.length - 1; i >= 0; i--) {
+        if (inkHistoryStack[i].key.startsWith(`${qId}:`)) {
+          const entry = inkHistoryStack.splice(i, 1)[0];
+          const list = ann.get(entry.key);
+          if (list) {
+            const idx = list.indexOf(entry.stroke);
+            if (idx !== -1) list.splice(idx, 1);
+          }
+          syncAndRedrawAllInk();
+          return;
+        }
+      }
+    });
+
+    document.getElementById("btn-pencil-clear").addEventListener("click", () => {
+      const ann = getSessionAnnotations();
+      if (!ann || !session) return;
+      const qId = session.items[session.index].q.id;
+      ann.delete(`${qId}:main`);
+      ann.delete(`${qId}:exp`);
+      inkHistoryStack = inkHistoryStack.filter((item) => !item.key.startsWith(`${qId}:`));
+      syncAndRedrawAllInk();
+    });
+
+    window.addEventListener("resize", () => {
+      if (!document.getElementById("view-question").hidden) {
+        syncAndRedrawAllInk();
+      }
+    });
+  }
+
   /* -------------------- Init -------------------- */
   document.addEventListener("DOMContentLoaded", () => {
     applyTheme(userState.theme || "light");
     bindEvents();
+    initPencilAnnotations();
     initPWA();
     loadQuestionBank();
   });

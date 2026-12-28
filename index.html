@@ -335,10 +335,35 @@
           <div id="q-grid-buttons" class="q-grid-buttons"></div>
         </div>
 
+        <!-- Apple Pencil Annotation Toolbar (Stage d — session-only) -->
+        <div id="pencil-bar" class="card pencil-bar" aria-label="כלי Apple Pencil">
+          <div class="pencil-tools" role="group" aria-label="כלי סימון">
+            <span class="pencil-label">Apple Pencil:</span>
+            <button type="button" class="pencil-btn active" data-pencil-tool="highlighter" title="מרקר צהוב">
+              <span class="pencil-swatch swatch-hl" aria-hidden="true"></span> מרקר
+            </button>
+            <button type="button" class="pencil-btn" data-pencil-tool="pen" title="עט כחול">
+              <span class="pencil-swatch swatch-pen" aria-hidden="true"></span> עט
+            </button>
+            <button type="button" class="pencil-btn" data-pencil-tool="eraser" title="מחק">
+              מחק
+            </button>
+            <button type="button" class="pencil-btn" data-pencil-tool="off" title="כבה סימון">
+              כבוי
+            </button>
+          </div>
+          <div class="pencil-actions">
+            <span class="pencil-hint">אצבעות ממשיכות לגלול ולבחור תשובות · נשמר לסשן הנוכחי בלבד</span>
+            <button type="button" id="btn-pencil-undo" class="btn btn-sm btn-outline" title="בטל קו אחרון">בטל</button>
+            <button type="button" id="btn-pencil-clear" class="btn btn-sm btn-ghost" title="נקה את כל הסימונים בשאלה">נקה</button>
+          </div>
+        </div>
+
         <!-- Two-Column Workspace (iPad landscape / desktop) -->
         <div id="q-workspace" class="q-workspace">
           <!-- Question & Options Column -->
-          <div class="q-column-main card">
+          <div id="q-col-main" class="q-column-main card ink-host">
+            <canvas id="ink-canvas-main" class="ink-canvas" aria-hidden="true"></canvas>
             <div id="q-stem" class="q-stem medical-text"></div>
 
             <div id="q-options" class="q-options" role="list"></div>
@@ -347,7 +372,8 @@
           </div>
 
           <!-- Explanation Column (shown when answered in Practice or in Review) -->
-          <aside id="q-explanation-panel" class="q-column-exp card" hidden>
+          <aside id="q-explanation-panel" class="q-column-exp card ink-host" hidden>
+            <canvas id="ink-canvas-exp" class="ink-canvas" aria-hidden="true"></canvas>
             <div id="exp-verdict" class="exp-verdict"></div>
 
             <div class="exp-block exp-takeaway">

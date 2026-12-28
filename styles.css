@@ -1787,3 +1787,101 @@ bdi[dir="ltr"] {
   margin-left: 0.45rem;
   vertical-align: middle;
 }
+
+/* ==========================================================================
+   Stage (d): Apple Pencil Annotation Toolbar & Ink Canvas Layer
+   ========================================================================== */
+
+.pencil-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.55rem 0.9rem;
+  margin-bottom: 0.9rem;
+}
+
+.pencil-tools,
+.pencil-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.pencil-label {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-left: 0.25rem;
+}
+
+.pencil-btn {
+  min-height: 44px;
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.pencil-btn:hover {
+  border-color: var(--primary);
+}
+
+.pencil-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.pencil-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+}
+
+.swatch-hl {
+  background: #facc15;
+}
+
+.swatch-pen {
+  background: #2563eb;
+}
+
+.pencil-hint {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Ink overlay positioned inside question & explanation cards */
+.ink-host {
+  position: relative;
+}
+
+.ink-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 6;
+  border-radius: inherit;
+}
+
+.ink-host.pen-drawing {
+  user-select: none;
+  -webkit-user-select: none;
+}
