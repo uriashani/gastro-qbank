@@ -5,7 +5,7 @@
    Bump APP_VERSION whenever you deploy updated app files.
    ========================================================================== */
 
-const APP_VERSION = "1.4.0";
+const APP_VERSION = "1.4.1";
 const SHELL_CACHE = `gastro-qbank-shell-v${APP_VERSION}`;
 const DATA_CACHE = "gastro-qbank-data-v1";
 const MEDIA_CACHE = "gastro-qbank-media-v1";
