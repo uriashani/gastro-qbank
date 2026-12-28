@@ -1451,24 +1451,22 @@ bdi[dir="ltr"] {
 }
 
 .search-results-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.7rem;
-  max-height: 460px;
+  display: block;
+  max-height: min(540px, 65vh);
   overflow-y: auto;
   overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
-  padding: 0.3rem 0.15rem 0.5rem 0.45rem;
+  padding: 0.25rem 0.15rem 0.5rem 0.45rem;
 }
 
 .search-hit {
-  flex: 0 0 auto;
-  flex-shrink: 0;
+  display: block;
   width: 100%;
   height: auto;
   box-sizing: border-box;
+  margin: 0 0 0.75rem 0;
+  padding: 0.9rem 1.05rem;
   text-align: right;
-  padding: 0.85rem 1rem;
   border-radius: 12px;
   border: 1px solid var(--border);
   background: var(--surface);
@@ -1476,20 +1474,20 @@ bdi[dir="ltr"] {
   font-family: var(--font-body);
   white-space: normal;
   cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  justify-content: flex-start;
-  gap: 0.4rem;
-  overflow: hidden;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  overflow: visible;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
-.search-hit:hover {
+.search-hit:last-child {
+  margin-bottom: 0;
+}
+
+.search-hit:hover,
+.search-hit:focus-visible {
+  outline: none;
   border-color: var(--primary);
-  background: var(--surface);
-  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.09);
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.12);
   transform: translateY(-1px);
 }
 
@@ -1499,14 +1497,17 @@ bdi[dir="ltr"] {
   gap: 0.4rem;
   flex-wrap: wrap;
   font-size: 0.8rem;
+  margin-bottom: 0.45rem;
 }
 
 .search-hit-title {
+  display: block;
   font-family: var(--font-heading);
   font-weight: 600;
-  font-size: 0.98rem;
-  line-height: 1.42;
+  font-size: 1rem;
+  line-height: 1.45;
   color: var(--text);
+  margin-bottom: 0.3rem;
 }
 
 .search-hit-snippet {
@@ -1523,7 +1524,7 @@ bdi[dir="ltr"] {
   background: rgba(15, 118, 110, 0.16);
   color: inherit;
   border-radius: 4px;
-  padding: 0 2px;
+  padding: 0 3px;
   font-weight: 600;
 }
 

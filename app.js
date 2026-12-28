@@ -469,8 +469,9 @@
 
     const displayCap = 50;
     currentSearchMatches.slice(0, displayCap).forEach((item) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
+      const btn = document.createElement("div");
+      btn.setAttribute("role", "button");
+      btn.tabIndex = 0;
       btn.className = "search-hit";
 
       const meta = document.createElement("div");
@@ -525,8 +526,15 @@
       btn.appendChild(meta);
       btn.appendChild(title);
       btn.appendChild(snippet);
-      btn.addEventListener("click", () => {
+      const openHit = () => {
         startSession([item], "practice", false, builderState.shuffleOptions, { ignoreLimit: true });
+      };
+      btn.addEventListener("click", openHit);
+      btn.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openHit();
+        }
       });
       list.appendChild(btn);
     });
