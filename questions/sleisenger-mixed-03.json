@@ -29,7 +29,7 @@
       ],
       "takeaway": "Zone 1 (עשיר בחמצן): גלוקוניאוגנזה, אוריאה ו-β-oxidation; Zone 3 (עני בחמצן): CYP450, גליקוליזה ורגישות לאיסכמיה, אלכוהול ופרצטמול.",
       "gist": "Zone 1 = אוריאה/גלוקוניאוגנזה; Zone 3 = CYP450/פרצטמול/איסכמיה/אלכוהול.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Liver Anatomy & Physiology (Zone 1–3)",
+      "source": "שלייזינגר (מהדורה 12), פרק 73 (Embryology, Anatomy, Histology, and Developmental Anomalies of the Liver), עמ׳ 1221–1225 (Fig. 73.5)",
       "vis": [
         {
           "type": "table",
@@ -85,7 +85,7 @@
       ],
       "takeaway": "טיפול ב-PPI מעל 8 שבועות גורם להיפרגסטרינמיה והיפרפלזיה של תאי ECL; הפסקה חדה מובילה להיפר-סקרציה ריבאונדית (RAHS) המתווכת על ידי היסטמין.",
       "gist": "PPI rebound = היפרגסטרינמיה -> היפרפלזיה של ECL -> עודף היסטמין עם הפסקה חדה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Gastric Secretion & Acid Control",
+      "source": "שלייזינגר (מהדורה 12), פרק 53 (Gastric Secretion), עמ׳ 829–832, 839–841",
       "vis": null
     },
     {
@@ -114,7 +114,7 @@
       ],
       "takeaway": "ASBT פועל באילאום הדיסטלי (לא בתריסריון); SGLT1 (גלוקוז/גלקטוז, Na⁺), GLUT5 (פרוקטוז), GLUT2 (בזולטרלי) ו-DMT1 (ברזל Fe²⁺ בתריסריון).",
       "gist": "ASBT = אילאום דיסטלי (חומצות מרה); לא תריסריון.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Digestion & Absorption",
+      "source": "שלייזינגר (מהדורה 12), פרק 103 (Intestinal Electrolyte Absorption and Secretion), עמ׳ 1745–1748; ופרק 104 (Digestion and Absorption of Carbohydrate, Protein, and Fat), עמ׳ 1768–1771",
       "vis": null
     },
     {
@@ -143,7 +143,7 @@
       ],
       "takeaway": "איבוד MLH1/PMS2 + BRAF V600E חיובי + היפרמתילציה של MLH1 = MSI-H ספורדי (לא Lynch); אם BRAF שלילי יש להתקדם לבירור germline לתסמונת Lynch.",
       "gist": "Loss MLH1/PMS2 + BRAF V600E(+) = ספורדי; BRAF(-) = החשד ל-Lynch.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Colorectal Cancer Molecular Genetics",
+      "source": "שלייזינגר (מהדורה 12), פרק 129 (Colorectal Cancer), עמ׳ 2271–2277",
       "vis": [
         {
           "type": "flowchart",
@@ -183,7 +183,7 @@
       ],
       "takeaway": "בלימפומה קיבתית מסוג MALT, נוכחות t(11;18) (API2-MALT1) מנבאת אי-תגובה להכחדת H. pylori בלבד — בניגוד לרוב מקרי שלב IE ללא טרנסלוקציה.",
       "gist": "MALT + t(11;18) = עמידות לארדיקציה -> קרינה/טיפול סיסטמי.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Gastric Lymphoma (MALT)",
+      "source": "שלייזינגר (מהדורה 12), פרק 41 (Gastrointestinal Lymphomas), עמ׳ 616–621",
       "vis": null
     },
     {
@@ -212,7 +212,7 @@
       ],
       "takeaway": "מניעה אנטיביוטית באנדוסקופיה: EUS-FNA של ציסטה לבלבית, PEG, דימום בשחמת ו-ERCP עם ניקוז לא-מלא/PSC — לא עבור מסתם תותב או מפרק תותב בפעולות שגרתיות.",
       "gist": "כן לאנטיביוטיקה: EUS ציסטה, PEG, דימום שחמתי, ERCP ניקוז חלקי; לא: מסתם/מפרק.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Endoscopy Infection Control & Prophylaxis",
+      "source": "שלייזינגר (מהדורה 12), פרק 40 (Preparation for and Complications of GI Endoscopy), עמ׳ 606",
       "vis": null
     },
     {
@@ -241,7 +241,7 @@
       ],
       "takeaway": "Benzocaine + ציאנוזיס + SpO₂ ~85% שאינו מגיב לחמצן + PaO₂ גבוה = מטמוגלובינמיה; טיפול: methylene blue IV (אסור/בזהירות ב-G6PD).",
       "gist": "SpO₂ תקוע ב-85% + PaO₂ גבוה אחרי benzocaine = מטמוגלובינמיה -> Methylene blue.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Endoscopic Sedation & Complications",
+      "source": "שלייזינגר (מהדורה 12), פרק 40 (Preparation for and Complications of GI Endoscopy), עמ׳ 607–608",
       "vis": null
     },
     {
@@ -270,7 +270,7 @@
       ],
       "takeaway": "בסיכון גבוה ל-PEP (צעירה, בילירובין תקין, קנולציה קשה, חשיפת PD): rectal indomethacin/diclofenac 100 mg + סטנט לבלבי מניעתי + הידרציה עם LR.",
       "gist": "מניעת PEP: NSAID רקטלי + סטנט PD + LR (לא סטרואידים/octreotide).",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., ERCP Complications (PEP)",
+      "source": "שלייזינגר (מהדורה 12), פרק 40 (Preparation for and Complications of GI Endoscopy), עמ׳ 612–613",
       "vis": null
     },
     {
@@ -299,7 +299,7 @@
       ],
       "takeaway": "פוליפ pT1 ניתן למעקב אנדוסקופי רק כשחדירה <1,000 µm, התמיינות טובה/בינונית, ללא LVI, ללא budding ושוליים >1 mm נקיים.",
       "gist": "pT1 בטוח למעקב: <1000 µm + G1/G2 + ללא LVI + שוליים >1 mm.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Malignant Colorectal Polyps",
+      "source": "שלייזינגר (מהדורה 12), פרק 128 (Colonic Polyps and Polyposis Syndromes), עמ׳ 2241–2243",
       "vis": null
     },
     {
@@ -328,7 +328,7 @@
       ],
       "takeaway": "בליעת בסיס: ללא הקאה, ללא נטרול, ללא זונדה עיוורת ופחם פעיל; הערכת Zargar בגסטרוסקופיה בתוך 12–24 שעות (עד 48h) לאחר שלילת פרפורציה.",
       "gist": "Caustic: EGD תוך 12–24h (Zargar); לעולם לא הקאה/נטרול/פחם/זונדה עיוורת.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Caustic Esophageal Injury",
+      "source": "שלייזינגר (מהדורה 12), פרק 28 (Foreign Bodies, Bezoars, and Caustic Ingestions), עמ׳ 438–441",
       "vis": null
     },
     {
@@ -357,7 +357,7 @@
       ],
       "takeaway": "Baveno VII: LSM ≥25 kPa מאשר CSPH; LSM ≤15 kPa + Plt ≥150k שולל CSPH. בתחום ביניים משלבים טסיות, ו-carvedilol הוא ה-NSBB המועדף.",
       "gist": "Baveno VII: Rule-in = LSM ≥25 kPa; Rule-out = ≤15 + Plt ≥150k.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed. / Baveno VII Consensus",
+      "source": "שלייזינגר (מהדורה 12), פרק 94 (Portal Hypertension and Variceal Bleeding), עמ׳ 1560–1567; וקונצנזוס Baveno VII (de Franchis et al., J Hepatol 2022;76:959–974)",
       "vis": [
         {
           "type": "threshold",
@@ -408,7 +408,7 @@
       ],
       "takeaway": "Lille ≥0.45 ביום 7 (היעדר ירידת בילירובין) = אי-תגובה -> להפסיק prednisolone! לפי STOPAH, ל-pentoxifylline אין יתרון הישרדותי.",
       "gist": "יום 7 Lille ≥0.45 -> הפסקת prednisolone (סיכון לזיהום).",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Alcoholic Hepatitis (Lille/STOPAH)",
+      "source": "שלייזינגר (מהדורה 12), פרק 88 (Alcohol-Associated Liver Disease), עמ׳ 1450–1453 (Figs. 88.10–88.11); ומחקר STOPAH (Thursz et al., NEJM 2015;372:1619–1628)",
       "vis": [
         {
           "type": "threshold",
@@ -454,7 +454,7 @@
       ],
       "takeaway": "R = (ALT/ULN)/(ALP/ULN): ≥5 הפטוצלולרי. חוק Hy = ALT >3× ULN + Bili >2× ULN (סיכון ~10% לתמותה/השתלה). בנזודיאזפינים בטוחים בשחמת: LOT (גלוקורונידציה).",
       "gist": "R≥5 + Bili>2× ULN = חוק Hy (~10% תמותה); הרגעה בשחמת = oxazepam/lorazepam.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Drug-Induced Liver Injury",
+      "source": "שלייזינגר (מהדורה 12), פרק 90 (Liver Disease Caused by Drugs), עמ׳ 1475–1478 (Table 90.4)",
       "vis": [
         {
           "type": "table",
@@ -506,7 +506,7 @@
       ],
       "takeaway": "HBV בהריון עם DNA >200,000 IU/mL: התחל TDF בשבוע 28–32 (גם עם ALT תקין) + חיסון ו-HBIG ליילוד תוך 12 שעות. הנקה מותרת; קיסרי לא מומלץ.",
       "gist": "הריון + HBV DNA >200k -> TDF בשבוע 28–32 + חיסון/HBIG ליילוד.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed. / AASLD-EASL HBV Pregnancy Guidelines",
+      "source": "שלייזינגר (מהדורה 12), פרק 81 (Hepatitis B), עמ׳ 1339–1340",
       "vis": null
     },
     {
@@ -535,7 +535,7 @@
       ],
       "takeaway": "ספי MetALD: גברים 210–420 g/week (30–60 g/d), נשים 140–350 g/week (20–50 g/d). Resmetirom = אגוניסט THR-β ל-MASH לא-שחמתי עם F2–F3.",
       "gist": "גבר 280 g/wk = MetALD; resmetirom = THR-β agonist (F2–F3 לא שחמתי).",
-      "source": "Delphi MASLD Consensus 2023 & MAESTRO-NASH (2024)",
+      "source": "שלייזינגר (מהדורה 12), פרק 88 (Alcohol-Associated Liver Disease), עמ׳ 1445; קונצנזוס MASLD (Rinella et al., J Hepatol 2023) ומחקר MAESTRO-NASH (Harrison et al., NEJM 2024;390:497–509)",
       "vis": [
         {
           "type": "table",
@@ -589,7 +589,7 @@
       ],
       "takeaway": "כולסטזיס + GGT תקין: PFIC1 (FIC1/שלשול), PFIC2 (BSEP/סיכון ל-HCC) ו-BRIC. לעומתם PFIC3 (MDR3), PSC ו-PBC מאופיינות ב-GGT גבוה.",
       "gist": "כולסטזיס עם GGT תקין = PFIC1/2 (BSEP/FIC1) או BRIC; PFIC3 = GGT גבוה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Inherited Cholestatic Syndromes",
+      "source": "שלייזינגר (מהדורה 12), פרק 66 (Bile Formation and Bile Acid Cycling in Health and Disease), עמ׳ 1098 (Table 66.5)",
       "vis": null
     },
     {
@@ -618,7 +618,7 @@
       ],
       "takeaway": "Budd-Chiari: SAAG ≥1.1 + חלבון ≥2.5 g/dL + היפרטרופיה של האונה הקאודטית (ניקוז ישיר ל-IVC). יש לבדוק תמיד JAK2 V617F / MPN גם עם CBC תקין.",
       "gist": "Budd-Chiari -> MPN/JAK2 + קאודטית גדלה בגלל ניקוז ישיר ל-IVC.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Vascular Disorders of the Liver",
+      "source": "שלייזינגר (מהדורה 12), פרק 87 (Vascular Diseases of the Liver), עמ׳ 1420–1424",
       "vis": null
     },
     {
@@ -647,7 +647,7 @@
       ],
       "takeaway": "Reactive TDM: רמת תרופה גבוהה + דלקת פעילה (ללא נוגדנים) = כישלון מכניסטי -> החלף קלאס (out-of-class switch).",
       "gist": "תרופה גבוהה + נוגדנים שליליים + דלקת פעילה -> החלף קלאס.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed. / ECCO & AGA TDM Guidelines",
+      "source": "שלייזינגר (מהדורה 12), פרק 118 (Management of Inflammatory Bowel Diseases), עמ׳ 2054–2056",
       "vis": [
         {
           "type": "table",
@@ -703,7 +703,7 @@
       ],
       "takeaway": "Diversion colitis נובע מחסר ב-SCFA (בעיקר butyrate) בקולונוציטים מופרדים. טיפול מקומי: חוקני SCFA; ריפוי דפיניטיבי: סגירת סטומה ושחזור המשכיות.",
       "gist": "Diversion colitis = חסר butyrate -> חוקני SCFA / סגירת סטומה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Diversion Colitis",
+      "source": "שלייזינגר (מהדורה 12), פרק 130 (Other Diseases of the Colon), עמ׳ 2314–2315",
       "vis": null
     },
     {
@@ -732,7 +732,7 @@
       ],
       "takeaway": "תחת דיכוי חיסוני ב-IBD: חיסונים חיים אסורים (MMR, צהובה, אבעבועות, Zostavax, LAIV); מומתים/רקומביננטיים בטוחים ומומלצים (כולל Shingrix).",
       "gist": "IBD מדוכא חיסון: Shingrix מותר ובטוח; כל חיסון חי אסור.",
-      "source": "ECCO Guidelines on Opportunistic Infections in IBD (2021–2023)",
+      "source": "הנחיות ECCO לזיהומים אופורטוניסטיים ב-IBD — Kucharzik et al., J Crohns Colitis 2021;15:879–913",
       "vis": null
     },
     {
@@ -761,7 +761,7 @@
       ],
       "takeaway": "מחקר VARSITY ב-UC (שבוע 52): vedolizumab > adalimumab ברמיסיה קלינית (31.3% מול 22.5%) ושיפור אנדוסקופי (39.7% מול 27.7%), אך לא ברמיסיה ללא סטרואידים.",
       "gist": "VARSITY: Vedo > Ada ברמיסיה ושיפור אנדוסקופי; לא ברמיסיה ללא סטרואידים.",
-      "source": "VARSITY Trial (Sands et al., NEJM 2019) / Sleisenger 12th Ed.",
+      "source": "מחקר VARSITY — Sands et al., NEJM 2019;381:1215–1226; ושלייזינגר (מהדורה 12), פרק 118 (Management of IBD), עמ׳ 2053–2059",
       "vis": null
     },
     {
@@ -790,7 +790,7 @@
       ],
       "takeaway": "גברים צעירים (<35) תחת טיפול משולב (anti-TNF + thiopurine >2 שנים) בסיכון הגבוה ביותר ל-HSTCL נדירה וקטלנית. תיאופורינים גם מעלים סיכון ל-NMSC.",
       "gist": "גבר צעיר + anti-TNF + תיאופורין -> סיכון מיוחד ל-HSTCL.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed. / ECCO Malignancy Guidelines",
+      "source": "שלייזינגר (מהדורה 12), פרק 118 (Management of IBD), עמ׳ 2048–2049; והנחיות ECCO לממאירויות (Gordon et al., J Crohns Colitis 2023;17:827–854)",
       "vis": null
     },
     {
@@ -819,7 +819,7 @@
       ],
       "takeaway": "Refeeding syndrome: פוספט נמוך (הסמן העיקרי) + K⁺/Mg²⁺ נמוכים + חסר תיאמין עקב עליית אינסולין. מניעה: תיאמין לפני פחמימות והתחלה ב-10–15 kcal/kg/day.",
       "gist": "Refeeding = ירידת PO₄/K/Mg + סיכון Wernicke -> תיאמין קודם והזנה איטית.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Nutritional Support (Refeeding)",
+      "source": "שלייזינגר (מהדורה 12), פרק 6 (Nutritional Principles and Assessment of the Gastroenterology Patient), עמ׳ 87–91; ופרק 7 (Nutritional Management), עמ׳ 103–105",
       "vis": null
     },
     {
@@ -848,7 +848,7 @@
       ],
       "takeaway": "כיב שולי עמיד ב-RYGB (ללא NSAIDs/עישון) + עלייה במשקל -> חשוד בפיסטולה גסטרו-גסטרית (חומצה מה-remnant ל-pouch). טפל גם ב-open-capsule PPI + sucralfate.",
       "gist": "RYGB כיב שולי עמיד + עליית משקל = פיסטולה גסטרו-גסטרית.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Bariatric Surgery Complications",
+      "source": "שלייזינגר (מהדורה 12), פרק 9 (Surgical and Endoscopic Treatment of Obesity), עמ׳ 139–144",
       "vis": null
     },
     {
@@ -877,7 +877,7 @@
       ],
       "takeaway": "רומינציה = רגורגיטציה ללא בחילה מיד לאחר ארוחה (מזון מזוהה). מאבחנים ב-HRIM (R-wave >30 mmHg); טיפול קו-ראשון = נשימה דיאפרגמטית.",
       "gist": "רומינציה -> HRIM (R-wave) -> נשימה דיאפרגמטית.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Rumination Syndrome (Rome IV)",
+      "source": "שלייזינגר (מהדורה 12), פרק 10 (Feeding and Eating Disorders), עמ׳ 152–153",
       "vis": null
     },
     {
@@ -906,7 +906,7 @@
       ],
       "takeaway": "אוסמולריות צואה מדודה <290 mOsm/kg (במיוחד <250) = הוספת מים/שתן לדגימה (שלשול פקטטיבי). לשימוש בנוסחת הפער האוסמוטי מניחים תמיד אוסמולריות 290.",
       "gist": "Stool Osmolality <290 mOsm/kg = דילול במים (פקטטיבי).",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Approach to Chronic Diarrhea",
+      "source": "שלייזינגר (מהדורה 12), פרק 17 (Diarrhea), עמ׳ 255–258; ופרק 23 (Factitious Gastrointestinal Diseases), עמ׳ 371–375 (Table 23.2)",
       "vis": [
         {
           "type": "threshold",
@@ -957,7 +957,7 @@
       ],
       "takeaway": "PLE מלימפנגיאקטזיה: היפואלבומינמיה + לימפופניה + IgG נמוך. אבחנה: פינוי α1-antitrypsin בצואה. טיפול: דיאטה דלת LCT ועשירה ב-MCT (עוקף לימפה).",
       "gist": "PLE/לימפנגיאקטזיה -> α1-antitrypsin clearance בצואה -> דיאטת MCT.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Protein-Losing Gastroenteropathy",
+      "source": "שלייזינגר (מהדורה 12), פרק 31 (Protein-Losing Gastroenteropathy), עמ׳ 464–468",
       "vis": null
     },
     {
@@ -986,7 +986,7 @@
       ],
       "takeaway": "פרוקטיטיס חריפה המחקה IBD (במיוחד ב-MSM): שלול גונוראה, כלמידיה/LGV, עגבת ו-HSV באמצעות NAAT אנורקטלי לפני התחלת סטרואידים או טיפול ל-IBD.",
       "gist": "פרוקטיטיס מחקה IBD -> שלול STI ב-NAAT אנורקטלי קודם.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Infectious Proctitis (STI)",
+      "source": "שלייזינגר (מהדורה 12), פרק 112 (Infectious Enteritis and Proctocolitis), עמ׳ 1945–1947",
       "vis": null
     },
     {
@@ -1015,7 +1015,7 @@
       ],
       "takeaway": "מקרואמילאזמיה: אמילאז גבוה בדם + ליפאז תקין + אמילאז נמוכה בשתן + ACCR <1%. מצב שפיר (קומפלקס אמילאז-Ig) שאינו דורש בירור אגרסיבי.",
       "gist": "אמילאז גבוה + ליפאז תקין + ACCR <1% = מקרואמילאזמיה שפירה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Acute Pancreatitis Differential (Macroamylasemia)",
+      "source": "שלייזינגר (מהדורה 12), פרק 60 (Acute Pancreatitis), עמ׳ 982–983",
       "vis": null
     },
     {
@@ -1044,7 +1044,7 @@
       ],
       "takeaway": "AAA graft + דימום GI (\"herald bleed\") = פיסטולה אאורטו-אנטרית עד שהוכח אחרת! מיקום קלאסי: D3–D4. במטופל יציב: CTA דחוף.",
       "gist": "AAA graft + herald bleed -> AEF ב-D3/D4 -> CTA דחוף.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Vascular GI Bleeding (AEF)",
+      "source": "שלייזינגר (מהדורה 12), פרק 21 (Gastrointestinal Bleeding), עמ׳ 338–340; ופרק 36 (Vascular Lesions of the GI Tract), עמ׳ 553–554",
       "vis": null
     }
   ]

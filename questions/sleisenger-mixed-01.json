@@ -29,7 +29,7 @@
       ],
       "takeaway": "אבחנת EoE דורשת תסמיני ושט + ≥15 אאוזינופילים/HPF ללא חובת ניסיון PPI מוקדם; האנדוסקופיה תקינה ב-≥1/3 מהמקרים ו-5 ביופסיות דרושות לרגישות של 100%.",
       "gist": "בחשד ל-EoE חובה לקחת ≥5 ביופסיות גם מרירית תקינה; האבחנה היא ≥15 eos/HPF ללא דרישה לניסיון PPI.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 30 & 48 (Eosinophilic Esophagitis) (PDF parts 13 & 21)"
+      "source": "שלייזינגר (מהדורה 12), פרק 30 (Eosinophilic Disorders of the Gastrointestinal Tract), עמ׳ 455–457"
     },
     {
       "id": "mix01-eso-02",
@@ -57,7 +57,7 @@
       ],
       "takeaway": "Dupilumab (אנטי-IL-4Rα, 300 mg SC פעם בשבוע) הוא התרופה הביולוגית הראשונה שאושרה ל-EoE; סטרואידים מקומיים גורמים לקנדידיאזיס בעד 20% והרחבה מבוצעת בהדרגה ל-16–18 mm.",
       "gist": "Dupilumab (אנטי-IL-4Rα, 300 mg SC/wk) הוא הטיפול הביולוגי המאושר ל-EoE עמידה; אנטי-IL-5 ואנטי-IgE נכשלו.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 30 & 48 (Eosinophilic Esophagitis) (PDF parts 13 & 21)"
+      "source": "שלייזינגר (מהדורה 12), פרק 30 (Eosinophilic Disorders of the Gastrointestinal Tract), עמ׳ 457–460"
     },
     {
       "id": "mix01-mot-03",
@@ -85,7 +85,7 @@
       ],
       "takeaway": "אכלזיה Type II (IRP מוגבר + ≥20% panesophageal pressurization) היא השכיחה ביותר והמגיבה הטובה ביותר לטיפול; Type III היא העמידה ביותר.",
       "gist": "Type II achalasia (panesophageal pressurization ≥20%) היא תת-הסוג השכיח והמגיב ביותר לטיפול.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 46 (Esophageal Neuromuscular Function and Motility Disorders) (PDF parts 17 & 20)",
+      "source": "שלייזינגר (מהדורה 12), פרק 46 (Esophageal Neuromuscular Function and Motility Disorders), עמ׳ 703–705, 712–715",
       "vis": [
         {
           "type": "table",
@@ -141,7 +141,7 @@
       ],
       "takeaway": "POEM ו-LHM + Dor דומות ביעילותן לשנתיים (83% מול 82%), אך ל-POEM שיעור גבוה יותר של אזופגיטיס ארוזיבית (44% מול 29%).",
       "gist": "POEM שווה ל-LHM ביעילות לשנתיים באכלזיה, אך כרוכה בסיכון גבוה משמעותית לרפלוקס ולאזופגיטיס ארוזיבית.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 46 (Esophageal Neuromuscular Function and Motility Disorders) (PDF part 20)"
+      "source": "שלייזינגר (מהדורה 12), פרק 46 (Esophageal Neuromuscular Function and Motility Disorders), עמ׳ 715–719"
     },
     {
       "id": "mix01-sto-05",
@@ -169,7 +169,7 @@
       ],
       "takeaway": "אימות הכחדת H. pylori מומלץ בכל המטופלים באמצעות 13C-UBT או אנטיגן בצואה, לפחות 8 שבועות מתום הטיפול ולאחר הפסקת PPI/ביסמוט/אנטיביוטיקה ל-≥2 שבועות.",
       "gist": "אמת הכחדת H. pylori בכל מטופל ב-UBT או אנטיגן בצואה (לעולם לא סרולוגיה), ≥8 שבועות מתום טיפול ו-≥2 שבועות ללא PPI.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 54 (Helicobacter pylori), p. 858 (PDF part 24)"
+      "source": "שלייזינגר (מהדורה 12), פרק 54 (Gastritis and Gastropathy), עמ׳ 856–858"
     },
     {
       "id": "mix01-sto-06",
@@ -197,7 +197,7 @@
       ],
       "takeaway": "בחשיפה קודמת למקרולידים או באלרגיה לפניצילין, קו ראשון ל-H. pylori הוא טיפול מרובע עם ביסמוט + tetracycline + metronidazole + PPI ל-14 ימים (~90% הכחדה), ללא החלפה ל-doxycycline.",
       "gist": "בחשיפה למקרולידים או אלרגיה לפניצילין: טיפול מרובע עם ביסמוט ו-tetracycline ל-14 ימים (לא doxycycline, לא clarithromycin).",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 54 (Helicobacter pylori) (PDF part 24)"
+      "source": "שלייזינגר (מהדורה 12), פרק 54 (Gastritis and Gastropathy), עמ׳ 875–877"
     },
     {
       "id": "mix01-sto-07",
@@ -225,7 +225,7 @@
       ],
       "takeaway": "ב-ZES עם pH ≤ 2 ו-FSG מוגבר פי 1–9.9 מה-ULN יש לבצע תבחין סקרטין (חיובי: עלייה ≥120 pg/mL) ו/או BAO (≥15 mEq/h); רק FSG >10× ULN עם pH ≤ 2 מאשר ישירות.",
       "gist": "FSG פי 1–9.9× ULN + pH ≤ 2 מחייב תבחין סקרטין (עלייה ≥120 pg/mL) או BAO לאישור ZES.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 43 (Neuroendocrine Tumors — Zollinger-Ellison Syndrome), Fig. 43.3 (PDF part 18)",
+      "source": "שלייזינגר (מהדורה 12), פרק 43 (Neuroendocrine Tumors), עמ׳ 653–656 (Fig. 43.3)",
       "vis": [
         {
           "type": "flowchart",
@@ -277,7 +277,7 @@
       ],
       "takeaway": "ב-UGIB חריף (כולל כיב פפטי ושחמת Child-Pugh A/B), סף עירוי רסטריקטיבי של Hb < 7 g/dL משפר הישרדות ומפחית דימום חוזר בהשוואה לסף <9 g/dL.",
       "gist": "אסטרטגיית עירוי רסטריקטיבית (Hb < 7 g/dL) משפרת הישרדות ומפחיתה דימום חוזר ב-UGIB ובשחמת Child-Pugh A/B.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 21 (Gastrointestinal Bleeding) (PDF parts 9 & 10)",
+      "source": "שלייזינגר (מהדורה 12), פרק 21 (Gastrointestinal Bleeding), עמ׳ 320–322",
       "vis": [
         {
           "type": "threshold",
@@ -328,7 +328,7 @@
       ],
       "takeaway": "GBS הוא המדד המדויק ביותר לחיזוי צורך בהתערבות ב-UGIB (AUROC 0.86), ו-GBS ≤ 1 מאפשר ניהול אמבולטורי; IV erythromycin (200–400 mg) מפנה קרישים לפני EGD.",
       "gist": "GBS ≤ 1 מאפשר ניהול אמבולטורי ב-UGIB; IV erythromycin משפר ראות לפני אנדוסקופיה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 21 (Gastrointestinal Bleeding) (PDF parts 9 & 10)"
+      "source": "שלייזינגר (מהדורה 12), פרק 21 (Gastrointestinal Bleeding), עמ׳ 326–328"
     },
     {
       "id": "mix01-gib-10",
@@ -356,7 +356,7 @@
       ],
       "takeaway": "בדליות קיבה מדממות טיפול הבחירה הוא הזרקת cyanoacrylate או TIPS (בנוסף לאנטיביוטיקה וטיפול ואזואקטיבי); Terlipressin (2 mg IV q4–6h ואז 1 mg) הדגימה שיפור בהישרדות.",
       "gist": "דליות קיבה מדממות מטופלות ב-cyanoacrylate או TIPS; terlipressin (2 mg IV q4–6h) הדגימה יתרון הישרדותי.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 94 (Portal Hypertension and Variceal Bleeding), Fig. 94.18 (PDF part 43)"
+      "source": "שלייזינגר (מהדורה 12), פרק 94 (Portal Hypertension and Variceal Bleeding), עמ׳ 1575–1579 (Fig. 94.18)"
     },
     {
       "id": "mix01-sbn-11",
@@ -384,7 +384,7 @@
       ],
       "takeaway": "סקר קו ראשון לצליאק הוא tTG-IgA + total IgA; בחסר IgA יש להשלים DGP-IgG / tTG-IgG וביופסיות תריסריון לפני התחלת דיאטה נטולת גלוטן.",
       "gist": "בחסר IgA סלקטיבי, tTG-IgA עלול להיות שלילי כוזב — יש להשלים DGP-IgG / tTG-IgG וביופסיות תריסריון.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 109 (Celiac Disease) (PDF parts 50 & 51)"
+      "source": "שלייזינגר (מהדורה 12), פרק 109 (Celiac Disease), עמ׳ 1881–1883"
     },
     {
       "id": "mix01-sbn-12",
@@ -412,7 +412,7 @@
       ],
       "takeaway": "במטופל שכבר על GFD, בדיקת HLA-DQ2/DQ8 (NPV >99%) משמשת לשלילת צליאק; רק אם היא חיובית מבצעים העמסת גלוטן (3 g/day ל-2–8 שבועות).",
       "gist": "ההתוויה העיקרית ל-HLA-DQ2/DQ8 היא שלילת צליאק במטופל שכבר על GFD (NPV >99%) לפני העמסת גלוטן.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 109 (Celiac Disease) (PDF parts 50 & 51)"
+      "source": "שלייזינגר (מהדורה 12), פרק 109 (Celiac Disease), עמ׳ 1883–1885"
     },
     {
       "id": "mix01-sbn-13",
@@ -440,7 +440,7 @@
       ],
       "takeaway": "RCD2 מובחנת מ-RCD1 ב-IHC/flow ו-TCR: IELs קלונליים אברנטיים (CD3 תוך-תאי חיובי, אובדן CD8/CD3 ממברנליים >20%–50%, TCR מונוקלונלי), עמידות לסטרואידים וסיכון גבוה ל-EATL.",
       "gist": "RCD2 = IELs אברנטיים קלונליים (אובדן surface CD8/CD3 + TCR מונוקלונלי) עם סיכון גבוה ל-EATL.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 109 (Celiac Disease) (PDF parts 50 & 51)",
+      "source": "שלייזינגר (מהדורה 12), פרק 109 (Celiac Disease), עמ׳ 1887–1890",
       "vis": [
         {
           "type": "table",
@@ -501,7 +501,7 @@
       ],
       "takeaway": "באירוע ראשון של CDI, fidaxomicin פומי (200 mg BID × 10d) ו-vancomycin פומי (125 mg QID × 10d) דומים בריפוי הראשוני, אך fidaxomicin מפחית הישנות (15.4% מול 25.3%).",
       "gist": "Fidaxomicin ו-vancomycin הם קו ראשון ב-CDI; ל-fidaxomicin שיעור הישנות נמוך משמעותית (15.4% מול 25.3%).",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 114 (Clostridioides difficile Infection) (PDF parts 52 & 53)"
+      "source": "שלייזינגר (מהדורה 12), פרק 114 (Clostridioides difficile Infection), עמ׳ 1961–1967 (Box 114.2)"
     },
     {
       "id": "mix01-inf-15",
@@ -529,7 +529,7 @@
       ],
       "takeaway": "CDI פולמיננטי עם איליאוס מטופל ב-vancomycin פומי 500 mg QID + IV metronidazole + חוקני vancomycin (500 mg ב-100 mL NS) וייעוץ כירורגי מוקדם.",
       "gist": "CDI פולמיננטי + איליאוס = vancomycin 500 mg QID + IV metronidazole + חוקני vancomycin וייעוץ כירורגי מוקדם.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 114 (Clostridioides difficile Infection) (PDF parts 52 & 53)",
+      "source": "שלייזינגר (מהדורה 12), פרק 114 (Clostridioides difficile Infection), עמ׳ 1967–1972 (Box 114.3)",
       "vis": [
         {
           "type": "table",
@@ -585,7 +585,7 @@
       ],
       "takeaway": "Lymphocytic colitis (>20 IELs/100 תאים, ללא עיוות קריפטות) ו-Collagenous colitis (פס קולגן >7–10 µm) מטופלות בקו ראשון ב-budesonide 9 mg/day ל-8 שבועות (אחזקה 3–6 mg/day בהישנות) + הפסקת NSAIDs/PPI/SSRI.",
       "gist": ">20 IELs/100 תאים ללא עיוות קריפטות = Lymphocytic colitis; טיפול קו ראשון = budesonide 9 mg/day ל-8 שבועות.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 130 (Other Diseases of the Colon — Microscopic Colitis), Figs. 130.10–130.12 (PDF part 62)"
+      "source": "שלייזינגר (מהדורה 12), פרק 130 (Other Diseases of the Colon), עמ׳ 2317–2322 (Figs. 130.10–130.12)"
     },
     {
       "id": "mix01-col-17",
@@ -613,7 +613,7 @@
       ],
       "takeaway": "קוליטיס איסכמית מופיעה בשכיחות הגבוהה ביותר בכפף הטחולי (watershed) וחולפת לרוב בטיפול תומך; מעורבות ימנית מבודדת, פנקוליטיס, פריטוניטיס או פנוימטוזיס מגדירים מחלה קשה.",
       "gist": "קוליטיס איסכמית קלה (בעיקר בכפף הטחולי) מטופלת שמרנית; מעורבות מבודדת של המעי הימני מעידה על מחלה קשה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 21 & 120 (Colonic Ischemia) (PDF parts 10 & 56)"
+      "source": "שלייזינגר (מהדורה 12), פרק 120 (Intestinal Ischemia), עמ׳ 2102–2106 (Table 120.3, Fig. 120.17)"
     },
     {
       "id": "mix01-her-18",
@@ -641,7 +641,7 @@
       ],
       "takeaway": "בנשאי תסמונת לינץ׳ (MLH1/MSH2) מבצעים קולונוסקופיה מלאה כל 1–2 שנים מגיל 20–25 (או 2–5 שנים לפני המקרה הצעיר) כי 70%–80% מהגידולים פרוקסימליים והתקדמותם מואצת.",
       "gist": "לינץ׳ (MLH1/MSH2): קולונוסקופיה כל 1–2 שנים מגיל 20–25; 70%–80% מהגידולים מימין לכפף הטחולי.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 128 & 129 (Lynch Syndrome Screening & Surveillance) (PDF parts 60 & 61)"
+      "source": "שלייזינגר (מהדורה 12), פרק 129 (Colorectal Cancer), עמ׳ 2277–2280; ופרק 128 (Colonic Polyps and Polyposis Syndromes), עמ׳ 2258–2260"
     },
     {
       "id": "mix01-her-19",
@@ -669,7 +669,7 @@
       ],
       "takeaway": "ב-FAP, סיווג Spigelman (מספר, גודל, היסטולוגיה, דיספלזיה) מנחה מעקב תריסריון מגיל 25–30; Stage IV (9–12 נק׳) מחייב הערכה כירורגית.",
       "gist": "Spigelman Stage IV (9–12 נקודות) ב-FAP דורש הערכה כירורגית בשל סיכון גבוה לסרטן תריסריון.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 127 & 128 (FAP & Spigelman Classification), Table 128.10 (PDF parts 59 & 60)",
+      "source": "שלייזינגר (מהדורה 12), פרק 128 (Colonic Polyps and Polyposis Syndromes), עמ׳ 2248–2252 (Table 128.10)",
       "vis": [
         {
           "type": "table",
@@ -729,7 +729,7 @@
       ],
       "takeaway": "PJS (גן STK11/LKB1, AD) כרוכה בסיכון ממאירות מצטבר של 93% (שד, מעי, לבלב, קיבה) ומחייבת סקר לבלב ב-MRI/MRCP או EUS מגיל 30–35 ללא תלות בסיפור משפחתי.",
       "gist": "PJS (STK11/LKB1) = סיכון ממאירות של 93%; חובה סקר לבלב (MRCP/EUS) מגיל 30–35 ומעקב מעי דק מגיל 10.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 128 (Peutz-Jeghers Syndrome), Table 128.12 (PDF parts 59 & 60)"
+      "source": "שלייזינגר (מהדורה 12), פרק 128 (Colonic Polyps and Polyposis Syndromes), עמ׳ 2255–2257 (Table 128.12)"
     },
     {
       "id": "mix01-ibd-21",
@@ -757,7 +757,7 @@
       ],
       "takeaway": "ב-ASUC, מעריכים תגובה לסטרואידים IV ביום 3 (>8 יציאות/יום או CRP >45 mg/L) ומתחילים טיפול הצלה ב-Infliximab או Cyclosporine (יעילות דומה) עם ייעוץ כירורגי.",
       "gist": "כישלון סטרואידים IV ביום 3 ב-ASUC מחייב טיפול הצלה ב-Infliximab או Cyclosporine וייעוץ כירורגי.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 117 & 118 (Ulcerative Colitis & Management of IBD), Figs. 117.16 & 118.4 (PDF parts 54 & 55)",
+      "source": "שלייזינגר (מהדורה 12), פרק 117 (Epidemiology, Pathogenesis, and Diagnosis of IBD), עמ׳ 2021–2024 (Fig. 117.16); ופרק 118 (Management of IBD), עמ׳ 2045–2052",
       "vis": [
         {
           "type": "flowchart",
@@ -809,7 +809,7 @@
       ],
       "takeaway": "לאחר כריתה איליאו-צקלית בקרוהן, קולונוסקופיה ב-6–12 חודשים מדורגת בציון Rutgeerts; ציון ≥i2 (>5 אפטות) מגדיר הישנות משמעותית ומחייב הסלמת טיפול.",
       "gist": "Rutgeerts ≥i2 (>5 אפטות ב-6–12 חודשים לאחר ניתוח בקרוהן) מחייב הסלמת טיפול.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 118 (Management of IBD), Fig. 118.7 & Table 118.7 (PDF part 55)",
+      "source": "שלייזינגר (מהדורה 12), פרק 118 (Management of Inflammatory Bowel Diseases), עמ׳ 2066–2067 (Fig. 118.7, Table 118.7)",
       "vis": [
         {
           "type": "table",
@@ -870,7 +870,7 @@
       ],
       "takeaway": "בקרוהן פריאנלי: הערכה ב-MRI/EUS/EUA (עדיף על CT), ניקוז אבצס + seton + ciprofloxacin/metronidazole תחילה, ורק אז Infliximab; הימנע מפיסטולוטומיה מורכבת.",
       "gist": "קרוהן פריאנלי: ניקוז אבצס/seton + אנטיביוטיקה לפני Infliximab; הערכה ב-MRI/EUS/EUA.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 118 & 130 (Perianal Fistulizing Crohn Disease) (PDF parts 55 & 62)"
+      "source": "שלייזינגר (מהדורה 12), פרק 118 (Management of Inflammatory Bowel Diseases), עמ׳ 2058–2060, 2065–2066; ופרק 131 (Anorectal Diseases), עמ׳ 2333–2335"
     },
     {
       "id": "mix01-pan-24",
@@ -898,7 +898,7 @@
       ],
       "takeaway": "Type 2 AIP (IDCP) מתאפיינת ב-GELs נויטרופיליים, IgG4 תקין, היעדר מעורבות חוץ-לבלבית, קשר ל-IBD (~15%) והישנות נדירה — בניגוד ל-Type 1 AIP (IgG4-related disease).",
       "gist": "Type 2 AIP = GELs + IgG4 תקין + קשר ל-IBD + הישנות נדירה; Type 1 AIP = IgG4 >2× ULN + storiform fibrosis + איברים נוספים.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 61 (Chronic & Autoimmune Pancreatitis), Box 61.2 & ICDC Criteria (PDF part 28)",
+      "source": "שלייזינגר (מהדורה 12), פרק 61 (Chronic Pancreatitis), עמ׳ 1004–1008 (Box 61.2, Table 61.1)",
       "vis": [
         {
           "type": "table",
@@ -959,7 +959,7 @@
       ],
       "takeaway": "MCN: אישה בגיל ~50 (~95% נשים), גוף/זנב הלבלב, הסתיידות היקפית, ללא קשר לצינור הלבלב הראשי, נוזל צמיגי עם CEA גבוה ועמילאז נמוך.",
       "gist": "ציסטה בגוף/זנב באישה בת 50 ללא קשר לצינור הלבלב + CEA גבוה + עמילאז נמוך = MCN.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 62 (Pancreatic Cystic Neoplasms — MCN & IPMN), Figs. 62.8 & 62.12 (PDF part 29)"
+      "source": "שלייזינגר (מהדורה 12), פרק 62 (Pancreatic Cancer, Cystic Neoplasms, and Other Tumors), עמ׳ 1042–1045 (Figs. 62.8, 62.12)"
     },
     {
       "id": "mix01-bil-26",
@@ -987,7 +987,7 @@
       ],
       "takeaway": "PBC מאובחנת ב-≥2/3 (ALP מוגבר כרונית, AMA ≥1:40 נגד PDC-E2, ביופסיה) ללא חובת ביופסיה כששני הראשונים מתקיימים; טיפול קו ראשון = UDCA 13–15 mg/kg/day.",
       "gist": "כולסטזיס כרונית + AMA ≥1:40 + US ללא חסימה מאשרים PBC ללא ביופסיה; קו ראשון = UDCA 13–15 mg/kg/day.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 65 & 93 (Primary Biliary Cholangitis), p. 1549 (PDF parts 30 & 42)"
+      "source": "שלייזינגר (מהדורה 12), פרק 93 (Primary Biliary Cholangitis), עמ׳ 1546–1551"
     },
     {
       "id": "mix01-bil-27",
@@ -1015,7 +1015,7 @@
       ],
       "takeaway": "בדלקת לבלב אבניתית ללא כולנגיטיס/חסימת מרה אין אינדיקציה ל-ERCP דחוף; בדלקת קלה מבצעים כריתת כיס מרה באותו אשפוז, ואילו בכולנגיטיס — ERCP תוך 48 שעות.",
       "gist": "בדלקת לבלב אבניתית קלה ללא כולנגיטיס/חסימה: ללא ERCP דחוף + כריתת כיס מרה באותו אשפוז.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 60 & 62 (Urgent ERCP & Gallstone Pancreatitis) (PDF parts 27 & 29)"
+      "source": "שלייזינגר (מהדורה 12), פרק 60 (Acute Pancreatitis), עמ׳ 987–990; ופרק 68 (Treatment of Gallstone Disease), עמ׳ 1146–1149"
     },
     {
       "id": "mix01-liv-28",
@@ -1043,7 +1043,7 @@
       ],
       "takeaway": "SBP (PMN ≥250/mm³): אנטיביוטיקה מיידית + אלבומין 1.5 g/kg יום 1 ו-1 g/kg יום 3 (מפחית תמותה מ-30% ל-10%) + ניקור ביקורת ב-48 שעות (ירידה <25% ב-PMN = כישלון).",
       "gist": "SBP: אנטיביוטיקה מיידית + אלבומין 1.5 g/kg (יום 1) ו-1 g/kg (יום 3) + ניקור חוזר ב-48 שעות (יעד ירידה ≥25% ב-PMN).",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 95 (Ascites and Spontaneous Bacterial Peritonitis), Fig. 95.5, p. 1596 (PDF part 43)",
+      "source": "שלייזינגר (מהדורה 12), פרק 95 (Ascites and Spontaneous Bacterial Peritonitis), עמ׳ 1594–1597 (Fig. 95.5)",
       "vis": [
         {
           "type": "flowchart",
@@ -1095,7 +1095,7 @@
       ],
       "takeaway": "HRS-AKI אינה דורשת Cr >1.5 mg/dL (מספיקה עלייה ≥0.3 ב-48 שעות ללא תגובה לאלבומין 48h); Terlipressin + אלבומין יעילים (32% מול 17% ב-CONFIRM) אך מחייבים ניטור SpO2/אקו בשל סיכון לבצקת ריאות.",
       "gist": "HRS-AKI מאובחנת כבר בעליית Cr ≥0.3 ב-48h; terlipressin + אלבומין יעילים אך כרוכים בסיכון לבצקת ריאות (ניטור SpO2).",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 96 (Hepatorenal Syndrome), Box 96.2 & CONFIRM Trial, p. 1604 (PDF part 43)"
+      "source": "שלייזינגר (מהדורה 12), פרק 96 (Hepatic Encephalopathy, HRS, HPS, and Other Systemic Complications), עמ׳ 1602–1605 (Box 96.2)"
     },
     {
       "id": "mix01-liv-30",
@@ -1123,7 +1123,7 @@
       ],
       "takeaway": "במחלת וילסון חריפה: המוליזה לא-אימונית, ALP/TB <4 ו-AST/ALT >2.2; צירולופלזמין תקין (במיוחד בשיטה אימונולוגית או בדלקת) אינו שולל את האבחנה.",
       "gist": "ALP/TB <4 + AST/ALT >2.2 + המוליזה = חשד גבוה לווילסון; צירולופלזמין תקין אינו שולל אבחנה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 78 & 97 (Wilson Disease & Acute Liver Failure), Table 78.1 (PDF parts 35 & 44)"
+      "source": "שלייזינגר (מהדורה 12), פרק 78 (Wilson Disease), עמ׳ 1281–1285 (Table 78.1); ופרק 97 (Acute Liver Failure), עמ׳ 1619"
     }
   ]
 }

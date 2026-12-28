@@ -29,7 +29,7 @@
       ],
       "takeaway": "גלי האטה (ICC): קיבה 3/דקה, תריסריון 12/דקה, אילאום 8/דקה. MMC Phase III מתווך על ידי motilin (ו-erythromycin כאגוניסט) ומופסק באכילה.",
       "gist": "קיבה 3/דקה, תריסריון 12/דקה; MMC Phase III = motilin בצום, מופסק באכילה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., GI Motility & Smooth Muscle Physiology",
+      "source": "שלייזינגר (מהדורה 12), פרק 101 (Small Intestinal Motor and Sensory Function and Dysfunction), עמ׳ 1700–1705; ופרק 52 (Gastric Neuromuscular Function), עמ׳ 805–807",
       "vis": null
     },
     {
@@ -58,7 +58,7 @@
       ],
       "takeaway": "Faecalibacterium prausnitzii הוא חיידק מגן אנטי-דלקתי (ירידתו קשורה להישנות CD). NOD2 -> קרוהן אילאלי/Paneth; IL-10R -> VEO-IBD; α4β7-MAdCAM-1 -> vedolizumab.",
       "gist": "F. prausnitzii הוא מגן (חסר שלו = התלקחות), לא פתוגן.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Pathogenesis of IBD",
+      "source": "שלייזינגר (מהדורה 12), פרק 117 (Epidemiology, Pathogenesis, and Diagnosis of Inflammatory Bowel Diseases), עמ׳ 2010–2016",
       "vis": null
     },
     {
@@ -87,7 +87,7 @@
       ],
       "takeaway": "PRSS1 = AD gain-of-function בטריפסינוגן + סיכון גבוה ל-PDAC (סקר מגיל 40). סקרטין (תאי S) -> ביקרבונט דוקטלי; CCK (תאי I) -> אנזימים אצינריים; enterokinase -> שפעול בתריסריון.",
       "gist": "PRSS1 = AD gain-of-function + סיכון PDAC; סקרטין = HCO₃⁻; CCK = אנזימים.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Pancreatic Physiology & Hereditary Pancreatitis",
+      "source": "שלייזינגר (מהדורה 12), פרק 58 (Exocrine Pancreatic Secretion), עמ׳ 932–938; ופרק 59 (Genetic Disorders of the Pancreas), עמ׳ 944–951",
       "vis": null
     },
     {
@@ -116,7 +116,7 @@
       ],
       "takeaway": "PDGFRA D842V ב-GIST = עמידות ראשונית ל-imatinib -> avapritinib במחלה מתקדמת. DOG1 הוא הסמן הרגיש ביותר; אין צורך בדיסקציית בלוטות ב-GIST.",
       "gist": "GIST + PDGFRA D842V = עמיד ל-imatinib -> avapritinib.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Gastrointestinal Stromal Tumors",
+      "source": "שלייזינגר (מהדורה 12), פרק 42 (Gastrointestinal Stromal Tumors), עמ׳ 634–641",
       "vis": null
     },
     {
@@ -145,7 +145,7 @@
       ],
       "takeaway": "כריתת אילאום <100 cm -> שלשול חומצות מרה -> cholestyramine עוזר. כריתת אילאום >100 cm -> דלדול מאגר וסטאטוריאה -> cholestyramine מחמיר סטאטוריאה!",
       "gist": "אילאום <100 cm = cholestyramine; >100 cm = סטאטוריאה (cholestyramine מחמיר).",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Short Bowel Syndrome & Bile Acid Malabsorption",
+      "source": "שלייזינגר (מהדורה 12), פרק 108 (Short Bowel Syndrome), עמ׳ 1860–1864; ופרק 106 (Maldigestion and Malabsorption), עמ׳ 1815–1817",
       "vis": [
         {
           "type": "table",
@@ -196,7 +196,7 @@
       ],
       "takeaway": "Chicago v4.0 (עם IRP תקין): DES = ≥20% בליעות עם DL <4.5s; Jackhammer = ≥20% בליעות עם DCI >8,000. אכלזיה סוג III מחייבת IRP מוגבר.",
       "gist": "IRP תקין + ≥20% DL <4.5s = DES; DCI >8000 = Jackhammer.",
-      "source": "Chicago Classification v4.0 (2021) / Sleisenger 12th Ed.",
+      "source": "שלייזינגר (מהדורה 12), פרק 46 (Esophageal Neuromuscular Function and Motility Disorders), עמ׳ 703–706; וסיווג Chicago v4.0 (Yadlapati et al., Neurogastroenterol Motil 2021)",
       "vis": [
         {
           "type": "table",
@@ -252,7 +252,7 @@
       ],
       "takeaway": "IAS (שריר חלק) = 70%–85% מלחץ המנוחה -> דליפה פסיבית. EAS (שריר משורטט/pudendal) = לחץ כיווץ -> urge incontinence. בכישלון שמרני/ביופידבק -> SNS.",
       "gist": "לחץ מנוחה נמוך + דליפה פסיבית = IAS; טיפול מתקדם = SNS.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Fecal Incontinence",
+      "source": "שלייזינגר (מהדורה 12), פרק 19 (Fecal Incontinence), עמ׳ 280–289",
       "vis": null
     },
     {
@@ -281,7 +281,7 @@
       ],
       "takeaway": "DOAC לפני פעולה בסיכון גבוה (EMR/ספינקטרוטומיה/PEG): הפסקה 48–72 שעות (ארוך יותר ב-dabigatran + אי-ספיקת כליות), ללא גישור ב-LMWH, וחידוש לאחר 24–72 שעות.",
       "gist": "EMR + apixaban = הפסקה ~48h ללא גישור LMWH.",
-      "source": "ESGE / ASGE Guidelines on Endoscopy in Patients on Antithrombotic Therapy (2021)",
+      "source": "הנחיות ESGE/BSG לאנדוסקופיה תחת נוגדי קרישה ונוגדי טסיות — Veitch et al., Endoscopy 2021;53:947–969",
       "vis": null
     },
     {
@@ -310,7 +310,7 @@
       ],
       "takeaway": "Emergent EGD (<2–6h): סוללת כפתור בוושט, עצם חד בוושט, או חסימת ושט מלאה (ריור). Urgent (<24h): חסימת ושט חלקית, מגנטים, עצם חד או >6 cm בקיבה.",
       "gist": "Emergent (<2–6h) = סוללת כפתור בוושט / עצם חד בוושט / חוסר יכולת לבלוע רוק.",
-      "source": "ASGE / ESGE Guidelines on Management of Ingested Foreign Bodies",
+      "source": "שלייזינגר (מהדורה 12), פרק 28 (Foreign Bodies, Bezoars, and Caustic Ingestions), עמ׳ 429–436",
       "vis": null
     },
     {
@@ -339,7 +339,7 @@
       ],
       "takeaway": "תחת חמצן משלים, קפנוגרפיה מזהה אפנאה מוקדם הרבה יותר מ-SpO₂. ל-propofol אין אנטידוט; naloxone/flumazenil קצרי טווח (סיכון לרנרקוטיזציה).",
       "gist": "חמצן משלים ממסך SpO₂ -> קפנוגרפיה מוקדמת יותר; אין אנטידוט לפרופופול.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Endoscopic Sedation",
+      "source": "שלייזינגר (מהדורה 12), פרק 40 (Preparation for and Complications of GI Endoscopy), עמ׳ 607–608",
       "vis": null
     },
     {
@@ -368,7 +368,7 @@
       ],
       "takeaway": "PPES: כאב ממוקם + חום + לויקוציטוזיס 12h–5d אחרי hot snare + ללא אוויר חופשי ב-CT. טיפול שמרני (NPO + IV fluids + אנטיביוטיקה) — להימנע מניתוח ומקולונוסקופיה חוזרת!",
       "gist": "אחרי hot snare + כאב/חום + אין אוויר חופשי ב-CT = PPES -> טיפול שמרני.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Complications of Colonoscopy",
+      "source": "שלייזינגר (מהדורה 12), פרק 40 (Preparation for and Complications of GI Endoscopy), עמ׳ 610–611",
       "vis": null
     },
     {
@@ -397,7 +397,7 @@
       ],
       "takeaway": "יאטרוגנית = ושט צווארי (Killian); Boerhaave = פוסטרו-לטרלי שמאלי דיסטלי. הדמיה ראשונה = CT עם חומר ניגוד מסיס במים (לא בריום!).",
       "gist": "יאטרוגני = Killian; Boerhaave = דיסטלי שמאלי פוסטרו-לטרלי; הדמיה = CT מסיס במים.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Esophageal Perforation",
+      "source": "שלייזינגר (מהדורה 12), פרק 47 (Esophageal Disorders Caused by Medications, Trauma, and Infection), עמ׳ 724–726",
       "vis": null
     },
     {
@@ -426,7 +426,7 @@
       ],
       "takeaway": "EUS שכבה 3 (היפראקואית) = submucosa (ליפומה היפראקואית, NET). שכבה 4 (היפואקואית) = muscularis propria (GIST מול ליומיומה) -> אבחנה ב-EUS-FNB.",
       "gist": "EUS שכבה 4 היפואקואי = GIST/ליומיומה -> EUS-FNB; שכבה 3 היפראקואי = ליפומה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Endoscopic Ultrasound (SEL)",
+      "source": "שלייזינגר (מהדורה 12), פרק 40 (Preparation for and Complications of GI Endoscopy), עמ׳ 613; ופרק 42 (Gastrointestinal Stromal Tumors), עמ׳ 638–639",
       "vis": [
         {
           "type": "table",
@@ -486,7 +486,7 @@
       ],
       "takeaway": "Piecemeal EMR של פוליפ ≥20 mm -> חובה קולונוסקופיית מעקב (SC1) כעבור 6 חודשים (גם לאחר צריבת שוליים). לפוליפים <10 mm -> cold snare.",
       "gist": "Piecemeal EMR ≥20 mm = מעקב ב-6 חודשים; <10 mm = cold snare.",
-      "source": "USMSTF 2020 / ESGE Polypectomy Guidelines",
+      "source": "שלייזינגר (מהדורה 12), פרק 128 (Colonic Polyps and Polyposis Syndromes), עמ׳ 2239–2243; והנחיות USMSTF (Gupta et al., Gastrointest Endosc 2020;91:463–485)",
       "vis": null
     },
     {
@@ -515,7 +515,7 @@
       ],
       "takeaway": "King's College בפרצטמול: pH עורקי <7.30 (לבדו!) או שלישיית INR >6.5 + Cr >3.4 + HE III–IV. NAC מועיל גם באיחור וגם ב-non-acetaminophen ALF מוקדם.",
       "gist": "ALF פרצטמול: pH <7.30 לבדו = קריטריון השתלה דחופה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Acute Liver Failure",
+      "source": "שלייזינגר (מהדורה 12), פרק 97 (Acute Liver Failure), עמ׳ 1619–1626 (Fig. 97.5)",
       "vis": [
         {
           "type": "table",
@@ -566,7 +566,7 @@
       ],
       "takeaway": "ACLF (EASL-CLIF) = דלקת סיסטמית + כשלי איברים + תמותה גבוהה ל-28 יום. טריגרים עיקריים: זיהום ואלכוהול. MELD ממעיט בסיכון -> CLIF-C ACLF; שקול חלון להשתלת כבד.",
       "gist": "ACLF-3 = כשלי איברים מרובים, תמותה >70% ל-28d, טריגר זיהום/אלכוהול, שקול LT.",
-      "source": "EASL Clinical Practice Guidelines on ACLF (2023) / Sleisenger 12th Ed.",
+      "source": "שלייזינגר (מהדורה 12), פרק 76 (Cirrhosis and Its Sequelae), עמ׳ 1266–1268 (Table 76.3); והנחיות EASL ל-ACLF (J Hepatol 2023;79:461–491)",
       "vis": null
     },
     {
@@ -595,7 +595,7 @@
       ],
       "takeaway": "HBsAg− / anti-HBc+ תחת anti-CD20 (rituximab) = סיכון גבוה (>10%) לרה-אקטיבציה -> פרופילקסיס ב-entecavir/TDF/TAF למשך 12–18 חודשים לאחר תום הטיפול.",
       "gist": "Isolated anti-HBc+ + rituximab -> חובה פרופילקסיס ETV/TDF/TAF ל-12–18 חודשים אחרי.",
-      "source": "AGA / AASLD / EASL HBV Reactivation Guidelines (2025)",
+      "source": "שלייזינגר (מהדורה 12), פרק 81 (Hepatitis B), עמ׳ 1341–1343; והנחיות AGA לרה-אקטיבציה של HBV (Ali et al., Gastroenterology 2025)",
       "vis": null
     },
     {
@@ -624,7 +624,7 @@
       ],
       "takeaway": "HBsAg+ / IgM anti-HBc− / HDV RNA+ = HDV superinfection (>80% כרוניות, התקדמות מהירה לשחמת). Bulevirtide = חוסם קולטן NTCP (כניסת נגיף).",
       "gist": "IgM anti-HBc(-) + HDV(+) = superinfection (>80% כרוניות); bulevirtide = חוסם NTCP.",
-      "source": "EASL HDV Clinical Practice Guidelines (2023) / Sleisenger 12th Ed.",
+      "source": "שלייזינגר (מהדורה 12), פרק 83 (Hepatitis D), עמ׳ 1378–1384; והנחיות EASL להפטיטיס D (J Hepatol 2023;79:433–460)",
       "vis": null
     },
     {
@@ -653,7 +653,7 @@
       ],
       "takeaway": "HEV כרוני (גנוטיפ 3, זואונוטי) במושתלים: מאבחנים ב-HEV RNA (לא רק IgM). טיפול: הפחתת דיכוי חיסוני -> ribavirin ל-12 שבועות. גנוטיפ 1 = חריף וקטלני בטרימסטר 3.",
       "gist": "מושתל + HEV RNA+ >3 חודשים = גנוטיפ 3 כרוני -> הורדת אימונוסופרסיה -> ribavirin.",
-      "source": "EASL HEV Clinical Practice Guidelines / Sleisenger 12th Ed.",
+      "source": "שלייזינגר (מהדורה 12), פרק 84 (Hepatitis E), עמ׳ 1388–1391",
       "vis": null
     },
     {
@@ -682,7 +682,7 @@
       ],
       "takeaway": "AIH בשחמת = אסור budesonide (רק prednisone/prednisolone). תכנון הריון = אסור MMF (טרטוגני!), מותר prednisone + azathioprine.",
       "gist": "AIH + שחמת = לא budesonide; תכנון הריון = לא MMF -> prednisone + AZA.",
-      "source": "EASL AIH Guidelines (2025) / AASLD AIH Guidelines",
+      "source": "שלייזינגר (מהדורה 12), פרק 92 (Autoimmune Hepatitis), עמ׳ 1535–1539; והנחיות EASL/AASLD ל-AIH",
       "vis": null
     },
     {
@@ -711,7 +711,7 @@
       ],
       "takeaway": "PBC: anti-gp210 = פרוגנוזה גרועה יותר. OCA אסורה בשחמת דקומפנסציונית (Child B/C) או יתר לחץ פורטלי. קו שני חדשני ללא דקומפנסציה: PPAR agonists (elafibranor/seladelpar/bezafibrate).",
       "gist": "PBC: anti-gp210 = אגרסיבי; OCA אסורה בשחמת דקומפנסציונית / PHTN.",
-      "source": "AASLD / EASL PBC Guidelines (2024–2025) & FDA Boxed Warning",
+      "source": "שלייזינגר (מהדורה 12), פרק 93 (Primary Biliary Cholangitis), עמ׳ 1549–1553; ועדכון הנחיות AASLD/EASL ל-PBC (2024–2025)",
       "vis": null
     },
     {
@@ -740,7 +740,7 @@
       ],
       "takeaway": "PSC-IBD: קולונוסקופיה שנתית מיד מהאבחנה + MRI/MRCP (± CA 19-9) שנתי. אסור UDCA במינון גבוה (28–30 mg/kg). היצרות רלוונטית -> ERCP עם brush+FISH והרחבת בלון.",
       "gist": "PSC: MRCP שנתי + קולונוסקופיה שנתית מהיום הראשון; אסור UDCA גבוה.",
-      "source": "AASLD / EASL PSC Guidelines (2022–2023)",
+      "source": "שלייזינגר (מהדורה 12), פרק 70 (Primary and Secondary Sclerosing Cholangitis), עמ׳ 1176–1182; והנחיות AASLD/EASL ל-PSC (2022–2023)",
       "vis": null
     },
     {
@@ -769,7 +769,7 @@
       ],
       "takeaway": "Todani Type I (הנפוצה ביותר) ו-IV + AUPBD = סיכון גבוה ל-CCA/סרטן כיס מרה -> כריתה שלמה של הציסטה + Roux-en-Y hepaticojejunostomy.",
       "gist": "Todani I/IV + AUPBD -> כריתת ציסטה מלאה + hepaticojejunostomy.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Cystic Diseases of the Biliary Tract",
+      "source": "שלייזינגר (מהדורה 12), פרק 64 (Anatomy, Histology, Embryology, Developmental Anomalies, and Pediatric Disorders of the Biliary Tract), עמ׳ 1072–1076 (Fig. 64.7)",
       "vis": null
     },
     {
@@ -798,7 +798,7 @@
       ],
       "takeaway": "HCA בגבר (בכל גודל!) או באישה ≥5 cm / β-catenin+ -> כריתה. FNH: אוגרת בשלב הפטוביליארי, שפירה לחלוטין (לא מפסיקים גלולות).",
       "gist": "HCA בגבר = כריתה בכל גודל; FNH = אוגרת ב-Eovist ולא מפסיקים גלולות.",
-      "source": "ACG Clinical Guideline: Focal Liver Lesions (2024)",
+      "source": "שלייזינגר (מהדורה 12), פרק 98 (Hepatic Tumors and Cysts), עמ׳ 1645–1651; והנחיות ACG לנגעים כבדיים מוקדיים (Frenette et al., Am J Gastroenterol 2024;119:1235–1271)",
       "vis": null
     },
     {
@@ -827,7 +827,7 @@
       ],
       "takeaway": "ICP: חומצות מרה ≥100 µmol/L -> סיכון גבוה ל-stillbirth (יילוד מוקדם). UDCA קו ראשון; cholestyramine מסכן בחסר ויטמין K ודימום עוברי. AFLP = היפוגליקמיה + קואגולופתיה.",
       "gist": "ICP ≥100 µmol/L = סיכון stillbirth; UDCA קו ראשון; cholestyramine -> חסר ויטמין K.",
-      "source": "SMFM / EASL Liver Disease in Pregnancy Guidelines (2023)",
+      "source": "שלייזינגר (מהדורה 12), פרק 38 (GI and Hepatic Disorders in the Pregnant Patient), עמ׳ 584–588; והנחיות EASL למחלות כבד בהריון (J Hepatol 2023)",
       "vis": null
     },
     {
@@ -856,7 +856,7 @@
       ],
       "takeaway": "STRIDE-II: קצר = תגובה קלינית; בינוני = רמיסיה קלינית + CRP/קלפרוטקטין תקין; ארוך = ריפוי אנדוסקופי + QoL. היסטולוגי (UC) וטרנסמורלי (CD) = adjuncts בלבד.",
       "gist": "STRIDE-II: CRP/Calprotectin = בינוני; אנדוסקופי = ארוך; היסטולוגי/טרנסמורלי = adjunct.",
-      "source": "STRIDE-II Consensus (Turner et al., Gastroenterology 2021)",
+      "source": "קונצנזוס STRIDE-II — Turner et al., Gastroenterology 2021;160:1570–1583",
       "vis": [
         {
           "type": "flowchart",
@@ -895,7 +895,7 @@
       ],
       "takeaway": "כל חולה IBD מאושפז זקוק ל-LMWH מניעתי (גם עם דימום רקטלי לא-מסיבי). מעכבי JAK: סיכון לזוסטר/שומנים, ויש להימנע כשניתן בבני ≥65 או עם סיכון VTE/MACE.",
       "gist": "IBD מאושפז = חובה LMWH; מעכבי JAK = זהירות בגיל ≥65/VTE וחיסון Shingrix.",
-      "source": "ECCO Guidelines / ORAL Surveillance & OCTAVE Trials",
+      "source": "שלייזינגר (מהדורה 12), פרק 118 (Management of IBD), עמ׳ 2062–2063; ומחקרי OCTAVE (NEJM 2017;376:1723–1736) ו-ORAL Surveillance (NEJM 2022)",
       "vis": null
     },
     {
@@ -924,7 +924,7 @@
       ],
       "takeaway": "SCENIC/ECCO: נגע דיספלסטי (גם HGD!) בעל גבולות ברורים שנכרת אנדוסקופית במלואו (ללא דיספלזיה סביב) -> מעקב אנדוסקופי הדוק, לא קולקטומיה מיידית.",
       "gist": "IBD + נגע HGD מוגדר שנכרת שלם = מעקב הדוק (לא קולקטומיה).",
-      "source": "SCENIC Consensus / ECCO Colorectal Cancer Surveillance Guidelines (2023)",
+      "source": "שלייזינגר (מהדורה 12), פרק 129 (Colorectal Cancer), עמ׳ 2280–2282; קונצנזוס SCENIC (Gastroenterology 2015;148:639–651) והנחיות ECCO (2023)",
       "vis": null
     },
     {
@@ -953,7 +953,7 @@
       ],
       "takeaway": "AGA 2024: דיאטה ים-תיכונית כברירת מחדל ל-IBD; EEN ו-CDED+PEN להשראת רמיסיה ב-CD (לא ב-UC). הגבלת סיבים גסים רק בהיצרות סימפטומטית.",
       "gist": "AGA 2024: ים-תיכונית לכולם; EEN/CDED לקרוהן (לא UC); סיבים מוגבלים רק בהיצרות.",
-      "source": "AGA Clinical Practice Update on Diet and Nutritional Therapies in IBD (2024)",
+      "source": "עדכון קליני AGA לתזונה ב-IBD — Hashash et al., Gastroenterology 2024;166:521–532",
       "vis": null
     },
     {
@@ -982,7 +982,7 @@
       ],
       "takeaway": "דלקת ב-rectal cuff עם פאוץ׳ תקין = Cuffitis -> נרות 5-ASA. פאוצ׳יטיס כרונית עמידה (CARP) -> vedolizumab (מחקר EARNEST).",
       "gist": "Cuffitis = נרות 5-ASA; CARP = vedolizumab (EARNEST).",
-      "source": "EARNEST Trial (NEJM 2023) / AGA Pouchitis Guidelines (2024)",
+      "source": "שלייזינגר (מהדורה 12), פרק 119 (Ileostomies, Colostomies, and Anastomoses), עמ׳ 2085–2088; מחקר EARNEST (NEJM 2023;388:1191–1200) והנחיות AGA ל-Pouchitis (2024)",
       "vis": null
     },
     {
@@ -1011,7 +1011,7 @@
       ],
       "takeaway": "קרוהן לאחר ניתוח בסיכון גבוה (עישון, חודרני, ≥2 ניתוחים, גיל <30) -> פרופילקסיס ביולוגי תוך 4 שבועות + הפסקת עישון. 5-ASA ו-budesonide לא יעילים.",
       "gist": "CD פוסט-אופ סיכון גבוה -> ביולוגי תוך 4 שבועות + הפסקת עישון.",
-      "source": "AGA / ECCO Post-Operative Crohn's Disease Guidelines",
+      "source": "שלייזינגר (מהדורה 12), פרק 118 (Management of Inflammatory Bowel Diseases), עמ׳ 2066–2067",
       "vis": null
     },
     {
@@ -1040,7 +1040,7 @@
       ],
       "takeaway": "שחמת: אל תגביל חלבון (1.2–1.5 g/kg/day) + ארוחת לילה מאוחרת! Prealbumin/albumin לא אמינים -> הערך ב-SGA, handgrip או CT L3-SMI.",
       "gist": "שחמת: 1.2–1.5 g/kg חלבון + ארוחת לילה; prealbumin/BMI לא אמינים.",
-      "source": "EASL / AASLD Clinical Practice Guidelines on Nutrition in Chronic Liver Disease",
+      "source": "שלייזינגר (מהדורה 12), פרק 6 (Nutritional Principles and Assessment), עמ׳ 87–90; והנחיות EASL/AASLD לתזונה בשחמת",
       "vis": null
     },
     {
@@ -1069,7 +1069,7 @@
       ],
       "takeaway": "PEG שלא נדחף/מסתובב + התנגדות לשטיפה + דליפה = Buried Bumper Syndrome -> הפסק הזנה מיד, אמת ב-EGD/CT והוצא את הצינורית.",
       "gist": "PEG תקוע + התנגדות לשטיפה = Buried Bumper Syndrome -> הפסק הזנה + EGD/CT.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Enteral Nutrition & PEG Complications",
+      "source": "שלייזינגר (מהדורה 12), פרק 7 (Nutritional Management), עמ׳ 103–107",
       "vis": null
     },
     {
@@ -1098,7 +1098,7 @@
       ],
       "takeaway": "כאב נקודתי בגבול ה-rectus שגובר בכיווץ דופן הבטן = סימן Carnett חיובי -> ACNES -> הזרקת lidocaine (± סטרואיד) לנקודת הכאב.",
       "gist": "Carnett(+) = כאב דופן הבטן (ACNES) -> הזרקת לידוקאין מקומית.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chronic Abdominal Wall Pain (ACNES)",
+      "source": "שלייזינגר (מהדורה 12), פרק 13 (Chronic Abdominal Pain), עמ׳ 198–200",
       "vis": null
     },
     {
@@ -1127,7 +1127,7 @@
       ],
       "takeaway": "Levator ani syndrome = כאב ≥30 דקות + רגישות puborectalis -> ביופידבק קו ראשון. Proctalgia fugax = כאב חולף (<30 דקות) -> הרגעה / salbutamol.",
       "gist": "כאב רקטלי ≥30 דק׳ + רגישות puborectalis = Levator ani -> ביופידבק.",
-      "source": "Rome IV Anorectal Disorders / Sleisenger 12th Ed.",
+      "source": "שלייזינגר (מהדורה 12), פרק 131 (Anorectal Diseases), עמ׳ 2339–2341",
       "vis": null
     },
     {
@@ -1156,7 +1156,7 @@
       ],
       "takeaway": "Tropical sprue: שהות בטרופיק + שלשול + אנמיה מגלובלסטית (פולאט/B12) + tTG שלילי + מעורבות אילאום -> tetracycline/doxycycline + פולאט ל-3–6 חודשים.",
       "gist": "טרופיק + מגלובלסטית + מעורבות אילאום + tTG(-) = Tropical sprue -> טטרציקלין+פולאט.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Tropical Sprue",
+      "source": "שלייזינגר (מהדורה 12), פרק 110 (Tropical Diarrhea and Malabsorption), עמ׳ 1900–1904 (Fig. 110.7)",
       "vis": null
     },
     {
@@ -1185,7 +1185,7 @@
       ],
       "takeaway": "CHS: ריפוי דפיניטיבי = הפסקת קנאביס ל-≥6 חודשים; חריפית = haloperidol / capsaicin מקומי. מקלחות חמות מופיעות גם ב-CVS! מניעה ב-CVS = amitriptyline.",
       "gist": "CHS = הפסקת קנאביס ≥6 חודשים (חריפית: haloperidol/capsaicin); CVS מניעה = TCA.",
-      "source": "AGA Clinical Practice Update on CHS (2024) / Rome IV",
+      "source": "עדכון קליני AGA ל-CHS — Venkatesan et al., Gastroenterology 2024; וקריטריוני Rome IV",
       "vis": null
     },
     {
@@ -1214,7 +1214,7 @@
       ],
       "takeaway": "פרוקטופתיה קרינתית כרונית: הימנע מביופסיות עמוקות בדופן הקדמית (סיכון פיסטולה!) וטפל ב-APC (או חוקני sucralfate).",
       "gist": "CRP -> לא ביופסיות עמוקות קדמיות (פיסטולה); טיפול = APC.",
-      "source": "ASGE Guideline on Endoscopy in Radiation Proctopathy / Sleisenger 12th Ed.",
+      "source": "שלייזינגר (מהדורה 12), פרק 39 (Acute and Chronic GI Side Effects of Radiation Therapy), עמ׳ 595–597",
       "vis": null
     },
     {
@@ -1243,7 +1243,7 @@
       ],
       "takeaway": "NRH (למשל מאזתיופרין/6-TG/oxaliplatin): יתר לחץ פורטלי פרה-סינוסואידי (HVPG תקין/נמוך!), תפקוד סינתטי תקין, קשרים ללא פיברוזיס בצביעת רטיקולין -> הפסקת התרופה.",
       "gist": "AZA + דליות + HVPG תקין + קשרים ללא פיברוזיס = NRH -> הפסקת AZA.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Non-Cirrhotic Portal Hypertension (NRH)",
+      "source": "שלייזינגר (מהדורה 12), פרק 90 (Liver Disease Caused by Drugs), עמ׳ 1495–1496 (Table 90.10); ופרק 94 (Portal Hypertension), עמ׳ 1565–1566",
       "vis": null
     },
     {
@@ -1272,7 +1272,7 @@
       ],
       "takeaway": "WDHA (שלשול מימי עצום + היפוקלמיה + אכלורהידריה) = VIPoma (זנב לבלב). ייצוב: נוזלים/K⁺ + octreotide; staging: ⁶⁸Ga-DOTATATE PET/CT.",
       "gist": "שלשול סקרטורי 4.5L + K 2.3 + אכלורהידריה = VIPoma -> octreotide + ⁶⁸Ga-DOTATATE.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Pancreatic Neuroendocrine Tumors",
+      "source": "שלייזינגר (מהדורה 12), פרק 43 (Neuroendocrine Tumors), עמ׳ 653–657",
       "vis": null
     }
   ]

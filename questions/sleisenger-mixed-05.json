@@ -29,7 +29,7 @@
       ],
       "takeaway": "Zenker = כיס דחיפה מדומה אחורי במשולש Killian, מעל ה-cricopharyngeus, בגברים מבוגרים (2:1).",
       "gist": "זיהוי אנטומי ופתופיזיולוגי מדויק של כיס זנקר (משולש Killian, כיס מדומה אחורי).",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 11, Vol 20 — Esophageal Diverticula)",
+      "source": "שלייזינגר (מהדורה 12), פרק 26 (Diverticula of the Pharynx, Esophagus, Stomach, and Small Intestine), עמ׳ 401–404; ופרק 46 (Esophageal Motility Disorders), עמ׳ 710–711",
       "vis": "<div class='vis-box'><div class='vis-title'>השוואת כיסי ושט</div><table class='lab-table'><thead><tr><th>סוג</th><th>מיקום</th><th>מנגנון</th><th>שכבות</th></tr></thead><tbody><tr><td>Zenker</td><td>אחורי, מעל cricopharyngeus (Killian)</td><td>Pulsion</td><td>מדומה (רירית + תת-רירית)</td></tr><tr><td>Mid-esophageal</td><td>אמצע הוושט</td><td>Traction (לרוב) / Pulsion</td><td>אמיתי או מדומה</td></tr><tr><td>Epiphrenic</td><td>דיסטלי, מעל LES</td><td>Pulsion (הפרעת תנועתיות)</td><td>מדומה</td></tr></tbody></table></div>"
     },
     {
@@ -58,7 +58,7 @@
       ],
       "takeaway": "Plummer-Vinson = קרום צווארי + חסר ברזל + סיכון ל-SCC; Schatzki = SCJ, רירית+תת-רירית, תסמיני ב-≤13 מ״מ.",
       "gist": "הבדלה בין טבעת Schatzki לבין קרומי ושט ותסמונת Plummer-Vinson.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 19 — Esophageal Rings and Webs)"
+      "source": "שלייזינגר (מהדורה 12), פרק 45 (Anatomy, Histology, Embryology, and Developmental Anomalies of the Esophagus), עמ׳ 690–692"
     },
     {
       "id": "mix05-esoph-03",
@@ -86,7 +86,7 @@
       ],
       "takeaway": "SCC ושט: אמצע/עליון — אלכוהול, עישון, קאוסטי, אכלזיה, Plummer-Vinson, tylosis (RHBDF2).",
       "gist": "זיהוי גורמי הסיכון המבדילים בין SCC לאדנוקרצינומה של הוושט.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Esophageal Neoplasms)"
+      "source": "שלייזינגר (מהדורה 12), פרק 50 (Esophageal Tumors), עמ׳ 761–766"
     },
     {
       "id": "mix05-stom-01",
@@ -114,7 +114,7 @@
       ],
       "takeaway": "Ménétrier = קפלי גוף/פונדוס ענקיים + אנטרום שמור + איבוד חלבון + היפוכלורידריה + TGF-α/EGFR.",
       "gist": "מאפייני מחלת Ménétrier וציר האיתות TGF-α/EGF.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 24 — Ménétrier Disease)"
+      "source": "שלייזינגר (מהדורה 12), פרק 54 (Gastritis and Gastropathy), עמ׳ 873–874"
     },
     {
       "id": "mix05-stom-02",
@@ -142,7 +142,7 @@
       ],
       "takeaway": "Borchardt triad = כאב עז + retching יבש + כישלון בהחדרת NG = תסביב קיבה (חירום כירורגי).",
       "gist": "זיהוי טריאדת Borchardt וניהול דחוף של תסביב קיבה.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 12 — Gastric Volvulus)"
+      "source": "שלייזינגר (מהדורה 12), פרק 27 (Abdominal Hernias and Gastric Volvulus), עמ׳ 425–427"
     },
     {
       "id": "mix05-stom-03",
@@ -170,7 +170,7 @@
       ],
       "takeaway": "Dumping מאוחר (1–3 שעות) = היפוגליקמיה תגובתית (GLP-1/אינסולין); קו ראשון תזונתי, עמיד = acarbose.",
       "gist": "אבחון וטיפול בתסמונת Dumping מאוחרת.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Postgastrectomy Syndromes)"
+      "source": "שלייזינגר (מהדורה 12), פרק 9 (Surgical and Endoscopic Treatment of Obesity), עמ׳ 141–142; ופרק 52 (Gastric Neuromuscular Function), עמ׳ 824–825"
     },
     {
       "id": "mix05-bleed-01",
@@ -198,7 +198,7 @@
       ],
       "takeaway": "Mallory-Weiss: רירית+תת-רירית, ריפוי ~48 ש׳, rebleed ~10%; עם דליות → טפל בדליות (EVL).",
       "gist": "הבדלה בין ניהול Mallory-Weiss מבודד לבין הקשר של יתר לחץ דם פורטלי ודליות.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 10, Vol 20 — Mallory-Weiss Tear)"
+      "source": "שלייזינגר (מהדורה 12), פרק 47 (Esophageal Disorders Caused by Medications, Trauma, and Infection), עמ׳ 725–726; ופרק 21 (GI Bleeding), עמ׳ 338"
     },
     {
       "id": "mix05-bleed-02",
@@ -226,7 +226,7 @@
       ],
       "takeaway": "GAVE = אנטרום, ללא מוזאיקה, תרומבים+spindle+fibrohyalinosis, סקלרודרמה; לא מגיב ל-TIPS/NSBB.",
       "gist": "הבדלה היסטולוגית וטיפולית בין GAVE ל-PHG.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 15, Vol 43 — Table 94.5)",
+      "source": "שלייזינגר (מהדורה 12), פרק 94 (Portal Hypertension and Variceal Bleeding), עמ׳ 1581–1582 (Table 94.5, Fig. 94.22); ופרק 54 (Gastritis and Gastropathy), עמ׳ 870, 875",
       "vis": "<div class='vis-box'><div class='vis-title'>GAVE לעומת PHG (Sleisenger Table 94.5)</div><table class='lab-table'><thead><tr><th>מאפיין</th><th>GAVE</th><th>PHG</th></tr></thead><tbody><tr><td>מיקום עיקרי</td><td>אנטרום (דיסטלי)</td><td>פונדוס/גוף (פרוקסימלי)</td></tr><tr><td>תבנית מוזאיקה</td><td>נעדרת</td><td>קיימת</td></tr><tr><td>ביופסיה</td><td>תרומבים +++, תאי כישור ++, פיברוהיאלינוזיס +++</td><td>גודש וסקולרי, ללא תרומבים בולטים</td></tr><tr><td>NSBB / TIPS</td><td>לא יעילים</td><td>יעילים</td></tr></tbody></table></div>"
     },
     {
@@ -255,7 +255,7 @@
       ],
       "takeaway": "Dieulafoy: עורק בולט ללא כיב; מעי דק <40 ש׳; תמותה ירדה 80%→8%; טיפול משולב ~95% המוסטזיס.",
       "gist": "מאפיינים ותוצאות טיפול אנדוסקופי בנגע Dieulafoy.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 10, Vol 15 — Dieulafoy Lesion)"
+      "source": "שלייזינגר (מהדורה 12), פרק 36 (Vascular Lesions of the Gastrointestinal Tract), עמ׳ 551–552 (Fig. 36.12); ופרק 21 (GI Bleeding), עמ׳ 338"
     },
     {
       "id": "mix05-sb-01",
@@ -283,7 +283,7 @@
       ],
       "takeaway": "Meckel = כיס אמיתי, אנטי-מסנטריאלי, ≤2 רגל מ-ICV, 1.2%–2%, רקמה אקטופית ~50%, M:F 3:1.",
       "gist": "מאפייני כיס Meckel לפי Sleisenger.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 46 — Meckel Diverticulum)"
+      "source": "שלייזינגר (מהדורה 12), פרק 26 (Diverticula of the Pharynx, Esophagus, Stomach, and Small Intestine), עמ׳ 408–409"
     },
     {
       "id": "mix05-sb-02",
@@ -311,7 +311,7 @@
       ],
       "takeaway": "Pellagra (B3): Dermatitis + Diarrhea + Dementia; שכיח ב-carcinoid (הטיית tryptophan), Hartnup, INH.",
       "gist": "קשר בין תסמונת קרצינואיד לחסר ניאצין (פלגרה).",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 3 — Niacin Deficiency)"
+      "source": "שלייזינגר (מהדורה 12), פרק 6 (Nutritional Principles and Assessment), עמ׳ 81–83; ופרק 106 (Maldigestion and Malabsorption), עמ׳ 1825"
     },
     {
       "id": "mix05-sb-03",
@@ -339,7 +339,7 @@
       ],
       "takeaway": "תת-ספיגה מבודדת של שומנים: pH נמוך בתריסריון, עודף סידן, orlistat, חסר מולד ב-lipase/colipase.",
       "gist": "זיהוי גורמים לתת-ספיגה מבודדת של שומנים.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 49 — Isolated Lipid Malabsorption)"
+      "source": "שלייזינגר (מהדורה 12), פרק 106 (Maldigestion and Malabsorption), עמ׳ 1838–1840"
     },
     {
       "id": "mix05-sb-04",
@@ -367,7 +367,7 @@
       ],
       "takeaway": "Abetalipoproteinemia (MTTP): ApoB/LDL אפס, acanthocytes, חסר Vit E → אטקסיה + RP.",
       "gist": "זיהוי קליני וגנטי של אבטליפופרוטאינמיה.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Fat Malabsorption — Abetalipoproteinemia)"
+      "source": "שלייזינגר (מהדורה 12), פרק 106 (Maldigestion and Malabsorption), עמ׳ 1838–1840"
     },
     {
       "id": "mix05-sb-05",
@@ -395,7 +395,7 @@
       ],
       "takeaway": "חסר אבץ / Acrodermatitis enteropathica (ZIP4): דרמטיטיס פרי-אוריפיציאלית + אלופציה + שלשול + ALP נמוך.",
       "gist": "זיהוי קליני ומעבדתי של חסר אבץ.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Trace Elements — Zinc Deficiency)"
+      "source": "שלייזינגר (מהדורה 12), פרק 106 (Maldigestion and Malabsorption), עמ׳ 1822–1824 (Table 106.10); ופרק 7 (Nutritional Management), עמ׳ 111"
     },
     {
       "id": "mix05-mot-01",
@@ -423,7 +423,7 @@
       ],
       "takeaway": "סקלרודרמה GI: היעדר פריסטלטיקה (2/3 תחתונים) + LES נמוך + דיברטיקולים רחבי-פה + SIBO + GAVE.",
       "gist": "זיהוי כלל ביטויי סקלרודרמה במערכת העיכול.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Systemic Sclerosis and the GI Tract)"
+      "source": "שלייזינגר (מהדורה 12), פרק 35 (GI and Hepatic Manifestations of Systemic Diseases), עמ׳ 514–515; ופרק 106 (Maldigestion and Malabsorption), עמ׳ 1835"
     },
     {
       "id": "mix05-mot-02",
@@ -451,7 +451,7 @@
       ],
       "takeaway": "SRUS: קיר קדמי (5–10 ס״מ), מאמץ כרוני/dyssynergia, היסטולוגיה = fibromuscular obliteration; טיפול = biofeedback.",
       "gist": "זיהוי היסטולוגי וניהול של תסמונת כיב רקטלי בודד (SRUS).",
-      "source": "Sleisenger & Fordtran 12th Ed. (Solitary Rectal Ulcer Syndrome)"
+      "source": "שלייזינגר (מהדורה 12), פרק 130 (Other Diseases of the Colon), עמ׳ 2312–2313"
     },
     {
       "id": "mix05-mot-03",
@@ -479,7 +479,7 @@
       ],
       "takeaway": "CIPO: שלול משניים (אופיואידים, סקלרודרמה, עמילואידוזיס, MNGIE, anti-Hu); הימנע מלפרוטומיות מיותרות.",
       "gist": "עקרונות אבחון וניהול ב-CIPO.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Chronic Intestinal Pseudo-obstruction)"
+      "source": "שלייזינגר (מהדורה 12), פרק 126 (Ileus and Pseudo-Obstruction Syndromes), עמ׳ 2196–2201"
     },
     {
       "id": "mix05-inf-01",
@@ -507,7 +507,7 @@
       ],
       "takeaway": "Strongyloides + סטרואידים/HTLV-1 = היפר-זיהום + ספסיס גראם-שלילי; אאוזינופניה = סימן גרוע; טיפול = ivermectin.",
       "gist": "זיהוי ומניעה של היפר-זיהום ב-Strongyloides.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Intestinal Nematodes — Strongyloides)"
+      "source": "שלייזינגר (מהדורה 12), פרק 116 (Intestinal Worms), עמ׳ 1991–1993"
     },
     {
       "id": "mix05-inf-02",
@@ -535,7 +535,7 @@
       ],
       "takeaway": "ITB: כיבים רוחביים + ICV פעור + גרנולומות גבינתיות + בלוטות נמקיות; אל תיתן anti-TNF לפני שלילה.",
       "gist": "הבדלה אנדוסקופית, רדיולוגית והיסטולוגית בין ITB ל-CD.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Tuberculosis of the GI Tract)"
+      "source": "שלייזינגר (מהדורה 12), פרק 112 (Infectious Enteritis and Proctocolitis), עמ׳ 1947–1948"
     },
     {
       "id": "mix05-col-01",
@@ -563,7 +563,7 @@
       ],
       "takeaway": "Malakoplakia: גרנולומטוטית נדירה, מדוכאי חיסון, רקטום/קולון (האתר השכיח ב-GI), Michaelis-Gutmann bodies.",
       "gist": "זיהוי היסטולוגי וקליני של Malakoplakia ב-GI.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 62 — Malakoplakia)"
+      "source": "שלייזינגר (מהדורה 12), פרק 130 (Other Diseases of the Colon), עמ׳ 2316–2317 (Fig. 130.9)"
     },
     {
       "id": "mix05-col-02",
@@ -591,7 +591,7 @@
       ],
       "takeaway": "Anal SCC (HPV-16/18): קו ראשון = כימו-רדיותרפיה (5-FU + mitomycin C + RT); APR רק ל-salvage.",
       "gist": "ניהול קו ראשון של קרצינומה קשקשית של פי הטבעת.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Anal Cancer)"
+      "source": "שלייזינגר (מהדורה 12), פרק 131 (Anorectal Diseases), עמ׳ 2336–2337"
     },
     {
       "id": "mix05-col-03",
@@ -619,7 +619,7 @@
       ],
       "takeaway": "Sigmoid volvulus (לא מסובך) = דקומפרסיה אנדוסקופית + נקז; Cecal volvulus = ניתוח.",
       "gist": "ניהול אקוטי של תסביב סיגמואיד לעומת צקלי.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Colonic Volvulus)"
+      "source": "שלייזינגר (מהדורה 12), פרק 125 (Intestinal Obstruction), עמ׳ 2178–2181"
     },
     {
       "id": "mix05-col-04",
@@ -647,7 +647,7 @@
       ],
       "takeaway": "ACG/ASGE 2024: ADR ≥35% (40%M/30%F), SSLDR ≥6%, withdrawal ≥8 ד׳, prep ≥90%, cecal intubation ≥95%.",
       "gist": "עדכון מדדי האיכות בקולונוסקופיה סקר (ACG/ASGE 2024).",
-      "source": "ACG/ASGE Task Force Quality Indicators for Colonoscopy (2024 Update)"
+      "source": "עדכון מדדי איכות בקולונוסקופיה ACG/ASGE — Rex et al., Am J Gastroenterol 2024;119:1754–1780"
     },
     {
       "id": "mix05-syn-01",
@@ -675,7 +675,7 @@
       ],
       "takeaway": "VHL (3p25, HIF-α): ציסטות לבלב ~60%, pNETs 10%–17% (>98% לא-פונקציונליים).",
       "gist": "מאפייני מעורבות הלבלב בתסמונת VHL.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 18 — von Hippel-Lindau Syndrome)"
+      "source": "שלייזינגר (מהדורה 12), פרק 43 (Neuroendocrine Tumors), עמ׳ 651–652"
     },
     {
       "id": "mix05-syn-02",
@@ -703,7 +703,7 @@
       ],
       "takeaway": "POEMS: נוירופתיה + מונוקלונלי λ + VEGF גבוה + מיימת SAAG נמוך (75%) המחקה שחמת.",
       "gist": "אבחנת מיימת SAAG נמוך בתסמונת POEMS.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 14 — POEMS Syndrome and Ascites)"
+      "source": "שלייזינגר (מהדורה 12), פרק 35 (GI and Hepatic Manifestations of Systemic Diseases), עמ׳ 524–525"
     },
     {
       "id": "mix05-syn-03",
@@ -731,7 +731,7 @@
       ],
       "takeaway": "Köhlmeier-Degos: צלקות לבנות-חרסינה + התנקבויות מעי ספונטניות בגברים צעירים.",
       "gist": "זיהוי קליני של מחלת Köhlmeier-Degos.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 56 — Köhlmeier-Degos Disease)"
+      "source": "שלייזינגר (מהדורה 12), פרק 121 (Intestinal Ulcerations), עמ׳ 2115–2117"
     },
     {
       "id": "mix05-syn-04",
@@ -759,7 +759,7 @@
       ],
       "takeaway": "GI Amyloid: Congo red (דו-שבירה ירוקה); AL = עמוק (submucosa, מיאלומה); AA = שטחי (lamina propria, SAA).",
       "gist": "אבחון והבדלה בין עמילואיד AL ל-AA במערכת העיכול.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Amyloidosis and the GI Tract)"
+      "source": "שלייזינגר (מהדורה 12), פרק 35 (GI and Hepatic Manifestations of Systemic Diseases), עמ׳ 521–524"
     },
     {
       "id": "mix05-ibd-01",
@@ -787,7 +787,7 @@
       ],
       "takeaway": "GI GVHD: שלול CMV/CDI, ביופסיה → crypt cell apoptosis; קו ראשון = סטרואידים (עין ינשוף = CMV).",
       "gist": "אבחנה מבדלת בין GI GVHD ל-CMV קוליטיס.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Graft-versus-Host Disease)"
+      "source": "שלייזינגר (מהדורה 12), פרק 34 (GI and Hepatic Complications of Solid Organ and HCT Transplantation), עמ׳ 504–507 (Table 34.3)"
     },
     {
       "id": "mix05-ibd-02",
@@ -815,7 +815,7 @@
       ],
       "takeaway": "GI Behçet (HLA-B51): כיב עגול/עמוק ('volcano') באילאו-צקום, סיכון גבוה לדימום והתנקבות.",
       "gist": "מאפייני מעורבות מערכת העיכול במחלת Behçet.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Behçet Disease)"
+      "source": "שלייזינגר (מהדורה 12), פרק 35 (GI and Hepatic Manifestations of Systemic Diseases), עמ׳ 519–520"
     },
     {
       "id": "mix05-ibd-03",
@@ -843,7 +843,7 @@
       ],
       "takeaway": "EGID (Klein): mucosal = שלשול/PLE, muscular = חסימה, serosal = מיימת אאוזינופילית.",
       "gist": "סיווג Klein של גסטרואנטריטיס אאוזינופילית.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Eosinophilic Gastrointestinal Disorders)"
+      "source": "שלייזינגר (מהדורה 12), פרק 30 (Eosinophilic Disorders of the GI Tract), עמ׳ 460–462; ופרק 54 (Gastritis and Gastropathy), עמ׳ 867–868"
     },
     {
       "id": "mix05-ibd-04",
@@ -871,7 +871,7 @@
       ],
       "takeaway": "DEXA ב-IBD: סטרואידים >3 חודשים, נשים פוסט-מנופאוזה, גברים >50, שבר קודם, תת-תזונה קשה.",
       "gist": "התוויות לסקר צפיפות עצם (DEXA) ב-IBD.",
-      "source": "Sleisenger & Fordtran 12th Ed. (IBD Extraintestinal / Bone Health)"
+      "source": "שלייזינגר (מהדורה 12), פרק 117 (Epidemiology, Pathogenesis, and Diagnosis of IBD), עמ׳ 2029–2030"
     },
     {
       "id": "mix05-ibd-05",
@@ -899,7 +899,7 @@
       ],
       "takeaway": "SEQUENCE (NEJM 2024): risankizumab (IL-23p19) > ustekinumab (IL-12/23p40) בהפוגה אנדוסקופית בשבוע 48 ב-CD.",
       "gist": "ממצאי מחקר המפתח SEQUENCE במחלת קרוהן.",
-      "source": "Landmark Trial — SEQUENCE (Peyrin-Biroulet et al., NEJM 2024)"
+      "source": "מחקר SEQUENCE — Peyrin-Biroulet et al., NEJM 2024;391:213–223"
     },
     {
       "id": "mix05-panc-01",
@@ -927,7 +927,7 @@
       ],
       "takeaway": "Pancreas divisum: 5%–10%, classic/complete 70% (Santorini/minor → body+tail; Wirsung/major → head+uncinate).",
       "gist": "אנטומיה ושכיחות של pancreas divisum.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 26, Vol 27 — Pancreas Divisum)"
+      "source": "שלייזינגר (מהדורה 12), פרק 57 (Anatomy, Histology, Embryology, and Developmental Anomalies of the Pancreas), עמ׳ 927–929"
     },
     {
       "id": "mix05-panc-02",
@@ -955,7 +955,7 @@
       ],
       "takeaway": "Annular pancreas: מקיף D2, השערת Lecco, 75% חלקי / 25% שלם; טיפול ניתוחי = מעקף, לא כריתת טבעת.",
       "gist": "מאפיינים אמבריולוגיים וטיפוליים של לבלב טבעתי.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 22, Vol 26 — Annular Pancreas)"
+      "source": "שלייזינגר (מהדורה 12), פרק 57 (Anatomy, Histology, Embryology, and Developmental Anomalies of the Pancreas), עמ׳ 927–928"
     },
     {
       "id": "mix05-panc-03",
@@ -983,7 +983,7 @@
       ],
       "takeaway": "CP calcifications = 5–25 yr (מואצות בעישון); Pearson (mtDNA) = sideroblastic anemia + vacuolized marrow + EPI + Fanconi.",
       "gist": "זיהוי מהלך ההסתיידויות ב-CP ומאפייני תסמונת Pearson.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 27, Vol 28 — Chronic Pancreatitis)"
+      "source": "שלייזינגר (מהדורה 12), פרק 61 (Chronic Pancreatitis), עמ׳ 1015–1016; ופרק 59 (Genetic Disorders of the Pancreas), עמ׳ 951–953"
     },
     {
       "id": "mix05-panc-04",
@@ -1011,7 +1011,7 @@
       ],
       "takeaway": "Sinistral PHTN (SVT): CP/גידול לבלב + IGV1 (ללא דליות ושט) + LFTs תקינים; טיפול מרפא = splenectomy.",
       "gist": "אבחון וניהול של פקקת וריד הטחול (sinistral PHTN).",
-      "source": "Sleisenger & Fordtran 12th Ed. (Splenic Vein Thrombosis)"
+      "source": "שלייזינגר (מהדורה 12), פרק 61 (Chronic Pancreatitis), עמ׳ 1025–1026; ופרק 94 (Portal Hypertension), עמ׳ 1575–1576"
     },
     {
       "id": "mix05-bil-01",
@@ -1039,7 +1039,7 @@
       ],
       "takeaway": "Caroli: ductal plate malformation, central dot sign; syndrome = + CHF + ARPKD (PKHD1); CCA <10%.",
       "gist": "הבדלה בין מחלת Caroli לתסמונת Caroli.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 29, Vol 45 — Caroli Disease/Syndrome)"
+      "source": "שלייזינגר (מהדורה 12), פרק 64 (Anatomy, Histology, Embryology, and Developmental Anomalies of the Biliary Tract), עמ׳ 1074–1076; ופרק 98 (Hepatic Tumors and Cysts), עמ׳ 1653"
     },
     {
       "id": "mix05-bil-02",
@@ -1067,7 +1067,7 @@
       ],
       "takeaway": "Bismuth-Corlette: I=CHD, II=confluence, IIIa=R, IIIb=L, IV=bilateral; קו Cantlie = חלוקה תפקודית.",
       "gist": "סיווג Bismuth-Corlette ואנטומיה פונקציונלית של הכבד.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 33 — Perihilar CCA / Liver Anatomy)",
+      "source": "שלייזינגר (מהדורה 12), פרק 71 (Tumors of the Bile Ducts, Gallbladder, and Ampulla), עמ׳ 1192–1194; ופרק 73 (Anatomy of the Liver), עמ׳ 1221–1223",
       "vis": "<div class='vis-box'><div class='vis-title'>סיווג Bismuth-Corlette (גידול Klatskin)</div><table class='lab-table'><thead><tr><th>סוג</th><th>מעורבות</th></tr></thead><tbody><tr><td>I</td><td>CHD דיסטלית להתפצלות</td></tr><tr><td>II</td><td>התפצלות (confluence) בלבד</td></tr><tr><td>IIIa</td><td>התפצלות + צינור ימני</td></tr><tr><td>IIIb</td><td>התפצלות + צינור שמאלי</td></tr><tr><td>IV</td><td>דו-צדדי או מולטי-פוקלי</td></tr></tbody></table></div>"
     },
     {
@@ -1096,7 +1096,7 @@
       ],
       "takeaway": "Mirizzi: אבן בצוואר כיס מרה הלוחצת על CHD (CBD צר); סכנת פגיעה בדרכי מרה + יש לשלול GBC.",
       "gist": "זיהוי וניהול תסמונת Mirizzi.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Mirizzi Syndrome & Porcelain GB)"
+      "source": "שלייזינגר (מהדורה 12), פרק 67 (Gallstone Disease), עמ׳ 1126–1128; ופרק 69 (Gallbladder Polyps), עמ׳ 1166"
     },
     {
       "id": "mix05-bil-04",
@@ -1124,7 +1124,7 @@
       ],
       "takeaway": "Hemobilia (Quincke triad): RUQ pain + jaundice + GI bleed (post-bx/PTBD) → CTA + אמבוליזציה (TAE).",
       "gist": "זיהוי וטיפול בהמוביליה לאחר פרוצדורה כבדית.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Hemobilia)"
+      "source": "שלייזינגר (מהדורה 12), פרק 21 (Gastrointestinal Bleeding), עמ׳ 341 (Fig. 21.17); ופרק 69 (Acute Acalculous Cholecystitis), עמ׳ 1156–1158"
     },
     {
       "id": "mix05-liv-01",
@@ -1152,7 +1152,7 @@
       ],
       "takeaway": "α1-AT (PiZZ, Glu342Lys): acute-phase reactant → אבחן ב-IEF/PCR; ביופסיה = PAS+ diastase-resistant periportal globules.",
       "gist": "אבחון נכון ופתופיזיולוגיה של חסר α1-Antitrypsin.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 35 — α1-Antitrypsin Deficiency)"
+      "source": "שלייזינגר (מהדורה 12), פרק 79 (Other Inherited Metabolic Disorders of the Liver), עמ׳ 1289–1291 (Fig. 79.1)"
     },
     {
       "id": "mix05-liv-02",
@@ -1180,7 +1180,7 @@
       ],
       "takeaway": "HPS: P(A-a)O₂ ≥15 (>20 ב-≥65) + בועות מאוחרות + platypnea-orthodeoxia; 50–60 = חמור; LT מרפאת.",
       "gist": "קריטריונים, דרגות חומרה וטיפול ב-HPS.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 44 — Hepatopulmonary Syndrome)"
+      "source": "שלייזינגר (מהדורה 12), פרק 96 (Hepatic Encephalopathy, HRS, HPS, and Other Systemic Complications), עמ׳ 1605–1607 (Fig. 96.4)"
     },
     {
       "id": "mix05-liv-03",
@@ -1208,7 +1208,7 @@
       ],
       "takeaway": "Fibrolamellar HCC: צעירים (~25 ש׳), אין שחמת, AFP תקין, צלקת+הסתיידות, 5-yr survival <50%.",
       "gist": "זיהוי fibrolamellar HCC והבדלה מ-FNH.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 16 — Fibrolamellar HCC)"
+      "source": "שלייזינגר (מהדורה 12), פרק 98 (Hepatic Tumors and Cysts), עמ׳ 1635–1636"
     },
     {
       "id": "mix05-liv-04",
@@ -1236,7 +1236,7 @@
       ],
       "takeaway": "Gilbert=UGT1A1 (irinotecan); CN-II=phenobarbital (CAR); DJ=MRP2 (black liver); Rotor=OATP1B1/1B3 (statins).",
       "gist": "השוואה גנטית וקלינית של היפרבילירובינמיות תורשתיות.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 10, Vol 34 — Table 22.2)",
+      "source": "שלייזינגר (מהדורה 12), פרק 22 (Jaundice), עמ׳ 361–363 (Table 22.2)",
       "vis": "<div class='vis-box'><div class='vis-title'>היפרבילירובינמיות תורשתיות (Sleisenger Table 22.2)</div><table class='lab-table'><thead><tr><th>תסמונת</th><th>מקטע</th><th>פגם גנטי</th><th>מאפיין ייחודי</th></tr></thead><tbody><tr><td>Gilbert</td><td>בלתי ישיר</td><td>UGT1A1 (TATAA)</td><td>פעילות ~1/3, רעילות irinotecan</td></tr><tr><td>CN Type I / II</td><td>בלתי ישיר</td><td>UGT1A1 (קשה)</td><td>II מגיב ל-phenobarbital (CAR); I → LT</td></tr><tr><td>Dubin-Johnson</td><td>ישיר (≥50%)</td><td>MRP2</td><td>כבד שחור (פיגמנט ליזוזומלי)</td></tr><tr><td>Rotor</td><td>ישיר (≥50%)</td><td>OATP1B1 + OATP1B3</td><td>כבד תקין, סיכון מיופתיה מסטטינים</td></tr></tbody></table></div>"
     },
     {
@@ -1265,7 +1265,7 @@
       ],
       "takeaway": "Shock liver = AST/LDH spike + ירידה תוך 1–5 ימים; Ischemic cholangiopathy = עורקית → casts/בילומות/חיקוי PSC.",
       "gist": "זיהוי הפטיטיס איסכמית וכולנגיופתיה איסכמית.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 39 — Ischemic Hepatitis & Cholangiopathy)"
+      "source": "שלייזינגר (מהדורה 12), פרק 87 (Vascular Diseases of the Liver), עמ׳ 1431–1433 (Fig. 87.9)"
     },
     {
       "id": "mix05-liv-06",
@@ -1293,7 +1293,7 @@
       ],
       "takeaway": "K. pneumoniae מורסת כבד (סוכרת) → אנדופתלמיטיס; Riedel lobe = וריאנט שפיר, F>M, LFTs תקינים.",
       "gist": "מורסת כבד מ-K. pneumoniae והכרת אונת Riedel.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Vol 34 — Riedel Lobe & Pyogenic Liver Abscess)"
+      "source": "שלייזינגר (מהדורה 12), פרק 73 (Anatomy of the Liver), עמ׳ 1226; ופרק 86 (Bacterial, Parasitic, and Fungal Infections of the Liver), עמ׳ 1412–1415"
     },
     {
       "id": "mix05-liv-07",
@@ -1321,7 +1321,7 @@
       ],
       "takeaway": "Early HAT (≤14–30 יום): AST גבוה + דלף מרה + אין זרימה בדופלר → CTA → רה-וסקולריזציה/re-LT.",
       "gist": "זיהוי מהיר וטיפול בפקקת עורק הכבד מוקדמת (HAT).",
-      "source": "Sleisenger & Fordtran 12th Ed. (Post-Liver Transplant Complications)"
+      "source": "שלייזינגר (מהדורה 12), פרק 99 (Liver Transplantation), עמ׳ 1667–1671"
     },
     {
       "id": "mix05-oth-01",
@@ -1349,7 +1349,7 @@
       ],
       "takeaway": "MELD 3.0 (2023): +female (1.33), +albumin (1.5–3.5), Cr cap 3.0, Na×Cr & Alb×Bili interactions.",
       "gist": "עדכוני נוסחת MELD 3.0 בהשוואה ל-MELD-Na.",
-      "source": "Landmark Study / OPTN Policy — MELD 3.0 (Kim et al., Gastroenterology 2021; UNOS 2023)"
+      "source": "מחקר MELD 3.0 — Kim et al., Gastroenterology 2021;161:1887–1895; ומדיניות OPTN/UNOS (2023)"
     },
     {
       "id": "mix05-oth-02",
@@ -1377,7 +1377,7 @@
       ],
       "takeaway": "pTIPS (<72 ש׳, Baveno VII): Child-Pugh C (10–13) או Child-Pugh B (8–9) + דימום פעיל ב-EGD.",
       "gist": "התוויות עדכניות ל-Pre-emptive TIPS בדימום דליות חד.",
-      "source": "Landmark Trial / Guideline — García-Pagán (NEJM 2010) & Baveno VII"
+      "source": "מחקר García-Pagán et al., NEJM 2010;362:2370–2379; וקונצנזוס Baveno VII (J Hepatol 2022;76:959–974)"
     },
     {
       "id": "mix05-oth-03",
@@ -1405,7 +1405,7 @@
       ],
       "takeaway": "GLP-1 & אנדוסקופיה (2024): ריבוד סיכון; בסיכון גבוה (עליית מינון/תסמינים) → נוזלים 24 ש׳, US/אינטובציה.",
       "gist": "הנחיות רב-איגודיות לניהול GLP-1 לפני אנדוסקופיה.",
-      "source": "Multi-Society Clinical Practice Guidance — ASA/AGA/ACG/ASGE (2024)"
+      "source": "הנחיות רב-איגודיות (AGA/ACG/ASGE/ASA/SAGES) ל-GLP-1 לפני אנדוסקופיה — Kindel et al., Clin Gastroenterol Hepatol 2025;23:2083–2085 (פורסם אוקטובר 2024)"
     },
     {
       "id": "mix05-liv-08",
@@ -1433,7 +1433,7 @@
       ],
       "takeaway": "GSD Type I: 22%–75% אדנומות (ללא שחמת לרוב), גברים > נשים, 28% β-catenin, ללא HNF-1α; AFP/CEA/הדמיה לא מנבאים HCC.",
       "gist": "מאפייני אדנומות כבדיות ב-GSD Type I לפי Sleisenger.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Ch. 79, Vol 35 & Ch. 98, Vol 45)"
+      "source": "שלייזינגר (מהדורה 12), פרק 79 (Other Inherited Metabolic Disorders of the Liver), עמ׳ 1292–1294; ופרק 98 (Hepatic Tumors and Cysts), עמ׳ 1645–1647"
     },
     {
       "id": "mix05-liv-09",
@@ -1461,7 +1461,7 @@
       ],
       "takeaway": "GSD: תת-סוג דלקתי (SAA/CRP) ו-β-catenin (GS; exon 3=HCC, 7/8=דימום); L-FABP שלילי = HNF-1α.",
       "gist": "אפיון תתי-סוגי אדנומה כבדית ב-GSD לפי Sleisenger.",
-      "source": "Sleisenger & Fordtran 12th Ed. (Ch. 79, Vol 35 & Ch. 98, Vol 45, Fig. 98.5)"
+      "source": "שלייזינגר (מהדורה 12), פרק 98 (Hepatic Tumors and Cysts), עמ׳ 1645–1647 (Fig. 98.5); ופרק 79 (Other Inherited Metabolic Disorders of the Liver), עמ׳ 1292–1294"
     }
   ]
 }
