@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Gastroenterology & Hepatology Phase A Question Bank — Stage (b)
+   Gastroenterology & Hepatology Phase A Question Bank — Stage (c)
    Plain JavaScript (ES2020+), zero dependencies, zero build step
    Includes: Core QBank, Bilingual Search, Category Progress, Recent Tests
    with Review, Resume Unfinished Test Banner, and Daily Mistakes Summary.
@@ -359,6 +359,7 @@
     renderValidationBanner();
     populateSetDropdown();
     renderHome();
+    precacheQuestionImages();
   }
 
   function renderValidationBanner() {
@@ -2057,10 +2058,111 @@
     });
   }
 
+  /* -------------------- Offline PWA & Update Flow (Stage c) -------------------- */
+  let waitingWorker = null;
+
+  function updateOnlineStatus() {
+    const banner = document.getElementById("offline-banner");
+    if (!banner) return;
+    banner.hidden = navigator.onLine !== false;
+  }
+
+  function showUpdateBanner(worker) {
+    waitingWorker = worker;
+    const banner = document.getElementById("update-banner");
+    if (banner) banner.hidden = false;
+  }
+
+  function collectQuestionImageUrls() {
+    const urls = new Set();
+    const imgSrcRe = /<img[^>]+src=["']([^"']+)["']/gi;
+    allQuestions.forEach((q) => {
+      if (Array.isArray(q.efig)) {
+        q.efig.forEach((f) => {
+          if (f && f.src) urls.add(f.src);
+        });
+      }
+      [q.stem, q.explanation].forEach((htmlStr) => {
+        if (!htmlStr) return;
+        imgSrcRe.lastIndex = 0;
+        let m;
+        while ((m = imgSrcRe.exec(htmlStr)) !== null) {
+          if (m[1]) urls.add(m[1]);
+        }
+      });
+    });
+    return Array.from(urls);
+  }
+
+  function precacheQuestionImages() {
+    if (!("serviceWorker" in navigator) || !navigator.serviceWorker.controller) return;
+    const urls = collectQuestionImageUrls();
+    if (urls.length > 0) {
+      navigator.serviceWorker.controller.postMessage({ type: "CACHE_URLS", urls });
+    }
+  }
+
+  function initPWA() {
+    updateOnlineStatus();
+    window.addEventListener("online", () => {
+      updateOnlineStatus();
+      showToast("חזרת למצב מקוון.");
+    });
+    window.addEventListener("offline", updateOnlineStatus);
+
+    const applyBtn = document.getElementById("btn-apply-update");
+    const dismissBtn = document.getElementById("btn-dismiss-update");
+    if (applyBtn) {
+      applyBtn.addEventListener("click", () => {
+        if (waitingWorker) {
+          waitingWorker.postMessage({ type: "SKIP_WAITING" });
+        } else {
+          window.location.reload();
+        }
+      });
+    }
+    if (dismissBtn) {
+      dismissBtn.addEventListener("click", () => {
+        const b = document.getElementById("update-banner");
+        if (b) b.hidden = true;
+      });
+    }
+
+    if (!("serviceWorker" in navigator)) return;
+
+    let refreshing = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (refreshing) return;
+      refreshing = true;
+      window.location.reload();
+    });
+
+    navigator.serviceWorker
+      .register("./sw.js")
+      .then((reg) => {
+        if (reg.waiting && navigator.serviceWorker.controller) {
+          showUpdateBanner(reg.waiting);
+        }
+        reg.addEventListener("updatefound", () => {
+          const newWorker = reg.installing;
+          if (!newWorker) return;
+          newWorker.addEventListener("statechange", () => {
+            if (newWorker.state === "installed" && navigator.serviceWorker.controller) {
+              showUpdateBanner(newWorker);
+            }
+          });
+        });
+      })
+      .catch(() => {
+        // Service worker registration skipped (e.g. file:// protocol)
+      });
+  }
+
   /* -------------------- Init -------------------- */
   document.addEventListener("DOMContentLoaded", () => {
     applyTheme(userState.theme || "light");
     bindEvents();
+    initPWA();
     loadQuestionBank();
   });
 })();

@@ -1,0 +1,27 @@
+{
+  "name": "מאגר שאלות גסטרואנטרולוגיה וכבד — שלב א׳",
+  "short_name": "גסטרו שלב א׳",
+  "description": "מאגר שאלות לבחינת שלב א׳ בגסטרואנטרולוגיה ומחלות כבד, מבוסס Sleisenger & Fordtran 12th Ed.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef3f6",
+  "theme_color": "#0d6a6a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

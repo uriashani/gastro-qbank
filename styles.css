@@ -1750,3 +1750,40 @@ bdi[dir="ltr"] {
   color: var(--text-muted);
   font-size: 0.96rem;
 }
+
+/* ==========================================================================
+   Stage (c): Offline Status & New Version Available Banners
+   ========================================================================== */
+
+.banner-update {
+  background: var(--primary);
+  color: #ffffff;
+  border-bottom: none;
+}
+
+.banner-update .btn-outline {
+  background: #ffffff;
+  color: var(--primary);
+  border-color: #ffffff;
+}
+
+.banner-update .btn-ghost {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.banner-offline {
+  background: var(--surface-alt);
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+.offline-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #d97706;
+  margin-left: 0.45rem;
+  vertical-align: middle;
+}
