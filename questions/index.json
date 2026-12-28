@@ -39,14 +39,6 @@
       "file": "sleisenger-mixed-04.json",
       "count": 40,
       "kind": "practice"
-    },
-    {
-      "id": "sleisenger-mixed-05",
-      "title": "סט מעורב 05 — 90% שלייזינגר / 10% מחקרי מפתח (52 שאלות)",
-      "date": "2026-12-28",
-      "file": "sleisenger-mixed-05.json",
-      "count": 52,
-      "kind": "practice"
     }
   ]
 }
