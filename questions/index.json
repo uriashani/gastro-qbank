@@ -7,6 +7,14 @@
       "file": "sample-sleisenger.json",
       "count": 5,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-mixed-01",
+      "title": "סט מעורב 01 — שלייזינגר (מהדורה 12, 30 שאלות)",
+      "date": "2026-12-27",
+      "file": "sleisenger-mixed-01.json",
+      "count": 30,
+      "kind": "practice"
     }
   ]
 }
