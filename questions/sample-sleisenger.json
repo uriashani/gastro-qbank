@@ -30,7 +30,7 @@
       ],
       "takeaway": "בקוליטיס כיבית שמאלית בינונית, שילוב של 5-ASA פומי (עד 4.8 g/day) וחוקני 5-ASA רקטליים יעיל יותר ממונותרפיה; מינונים מתחת ל-<2 g/day אינם יעילים.",
       "gist": "שילוב 5-ASA פומי ורקטלי הוא הטיפול היעיל ביותר להשראת הפוגה בקוליטיס כיבית שמאלית קלה-בינונית.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 118 (Ulcerative Colitis), Fig. 118.2 (PDF part 55)"
+      "source": "שלייזינגר (מהדורה 12), פרק 118 (Management of Inflammatory Bowel Diseases), עמ׳ 2046–2050 (Fig. 118.2)"
     },
     {
       "id": "sample-colon-02",
@@ -59,19 +59,40 @@
       ],
       "takeaway": "אדנומה בגודל ≥10 mm מחייבת קולונוסקופיית מעקב תוך 3 שנים לפי הנחיות USMSTF 2020.",
       "gist": "כל אדנומה בגודל ≥10 mm דורשת קולונוסקופיית מעקב בעוד 3 שנים.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 128 (Colonic Polyps and Polyposis Syndromes), Tables 128.6 & 128.8 (PDF part 60)",
+      "source": "שלייזינגר (מהדורה 12), פרק 128 (Colonic Polyps and Polyposis Syndromes), עמ׳ 2239–2243 (Tables 128.6, 128.8)",
       "vis": [
         {
           "type": "table",
           "title": "מרווחי מעקב לאחר כריתת פוליפים (USMSTF 2020)",
-          "headers": ["ממצא בקולונוסקופיה איכותית", "מרווח מעקב מומלץ"],
+          "headers": [
+            "ממצא בקולונוסקופיה איכותית",
+            "מרווח מעקב מומלץ"
+          ],
           "rows": [
-            ["בדיקה תקינה", "10 שנים"],
-            ["1–2 אדנומות טובולריות <10 mm", "7–10 שנים"],
-            ["3–4 אדנומות טובולריות <10 mm", "3–5 שנים"],
-            ["אדנומה ≥10 mm / מרכיב וילוזי / HGD / 5–10 אדנומות", "3 שנים"],
-            [">10 אדנומות בבדיקה אחת", "שנה אחת"],
-            ["כריתה ב-piecemeal של אדנומה או SSP בגודל ≥20 mm", "6 חודשים"]
+            [
+              "בדיקה תקינה",
+              "10 שנים"
+            ],
+            [
+              "1–2 אדנומות טובולריות <10 mm",
+              "7–10 שנים"
+            ],
+            [
+              "3–4 אדנומות טובולריות <10 mm",
+              "3–5 שנים"
+            ],
+            [
+              "אדנומה ≥10 mm / מרכיב וילוזי / HGD / 5–10 אדנומות",
+              "3 שנים"
+            ],
+            [
+              ">10 אדנומות בבדיקה אחת",
+              "שנה אחת"
+            ],
+            [
+              "כריתה ב-piecemeal של אדנומה או SSP בגודל ≥20 mm",
+              "6 חודשים"
+            ]
           ]
         }
       ]
@@ -84,7 +105,7 @@
       "difficulty": "hard",
       "lang": "he",
       "topic": "דוגמה — מדידת HVPG וסיווג יתר לחץ דם פורטלי",
-      "stem": "<p>מטופל בן 61 עם שחמת כבד מפוצה עובר צנתור וריד כבדי טרנס-יוגולרי למדידת לחצים. במדידה התקבל יחס לחצים <strong>WHVP/FHVP של 22/16 mmHg</strong>.</p><p>כיצד יש לפרש ממצא המודינמי זה?</p>",
+      "stem": "<p>מטופל בן 61 עם שחמת כבד מפוצה עובר צנתור וריד כבדי טרנס-יוגולרי למדידת לחצים. במדידה התקבל יחס לחצים WHVP/FHVP של 22/16 mmHg.</p><p>כיצד יש לפרש ממצא המודינמי זה?</p>",
       "options": [
         "לחץ תקין — אינו עונה על הקריטריון ליתר לחץ דם פורטלי",
         "יתר לחץ דם פורטלי סינוסואידלי/פוסט-סינוסואידלי (HVPG > 5 mmHg), אך מתחת לסף של CSPH",
@@ -103,16 +124,32 @@
       ],
       "takeaway": "HVPG = WHVP − FHVP: ערך >5 mmHg מאבחן יתר לחץ דם פורטלי, ≥10 mmHg מגדיר CSPH, ו-≥12 mmHg הוא הסף לדימום מדליות.",
       "gist": "במדידת WHVP/FHVP של 22/16 mmHg ה-HVPG הוא 6 mmHg — יתר לחץ דם פורטלי קל מתחת לסף CSPH (≥10 mmHg).",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 94 (Portal Hypertension and Variceal Bleeding), Table 94.1, pp. 1560–1561 (PDF part 42)",
+      "source": "שלייזינגר (מהדורה 12), פרק 94 (Portal Hypertension and Variceal Bleeding), עמ׳ 1560–1561 (Table 94.1)",
       "vis": [
         {
           "type": "threshold",
           "title": "ערכי סף קליניים של HVPG",
           "steps": [
-            { "value": "≤5 mmHg", "label": "תקין", "level": "ok" },
-            { "value": ">5 mmHg", "label": "יתר לחץ דם פורטלי", "level": "warn" },
-            { "value": "≥10 mmHg", "label": "CSPH (דליות, מיימת, HCC)", "level": "warn" },
-            { "value": "≥12 mmHg", "label": "סיכון לדימום מדליות", "level": "danger" }
+            {
+              "value": "≤5 mmHg",
+              "label": "תקין",
+              "level": "ok"
+            },
+            {
+              "value": ">5 mmHg",
+              "label": "יתר לחץ דם פורטלי",
+              "level": "warn"
+            },
+            {
+              "value": "≥10 mmHg",
+              "label": "CSPH (דליות, מיימת, HCC)",
+              "level": "warn"
+            },
+            {
+              "value": "≥12 mmHg",
+              "label": "סיכון לדימום מדליות",
+              "level": "danger"
+            }
           ]
         }
       ]
@@ -144,15 +181,24 @@
       ],
       "takeaway": "ב-Barrett esophagus עם דיספלזיה מאומתת (כולל LGD), מומלץ EET עם אבלציה כל 2–3 חודשים עד CEIM וטיפול אחזקה ב-PPI פעמיים ביום.",
       "gist": "LGD מאומת ב-Barrett esophagus מטופל באמצעות EET (אבלציה כל 2–3 חודשים עד CEIM).",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 49 (Barrett Esophagus), p. 759 (PDF part 21)",
+      "source": "שלייזינגר (מהדורה 12), פרק 49 (Barrett Esophagus), עמ׳ 759",
       "vis": [
         {
           "type": "flowchart",
           "title": "ניהול Barrett Esophagus לפי דרגת דיספלזיה",
           "steps": [
-            { "label": "NDBE (ללא דיספלזיה)", "detail": "מקטע קצר (<3 cm): כל 5 שנים · מקטע ארוך (≥3 cm): כל 3 שנים (פרוטוקול Seattle כל 1–2 cm)" },
-            { "label": "IND (מאומת)", "detail": "PPI במינון גבוה ל-6 חודשים ואנדוסקופיה חוזרת; אם IND מתמיד — מעקב שנתי" },
-            { "label": "LGD / HGD / IMC (מאומת)", "detail": "EMR/ESD לנגעים נראים + אבלציה כל 2–3 חודשים עד CEIM, ובהמשך PPI פעמיים ביום" }
+            {
+              "label": "NDBE (ללא דיספלזיה)",
+              "detail": "מקטע קצר (<3 cm): כל 5 שנים · מקטע ארוך (≥3 cm): כל 3 שנים (פרוטוקול Seattle כל 1–2 cm)"
+            },
+            {
+              "label": "IND (מאומת)",
+              "detail": "PPI במינון גבוה ל-6 חודשים ואנדוסקופיה חוזרת; אם IND מתמיד — מעקב שנתי"
+            },
+            {
+              "label": "LGD / HGD / IMC (מאומת)",
+              "detail": "EMR/ESD לנגעים נראים + אבלציה כל 2–3 חודשים עד CEIM, ובהמשך PPI פעמיים ביום"
+            }
           ]
         }
       ]
@@ -184,16 +230,28 @@
       ],
       "takeaway": "בדלקת לבלב חריפה מועדפת החייאת נוזלים מתונה ב-Lactated Ringer's (10 mL/kg בולוס בהיפוולמיה + 1.5 mL/kg/h, מקסימום 4 L ב-24 שעות), ללא אנטיביוטיקה מניעתית.",
       "gist": "החייאת נוזלים מתונה ב-Lactated Ringer's עדיפה על החייאה אגרסיבית בדלקת לבלב חריפה.",
-      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 60 (Acute Pancreatitis), Box 60.1 & Fluid Resuscitation (PDF part 27)",
+      "source": "שלייזינגר (מהדורה 12), פרק 60 (Acute Pancreatitis), עמ׳ 975–976, 982–983 (Box 60.1)",
       "vis": [
         {
           "type": "table",
           "title": "סיווג אטלנטה המעודכן (2012) לחומרת דלקת לבלב חריפה",
-          "headers": ["דרגת חומרה", "הגדרה קלינית"],
+          "headers": [
+            "דרגת חומרה",
+            "הגדרה קלינית"
+          ],
           "rows": [
-            ["קלה (Mild)", "ללא כשל איברים וללא סיבוכים מקומיים או סיסטמיים"],
-            ["בינונית-קשה (Moderately Severe)", "כשל איברים חולף (<48 שעות) ו/או סיבוכים מקומיים/סיסטמיים ללא כשל מתמשך"],
-            ["קשה (Severe)", "כשל איברים מתמשך (>48 שעות) — איבר יחיד או רב-מערכתי"]
+            [
+              "קלה (Mild)",
+              "ללא כשל איברים וללא סיבוכים מקומיים או סיסטמיים"
+            ],
+            [
+              "בינונית-קשה (Moderately Severe)",
+              "כשל איברים חולף (<48 שעות) ו/או סיבוכים מקומיים/סיסטמיים ללא כשל מתמשך"
+            ],
+            [
+              "קשה (Severe)",
+              "כשל איברים מתמשך (>48 שעות) — איבר יחיד או רב-מערכתי"
+            ]
           ]
         }
       ]
