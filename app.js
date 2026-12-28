@@ -559,6 +559,11 @@
     }
 
     const answered = validItems.filter((it) => it.selectedDisplayIdx !== null).length;
+    if (saved.mode === "practice" && answered >= validItems.length) {
+      clearActiveSession();
+      banner.hidden = true;
+      return;
+    }
     const pos = Math.min((saved.index || 0) + 1, validItems.length);
     document.getElementById("resume-mode-pill").textContent = MODE_LABELS[saved.mode] || "תרגול";
 
@@ -1805,8 +1810,13 @@
   function bindEvents() {
     function exitToHome() {
       if (session && !session.isReview && !document.getElementById("view-question").hidden) {
-        persistActiveSession();
-        showToast("המבחן נשמר — ניתן להמשיך ממסך הבית.");
+        const allAnswered = session.items.length > 0 && session.items.every((it) => it.selectedDisplayIdx !== null);
+        if (session.finishedAt || (session.mode === "practice" && allAnswered)) {
+          clearActiveSession();
+        } else {
+          persistActiveSession();
+          showToast("המבחן נשמר — ניתן להמשיך ממסך הבית.");
+        }
       }
       clearTimer();
       renderHome();
@@ -2558,7 +2568,7 @@
 
     // Keep local theme & local activeSession
     merged.theme = localSt.theme || remoteSt.theme || "light";
-    merged.activeSession = localSt.activeSession || remoteSt.activeSession || null;
+    merged.activeSession = localSt.activeSession || null;
     return merged;
   }
 
