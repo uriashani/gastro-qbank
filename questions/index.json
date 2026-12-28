@@ -47,6 +47,14 @@
       "file": "sleisenger-mixed-05.json",
       "count": 52,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-hdv-hev",
+      "title": "הפטיטיס D ו-E (כולל גנוטיפים של HEV) — שלייזינגר (מהדורה 12, 10 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-hdv-hev.json",
+      "count": 10,
+      "kind": "practice"
     }
   ]
 }

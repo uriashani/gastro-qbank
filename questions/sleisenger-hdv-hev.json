@@ -4,7 +4,7 @@
   "kind": "practice",
   "questions": [
     {
-      "id": "mix05-liv-10",
+      "id": "hdv-hev-01",
       "n": 1,
       "category": "liver",
       "difficulty": "hard",
@@ -32,7 +32,7 @@
       "source": "שלייזינגר (מהדורה 12), פרק 83 (Hepatitis D), עמ׳ 1376–1378 (Fig. 83.1, Fig. 83.2)"
     },
     {
-      "id": "mix05-liv-11",
+      "id": "hdv-hev-02",
       "n": 2,
       "category": "liver",
       "difficulty": "hard",
@@ -60,7 +60,7 @@
       "source": "שלייזינגר (מהדורה 12), פרק 83 (Hepatitis D), עמ׳ 1378–1380 (Table 83.1, Box 83.1)"
     },
     {
-      "id": "mix05-liv-12",
+      "id": "hdv-hev-03",
       "n": 3,
       "category": "liver",
       "difficulty": "hard",
@@ -88,7 +88,7 @@
       "source": "שלייזינגר (מהדורה 12), פרק 83 (Hepatitis D), עמ׳ 1381–1383"
     },
     {
-      "id": "mix05-liv-13",
+      "id": "hdv-hev-04",
       "n": 4,
       "category": "liver",
       "difficulty": "hard",
@@ -116,7 +116,7 @@
       "source": "שלייזינגר (מהדורה 12), פרק 83 (Hepatitis D), עמ׳ 1382–1384 (Fig. 83.2)"
     },
     {
-      "id": "mix05-liv-14",
+      "id": "hdv-hev-05",
       "n": 5,
       "category": "liver",
       "difficulty": "medium",
@@ -144,7 +144,7 @@
       "source": "שלייזינגר (מהדורה 12), פרק 83 (Hepatitis D), עמ׳ 1375, 1381–1383"
     },
     {
-      "id": "mix05-liv-15",
+      "id": "hdv-hev-06",
       "n": 6,
       "category": "liver",
       "difficulty": "medium",
@@ -172,7 +172,7 @@
       "source": "שלייזינגר (מהדורה 12), פרק 84 (Hepatitis E), עמ׳ 1386–1388 (Table 84.2)"
     },
     {
-      "id": "mix05-liv-16",
+      "id": "hdv-hev-07",
       "n": 7,
       "category": "liver",
       "difficulty": "hard",
@@ -200,7 +200,7 @@
       "source": "שלייזינגר (מהדורה 12), פרק 84 (Hepatitis E), עמ׳ 1387–1391"
     },
     {
-      "id": "mix05-liv-17",
+      "id": "hdv-hev-08",
       "n": 8,
       "category": "liver",
       "difficulty": "hard",
@@ -228,7 +228,7 @@
       "source": "שלייזינגר (מהדורה 12), פרק 84 (Hepatitis E), עמ׳ 1387–1391 (Box 84.2)"
     },
     {
-      "id": "mix05-liv-18",
+      "id": "hdv-hev-09",
       "n": 9,
       "category": "liver",
       "difficulty": "hard",
@@ -256,7 +256,7 @@
       "source": "שלייזינגר (מהדורה 12), פרק 84 (Hepatitis E), עמ׳ 1390–1391"
     },
     {
-      "id": "mix05-liv-19",
+      "id": "hdv-hev-10",
       "n": 10,
       "category": "liver",
       "difficulty": "hard",
