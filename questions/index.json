@@ -31,6 +31,14 @@
       "file": "sleisenger-mixed-03.json",
       "count": 30,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-mixed-04",
+      "title": "סט מעורב 04 — רמת בחינות שלב א׳ 2020–2025 (40 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-mixed-04.json",
+      "count": 40,
+      "kind": "practice"
     }
   ]
 }
