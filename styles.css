@@ -82,6 +82,7 @@
 html {
   font-size: 16px;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -91,6 +92,7 @@ body {
   color: var(--text);
   line-height: 1.6;
   min-height: 100vh;
+  overflow-x: clip;
 }
 
 h1, h2, h3, h4, strong {
@@ -1968,4 +1970,116 @@ bdi[dir="ltr"] {
   background: var(--wrong-soft);
   border-color: var(--wrong);
   color: var(--wrong);
+}
+
+/* ==========================================================================
+   Mobile / iPhone Responsive Fix (v1.5.1)
+   Fixes header overflow, stacked brand title, and full-width button layout.
+   ========================================================================== */
+
+@media (max-width: 767px) {
+  .app-header {
+    width: 100%;
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.45rem;
+    padding: 0.5rem max(0.75rem, env(safe-area-inset-right, 0px)) 0.55rem max(0.75rem, env(safe-area-inset-left, 0px));
+  }
+
+  .brand-btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 36px;
+    padding: 0;
+    gap: 0.55rem;
+  }
+
+  .brand-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+    border-radius: 8px;
+  }
+
+  .brand-text {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .brand-text strong {
+    font-size: 0.96rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .brand-text small {
+    font-size: 0.72rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .header-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem;
+    width: 100%;
+  }
+
+  .header-actions .icon-btn {
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 36px;
+    padding: 0.25rem 0.4rem;
+    font-size: 0.76rem;
+    line-height: 1.1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    white-space: nowrap;
+  }
+
+  .header-actions .sync-dot {
+    width: 6px;
+    height: 6px;
+    margin-left: 0;
+    flex-shrink: 0;
+  }
+
+  .header-actions .badge-count {
+    font-size: 0.68rem;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+  }
+
+  .chip {
+    min-height: 36px;
+    padding: 0.38rem 0.68rem;
+    font-size: 0.84rem;
+  }
+
+  .card {
+    padding: 1rem;
+    border-radius: 14px;
+  }
+
+  .container {
+    padding-left: max(0.75rem, env(safe-area-inset-left, 0px));
+    padding-right: max(0.75rem, env(safe-area-inset-right, 0px));
+  }
+}
+
+@media (max-width: 390px) {
+  .header-actions .icon-btn {
+    font-size: 0.72rem;
+    padding: 0.22rem 0.32rem;
+  }
 }
