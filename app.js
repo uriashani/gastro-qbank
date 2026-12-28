@@ -112,10 +112,12 @@
   let timerSaveTicks = 0;
 
   /* -------------------- Bidi Isolation (Critical) -------------------- */
-  // Isolates drug/chemical tokens (5-ASA), numbers, ranges (2–3), inequalities+units (≥10 mm),
-  // and ratios+units (22/16 mmHg) in mixed Hebrew/English medical text.
+  // Isolates English/Latin medical terms, gene names (MLH1, BRAF V600E, SMAD4),
+  // drug/chemical tokens (5-ASA, Fe²⁺, α1-antitrypsin), translocations (t(11;18)(q21;q21)),
+  // numbers, ranges (12–24), inequalities+units (≥25 kPa), and ratios (22/16 mmHg)
+  // as intact LTR <bdi> runs so digits/letters never invert inside RTL Hebrew text.
   const BIDI_TOKEN_RE =
-    /(?:\b\d+-[A-Za-z][A-Za-z0-9-]*\b|\b[A-Za-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)+\b|(?:[≤≥<>±~]\s*)?\d+(?:[.,]\d+)?(?:\s*[\/–—-]\s*\d+(?:[.,]\d+)?)*(?:\s*[%×]|\s*(?:mmHg|mm\s*Hg|mL\/kg\/h|mL\/kg|mg\/dL|mg\/L|mg\/kg|g\/day|g\/d|ng\/mL|IU\/L|U\/L|mEq\/L|mmol\/L|\/µL|\/uL|kPa|cm|mm|mL|mg|g|kg|L|hr|min|sec|h|d|yr|years|months|weeks|days)\b)?)/g;
+    /(?:[≤≥<>±~]\s*)?(?:(?:\d+(?:[.,]\d+)?-[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._/-]*|\d+(?:[.,]\d+)?[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._/-]*|[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._'/-]*(?:\([A-Za-z0-9;:,._+\s/-]+\))*)(?:(?:\s+|(?:\s*[\/+]\s*))(?:[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._'/-]*(?:\([A-Za-z0-9;:,._+\s/-]+\))*|[≤≥<>±~]?\d+(?:[.,]\d+)?(?:[A-Za-zΑ-Ωα-ω]+|-[A-Za-zΑ-Ωα-ω][A-Za-z0-9-]*|[%×]|(?:[\/–—-]\d+(?:[.,]\d+)?)*)?(?:\s*[%×])?))*|(?:[≤≥<>±~]\s*)?\d+(?:[.,]\d+)?(?:\s*[\/–—-]\s*\d+(?:[.,]\d+)?)*(?:\s*[%×]|\s*(?:mmHg|mm\s*Hg|mL\/kg\/h|mL\/kg|mg\/dL|mg\/L|mg\/kg|g\/dL|g\/day|g\/wk|g\/d|ng\/mL|µg\/mL|µg\/g|IU\/mL|IU\/L|U\/L|mEq\/L|mmol\/L|mOsm\/kg|kcal\/kg\/day|kcal\/day|\/µL|\/uL|µm|kPa|cm|mm|mL|mg|g|kg|L|hr|min|sec|h|d|yr|years|months|weeks|days)\b)?)/g;
 
   function applyBidiIsolation(rootEl) {
     if (!rootEl) return;
@@ -147,8 +149,12 @@
       let match;
 
       while ((match = BIDI_TOKEN_RE.exec(text)) !== null) {
-        const token = match[0];
-        if (!token.trim()) continue;
+        const rawToken = match[0];
+        const token = rawToken.replace(/[.,;:\/-]+$/, "");
+        if (!token.trim()) {
+          if (match.index === BIDI_TOKEN_RE.lastIndex) BIDI_TOKEN_RE.lastIndex++;
+          continue;
+        }
         if (match.index > lastIdx) {
           frag.appendChild(document.createTextNode(text.slice(lastIdx, match.index)));
         }
@@ -158,6 +164,7 @@
         bdi.textContent = token;
         frag.appendChild(bdi);
         lastIdx = match.index + token.length;
+        BIDI_TOKEN_RE.lastIndex = lastIdx;
       }
 
       if (lastIdx < text.length) {
