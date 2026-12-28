@@ -1,0 +1,12 @@
+{
+  "sets": [
+    {
+      "id": "sample-sleisenger",
+      "title": "שאלות דוגמה — שלייזינגר (מהדורה 12)",
+      "date": "2026-12-27",
+      "file": "sample-sleisenger.json",
+      "count": 5,
+      "kind": "practice"
+    }
+  ]
+}
