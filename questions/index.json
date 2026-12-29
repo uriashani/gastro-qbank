@@ -79,6 +79,14 @@
       "file": "sleisenger-hard-07.json",
       "count": 50,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-endoscopy",
+      "title": "שאלות אנדוסקופיה — שלייזינגר (מהדורה 12)",
+      "date": "2026-12-29",
+      "file": "sleisenger-endoscopy.json",
+      "count": 1,
+      "kind": "practice"
     }
   ]
 }
