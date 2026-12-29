@@ -103,6 +103,14 @@
       "file": "sleisenger-tips-he-10q.json",
       "count": 10,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-hard-08",
+      "title": "סט 08 — רמת בחינות אמת (שלייזינגר 12 בלבד, 50 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-hard-08.json",
+      "count": 50,
+      "kind": "practice"
     }
   ]
 }
