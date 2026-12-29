@@ -25,6 +25,7 @@
     { id: "pancreas", label: "לבלב", aliases: ["pancreas"] },
     { id: "biliary", label: "דרכי מרה", aliases: ["biliary"] },
     { id: "liver", label: "כבד", aliases: ["liver"] },
+    { id: "endoscopy", label: "שאלות אנדוסקופיה", aliases: ["endoscopy", "אנדוסקופיה", "שאלות אנדוסקופיה"] },
     { id: "other", label: "אחר", aliases: ["other"] }
   ];
 
