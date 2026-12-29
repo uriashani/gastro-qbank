@@ -10,7 +10,7 @@
       "difficulty": "medium",
       "lang": "he",
       "topic": "GERD — סיווג Los Angeles וקריטריוני Lyon Consensus בניטור pH/אימפדנס",
-      "stem": "<p>מטופל בן 48 פונה עקב צרבת ורגורגיטציה מתמשכות למרות טיפול ב-PPI פעמיים ביום. גסטרוסקופיה שבוצעה תוך טיפול הדגימה שבר רירי בודד באורך 3 mm המוגבל לקפל רירי אחד בוושט הדיסטלי (LA Grade A).</p><p>מהי הקביעה המדויקת ביותר לגבי אבחון GERD לפי קונצנזוס Lyon המוצג בשלייזינגר?</p>",
+      "stem": "<p>מטופל בן 48 פונה עקב צרבת ורגורגיטציה מתמשכות למרות טיפול ב-PPI פעמיים ביום. גסטרוסקופיה שבוצעה תוך טיפול הדגימה שבר רירי בודד באורך 3 mm המוגבל לקפל רירי אחד בוושט הדיסטלי (<strong>LA Grade A</strong>).</p><p>מהי הקביעה המדויקת ביותר לגבי אבחון GERD לפי קונצנזוס Lyon המוצג בשלייזינגר?</p>",
       "options": [
         "LA Grade A מהווה הוכחה אנדוסקופית חד-משמעית ל-GERD ומייתרת כל בירור פיזיולוגי נוסף",
         "בניטור pH אמבולטורי ללא טיפול, AET בין 4% ל-6% מהווה אבחנה ודאית של GERD",
@@ -29,7 +29,7 @@
       ],
       "takeaway": "LA B/C/D ו-AET >6% (ללא PPI) מאשרים GERD באופן חד-משמעי; LA Grade A ו-AET 4%–6% אינם ודאיים, וב-50%–60% מהתסמינים העמידים עם EGD תקין אין כלל GERD.",
       "gist": "LA B/C/D או AET >6% ללא PPI = הוכחה חד-משמעית ל-GERD; ב-LA A או EGD תקין יש לאמת לפני הסלמה.",
-      "source": "שלייזינגר (מהדורה 12), פרק 48 (Gastroesophageal Reflux Disease), עמ׳ 736–741",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 48 (Gastroesophageal Reflux Disease) (PDF parts 20 & 21)",
       "vis": [
         {
           "type": "threshold",
@@ -80,7 +80,7 @@
       ],
       "takeaway": "בכיב ושטי עמוק החשוד ל-CMV יש לדגום את בסיס הכיב (אנדותל/מזנכימה + IHC); בקנדידה ב-AIDS מתחילים fluconazole אמפירי אך אם אין תגובה תוך שבוע מבצעים EGD.",
       "gist": "CMV = כיבים עמוקים, ביופסיה מבסיס הכיב; HSV = כיבים שטחיים 1–3 mm, ביופסיה מהשוליים; קנדידה ללא תגובה ל-fluconazole בשבוע -> EGD.",
-      "source": "שלייזינגר (מהדורה 12), פרק 47 (Esophageal Disorders Caused by Medications, Trauma, and Infection), עמ׳ 726–728",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 33 & 47 (Infectious Esophagitis) (PDF parts 13 & 20)",
       "vis": [
         {
           "type": "table",
@@ -117,7 +117,7 @@
       "difficulty": "medium",
       "lang": "he",
       "topic": "גסטרופרזיס — סינטיגרפיה של 4 שעות והתוויות-נגד ל-Metoclopramide",
-      "stem": "<p>מטופל בן 67 עם מחלת פרקינסון וסוכרת ממושכת פונה עקב בחילות, שובע מוקדם והקאות מזון לא מעוכל. בבדיקת סינטיגרפיית ריקון קיבה למוצקים (ארוחת ביצה מסומנת ב-<sup>99m</sup>Tc, 255 kcal) ללא אופיואידים נמצאה שארית קיבתית של 52% לאחר שעתיים ו-24% לאחר 4 שעות.</p><p>מהי הקביעה הנכונה ביותר לגבי פירוש הבדיקה והטיפול התרופתי במטופל זה?</p>",
+      "stem": "<p>מטופל בן 67 עם מחלת פרקינסון וסוכרת ממושכת פונה עקב בחילות, שובע מוקדם והקאות מזון לא מעוכל. בבדיקת סינטיגרפיית ריקון קיבה למוצקים (ארוחת ביצה מסומנת ב-<sup>99m</sup>Tc, 255 kcal) ללא אופיואידים נמצאה שארית קיבתית של <strong>52% לאחר שעתיים</strong> ו-<strong>24% לאחר 4 שעות</strong>.</p><p>מהי הקביעה הנכונה ביותר לגבי פירוש הבדיקה והטיפול התרופתי במטופל זה?</p>",
       "options": [
         "הבדיקה מאשרת גסטרופרזיס (שארית >10% ב-4 שעות, תופעה המתרחשת בכ-20% מהחולים עם שעתיים תקינות); Metoclopramide אסור לשימוש עקב מחלת פרקינסון וסיכון ל-tardive dyskinesia בלתי הפיכה, ויש להעדיף domperidone",
         "מאחר שהתוצאה בשעתיים תקינה (≤60%), הבדיקה שוללת גסטרופרזיס ואין משמעות לערך ב-4 שעות",
@@ -136,7 +136,7 @@
       ],
       "takeaway": "סינטיגרפיית 4 שעות היא התקן לגסטרופרזיס (>10% ב-4h תופס ~20% שפוספסו ב-2h); Metoclopramide אסור בפרקינסון (black-box ל-tardive dyskinesia) — עדיף domperidone.",
       "gist": "ריקון קיבה >10% ב-4 שעות מאשר גסטרופרזיס גם אם שעתיים תקין; בפרקינסון אסור metoclopramide — להשתמש ב-domperidone.",
-      "source": "שלייזינגר (מהדורה 12), פרק 52 (Gastric Neuromuscular Function and Neuromuscular Disorders), עמ׳ 814–818, 822–824 (Table 52.5)"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 15, 52 & 133 (Gastroparesis) (PDF parts 7, 22, 23 & 63)"
     },
     {
       "id": "mix02-mot-04",
@@ -145,7 +145,7 @@
       "difficulty": "hard",
       "lang": "he",
       "topic": "Dyssynergic Defecation (עצירות חסימתית) וטיפול ב-IBS-D (Rifaximin)",
-      "stem": "<p>מטופלת בת 36 עם עצירות כרונית קשה ומאמץ ניכר בהתרוקנות אינה מגיבה לסיבים ול-PEG. היא מופנית לבירור פיזיולוגי בחשד ל-Dyssynergic Defecation (הפרעת התרוקנות תפקודית).</p><p>מהו רצף הבירור והטיפול המדויק ביותר לפי קריטריוני Rome IV והמלצות שלייזינגר?</p>",
+      "stem": "<p>מטופלת בת 36 עם עצירות כרונית קשה ומאמץ ניכר בהתרוקנות אינה מגיבה לסיבים ול-PEG. היא מופנית לבירור פיזיולוגי בחשד ל-<strong>Dyssynergic Defecation (הפרעת התרוקנות תפקודית)</strong>.</p><p>מהו רצף הבירור והטיפול המדויק ביותר לפי קריטריוני Rome IV והמלצות שלייזינגר?</p>",
       "options": [
         "יש לבצע תחילה בדיקת זמן מעבר במעי הגס (colonic transit study), ורק אם המעבר תקין לעבור למנומטריה אנורקטלית",
         "הטיפול היעיל ביותר ל-dyssynergic defecation הוא העלאת מינון משלשלים אוסמוטיים או כריתת מעי תת-שלמה",
@@ -164,7 +164,7 @@
       ],
       "takeaway": "תמיד לבדוק תפקוד אנורקטלי לפני colonic transit (למניעת false-positive); אבחנת dyssynergia דורשת ≥2/3 בדיקות חריגות והטיפול הוא ביופידבק (>70% הצלחה).",
       "gist": "בירור אנורקטלי קודם ל-colonic transit; ≥2/3 בדיקות חריגות = dyssynergia -> ביופידבק (>70%); ב-IBS-D rifaximin ללא צורך בתבחין נשיפה.",
-      "source": "שלייזינגר (מהדורה 12), פרק 20 (Constipation), עמ׳ 306–310 (Fig. 20.7); ופרק 124 (Irritable Bowel Syndrome), עמ׳ 2160–2163"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 20 & 124 (Constipation, Dyssynergic Defecation & IBS) (PDF parts 9, 57, 58 & 62)"
     },
     {
       "id": "mix02-sto-05",
@@ -173,10 +173,10 @@
       "difficulty": "easy",
       "lang": "he",
       "topic": "דימום מכיב פפטי — סיווג Forrest וניהול כיב בעל בסיס נקי (Forrest III)",
-      "stem": "<p>מטופל בן 58 יציב המודינמית מתקבל לאחר אירוע בודד של מלנה. בגסטרוסקופיה שבוצעה תוך 12 שעות מודגם כיב פפטי בקוטר 8 mm בבצל התריסריון בעל בסיס נקי (clean-based ulcer, Forrest III) ללא קריש או כלי דם נראה.</p><p>מהו הסיכון לדימום חוזר ללא טיפול אנדוסקופי ומהי הגישה הנכונה למטופל זה?</p>",
+      "stem": "<p>מטופל בן 58 יציב המודינמית מתקבל לאחר אירוע בודד של מלנה. בגסטרוסקופיה שבוצעה תוך 12 שעות מודגם כיב פפטי בקוטר 8 mm בבצל התריסריון בעל <strong>בסיס נקי (clean-based ulcer, Forrest III)</strong> ללא קריש או כלי דם נראה.</p><p>מהו הסיכון לדימום חוזר ללא טיפול אנדוסקופי ומהי הגישה הנכונה למטופל זה?</p>",
       "options": [
         "סיכון לדימום חוזר 33% — נדרש טיפול אנדוסקופי בקליפים ואשפוז של 72 שעות עם PPI תוך-ורידי",
-        "סיכון לדימום חוזר &lt;5% — אין צורך בטיפול אנדוסקופי, ניתן לחדש כלכלה לאחר הבדיקה, לטפל ב-PPI פומי ולשחרר אם אין התוויה אחרת לאשפוז",
+        "סיכון לדימום חוזר <5% — אין צורך בטיפול אנדוסקופי, ניתן לחדש כלכלה לאחר הבדיקה, לטפל ב-PPI פומי ולשחרר אם אין התוויה אחרת לאשפוז",
         "סיכון לדימום חוזר 50% — נדרש הזרקת אדרנלין + קואגולציה תרמית",
         "סיכון לדימום חוזר 90% — יש להפנות ישירות לאמבוליזציה אנגיוגרפית",
         "חובה לצום 48 שעות ולקבל עירוי PPI רציף לפני שניתן להאכיל את המטופל"
@@ -192,7 +192,7 @@
       ],
       "takeaway": "כיב בעל בסיס נקי (Forrest III) נושא <5% סיכון לדימום חוזר — ללא טיפול אנדוסקופי, כלכלה מוקדמת, PPI פומי ושחרור במטופל יציב.",
       "gist": "Forrest III (בסיס נקי) = <5% דימום חוזר -> ללא טיפול אנדוסקופי, אכילה מוקדמת, PPI פומי ושחרור.",
-      "source": "שלייזינגר (מהדורה 12), פרק 21 (Gastrointestinal Bleeding), עמ׳ 328–331",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 21 (Acute Gastrointestinal Bleeding) (PDF parts 9 & 10)",
       "vis": [
         {
           "type": "table",
@@ -253,7 +253,7 @@
       ],
       "takeaway": "בדימום חוזר לאחר המוסטזיס מכיב פפטי: גסטרוסקופיה חוזרת דחופה היא קו הבחירה (73% הצלחה מתמשכת, פחות סיבוכים מניתוח); כיב ≥2 cm מנבא כישלון.",
       "gist": "דימום חוזר מכיב פפטי -> גסטרוסקופיה חוזרת דחופה (73% הצלחה); כיב ≥2 cm מנבא כישלון.",
-      "source": "שלייזינגר (מהדורה 12), פרק 21 (Gastrointestinal Bleeding), עמ׳ 331–334"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 21 (Acute Gastrointestinal Bleeding — Recurrent Peptic Ulcer Bleeding) (PDF parts 9 & 10)"
     },
     {
       "id": "mix02-sto-07",
@@ -262,7 +262,7 @@
       "difficulty": "hard",
       "lang": "he",
       "topic": "גסטריטיס אטרופית אוטואימונית (AMAG) וגידולים נוירואנדוקריניים של הקיבה (Type 1 מול Type 3)",
-      "stem": "<p>מטופלת בת 56 עם אנמיה מאקרוציטית וחסר ויטמין B12 עוברת גסטרוסקופיה המדגימה אטרופיה של גוף הקיבה (עם שמירה על האנטרום) ומספר פוליפים תת-ריריים קטנים (&lt;1 cm) בגוף הקיבה שמתבררים בביופסיה כ-Gastric Neuroendocrine Tumors (NETs). גסטרין בצום מוגבר משמעותית, ו-Pepsinogen I ויחס PGI/PGII נמוכים.</p><p>מהי הקביעה הנכונה ביותר לגבי הסרולוגיה והטיפול בגידולים מסוג זה לעומת Type 3 Gastric NET?</p>",
+      "stem": "<p>מטופלת בת 56 עם אנמיה מאקרוציטית וחסר ויטמין B12 עוברת גסטרוסקופיה המדגימה אטרופיה של גוף הקיבה (עם שמירה על האנטרום) ומספר פוליפים תת-ריריים קטנים (&lt;1 cm) בגוף הקיבה שמתבררים בביופסיה כ-<strong>Gastric Neuroendocrine Tumors (NETs)</strong>. גסטרין בצום מוגבר משמעותית, ו-Pepsinogen I ויחס PGI/PGII נמוכים.</p><p>מהי הקביעה הנכונה ביותר לגבי הסרולוגיה והטיפול בגידולים מסוג זה לעומת Type 3 Gastric NET?</p>",
       "options": [
         "נוגדני anti-parietal cell הם הסגוליים יותר, ואילו נוגדני anti-intrinsic factor הם הרגישים יותר",
         "Type 3 Gastric NETs נסוגים באופן קבוע לאחר אנטרקטומיה בלבד",
@@ -281,7 +281,7 @@
       ],
       "takeaway": "ב-AMAG: anti-IF סגולי יותר, anti-parietal רגיש יותר, PGI ו-PGI/PGII נמוכים; Type 1 NET תלוי-גסטרין (אנטרקטומיה >80% בריבוי נגעים) לעומת Type 3 (גסטרין תקין -> כריתה כירורגית).",
       "gist": "AMAG: anti-IF סגולי, anti-parietal רגיש; Type 1 NET (גסטרין גבוה) -> שמרני/אנטרקטומיה (>80%) מול Type 3 (גסטרין תקין) -> ניתוח.",
-      "source": "שלייזינגר (מהדורה 12), פרק 54 (Gastritis and Gastropathy), עמ׳ 859–862; ופרק 43 (Neuroendocrine Tumors), עמ׳ 657–659",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 43 & 54 (Autoimmune Gastritis & Gastric NETs) (PDF parts 18 & 24)",
       "vis": [
         {
           "type": "table",
@@ -337,7 +337,7 @@
       ],
       "takeaway": "ב-OGIB: ≥50% מהמופנים הם בעלי נגע שפוספס ב-EGD/קולונוסקופיה; מעל גיל 40 וב-CKD (47% מול 18%) אנגיואקטזיות שולטות, ו-VCE מכוונת אנטרוסקופיה עמוקה.",
       "gist": "OGIB: לשקול second-look (≥50% נגעים בטווח רגיל); בגיל ≥40 וב-CKD אנגיואקטזיות מובילות; VCE ממקמת אך לא מטפלת.",
-      "source": "שלייזינגר (מהדורה 12), פרק 21 (Gastrointestinal Bleeding), עמ׳ 350–356"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 21 & 36 (Obscure GI Bleeding & Vascular Lesions) (PDF parts 9, 10 & 15)"
     },
     {
       "id": "mix02-gib-09",
@@ -365,7 +365,7 @@
       ],
       "takeaway": "תסמונת היידה = AS + אנגיואקטזיות עקב ביקוע HMW vWF על-ידי ADAMTS13 (acquired vWD Type 2A); AVR/TAVI מפסיקה דימום ב-62% בשנה 1 ו-83% ב-5 שנים.",
       "gist": "Heyde = AS + אנגיואקטזיות -> shear stress + ADAMTS13 -> acquired vWD 2A; TAVI/AVR פותרת דימום עמיד (62% שנה 1, 83% 5 שנים).",
-      "source": "שלייזינגר (מהדורה 12), פרק 36 (Vascular Lesions of the Gastrointestinal Tract), עמ׳ 545–547"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 36 (Vascular Lesions of the GI Tract — Heyde Syndrome) (PDF part 15)"
     },
     {
       "id": "mix02-gib-10",
@@ -393,7 +393,7 @@
       ],
       "takeaway": "ב-LGIB חריף: קודם שלילת UGIB סוער; ביציב -> קולונוסקופיה תוך 12–48h (סטיגמות ב-10%–20%); בלא יציב/מדמם פעיל -> אנגיוגרפיה + אמבוליזציה (MDCT עדיף על RBC scan).",
       "gist": "LGIB: שלילת UGIB -> ביציב קולונוסקופיה 12–48h; בלא יציב אנגיוגרפיה ואמבוליזציה (MDCT עדיף על tagged RBC).",
-      "source": "שלייזינגר (מהדורה 12), פרק 21 (Gastrointestinal Bleeding), עמ׳ 342–346; ופרק 123 (Diverticular Disease of the Colon), עמ׳ 2147–2149",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 21 & 123 (Lower GI Bleeding & Diverticular Hemorrhage) (PDF parts 9, 10 & 57)",
       "vis": [
         {
           "type": "flowchart",
@@ -441,7 +441,7 @@
       ],
       "takeaway": "ב-SIBO (סקלרודרמה/ניתוחים/היצרויות): דה-קוניוגציה של חומצות מרה גורמת לסטאטוריאה וחסר B12; תקן הזהב הוא שאיבת ג'ג'ונום, והטיפול המועדף הוא rifaximin ל-7–10 ימים.",
       "gist": "SIBO: דה-קוניוגציית חומצות מרה -> סטאטוריאה + חסר B12; טיפול מועדף rifaximin ל-7–10 ימים.",
-      "source": "שלייזינגר (מהדורה 12), פרק 107 (Small Intestinal Bacterial Overgrowth), עמ׳ 1846–1854"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 108 (Small Intestinal Bacterial Overgrowth) (PDF parts 50 & 51)"
     },
     {
       "id": "mix02-sbn-12",
@@ -450,7 +450,7 @@
       "difficulty": "hard",
       "lang": "he",
       "topic": "מחלת וויפל (Whipple Disease) — אבחון, טיפול ומלכודת הביופסיה במעקב",
-      "stem": "<p>גבר בן 59 פונה עקב שלשול ממושך, ירידה של 14 kg, ארתרלגיות נודדות, היפרפיגמנטציה עורית, דמנציה מתקדמת ותנועות קצביות מתואמות של העיניים ושרירי הלעיסה (oculomasticatory myorhythmia). בביופסיית תריסריון מודגמים מקרופאגים חיוביים ל-PAS ב-lamina propria ו-PCR חיובי ל-<em>Tropheryma whipplei</em>.</p><p>מהו משטר הטיפול המומלץ ומה חשוב לדעת לגבי ביופסיות מעקב מהתריסריון?</p>",
+      "stem": "<p>גבר בן 59 פונה עקב שלשול ממושך, ירידה של 14 kg, ארתרלגיות נודדות, היפרפיגמנטציה עורית, דמנציה מתקדמת ותנועות קצביות מתואמות של העיניים ושרירי הלעיסה (<strong>oculomasticatory myorhythmia</strong>). בביופסיית תריסריון מודגמים <strong>מקרופאגים חיוביים ל-PAS</strong> ב-lamina propria ו-PCR חיובי ל-<em>Tropheryma whipplei</em>.</p><p>מהו משטר הטיפול המומלץ ומה חשוב לדעת לגבי ביופסיות מעקב מהתריסריון?</p>",
       "options": [
         "השראה ב-IV ceftriaxone 2 g ליום (או פעמיים ביום) למשך 10–14 ימים ולאחריה TMP-SMX פומי למשך 12 חודשים; חשוב לדעת שמקרופאגים PAS-חיוביים (Type 3/4) עלולים להתמיד >10 שנים למרות הפוגה מעיית, ולכן ערכה הפרוגנוסטי של היסטולוגיית מעקב מוגבל",
         "טיפול ב-doxycycline בלבד למשך 14 ימים ללא צורך בטיפול תחזוקתי",
@@ -469,7 +469,7 @@
       ],
       "takeaway": "מחלת וויפל (T. whipplei, PAS+ מקרופאגים, oculomasticatory myorhythmia): IV ceftriaxone 10–14d -> TMP-SMX פומי 12 חודשים; מקרופאגים PAS+ מתמידים >10 שנים גם בהפוגה.",
       "gist": "Whipple: IV ceftriaxone 10–14d -> TMP-SMX ל-12 חודשים; PAS+ macrophages נשארים >10 שנים גם בריפוי.",
-      "source": "שלייזינגר (מהדורה 12), פרק 111 (Whipple Disease), עמ׳ 1912–1916"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 111 (Whipple Disease) (PDF part 51)"
     },
     {
       "id": "mix02-sbn-13",
@@ -478,7 +478,7 @@
       "difficulty": "medium",
       "lang": "he",
       "topic": "תסמונת המעי הקצר (Short Bowel Syndrome) — אורך שארית וסיבוכים מטבוליים",
-      "stem": "<p>מטופל בן 47 עבר כריתה נרחבת של המעי הדק עקב איסכמיה מזנטריאלית, וכעת נותר עם 140 cm של מעי דק תפקודי המחובר למעי גס שלם (colon in continuity). מספר חודשים לאחר מכן הוא מפתח אירועים חוזרים של אבני כליה וכן אפיזודה של בלבול, אטקסיה ודיבור מעורפל עם חמצת מטבולית ו-anion gap מוגבר (אך רמת L-lactate תקינה).</p><p>אילו שני סיבוכים קלאסיים של Short Bowel Syndrome מסבירים את מצבו?</p>",
+      "stem": "<p>מטופל בן 47 עבר כריתה נרחבת של המעי הדק עקב איסכמיה מזנטריאלית, וכעת נותר עם <strong>140 cm של מעי דק תפקודי המחובר למעי גס שלם (colon in continuity)</strong>. מספר חודשים לאחר מכן הוא מפתח אירועים חוזרים של אבני כליה וכן אפיזודה של בלבול, אטקסיה ודיבור מעורפל עם חמצת מטבולית ו-anion gap מוגבר (אך רמת L-lactate תקינה).</p><p>אילו שני סיבוכים קלאסיים של Short Bowel Syndrome מסבירים את מצבו?</p>",
       "options": [
         "אבני חומצת שתן ו-L-lactic acidosis ממקור שרירי",
         "היפוקסלוריה אנטרית ובססת מטבולית היפוכלורמית",
@@ -497,7 +497,7 @@
       ],
       "takeaway": "SBS (לרוב ≤150–200 cm מעי דק) עם מעי גס מחובר גורמת לאבני calcium oxalate ול-D-lactic acidosis (אנצפלופתיה + anion gap עם L-lactate תקין), לצד אבני מרה ומחלת כבד.",
       "gist": "SBS + מעי גס מחובר = אבני calcium oxalate + D-lactic acidosis (L-lactate תקין).",
-      "source": "שלייזינגר (מהדורה 12), פרק 108 (Short Bowel Syndrome), עמ׳ 1860–1867"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 106 & 107 (Short Bowel Syndrome) (PDF parts 49 & 50)"
     },
     {
       "id": "mix02-inf-14",
@@ -506,7 +506,7 @@
       "difficulty": "medium",
       "lang": "he",
       "topic": "שלשול חיידקי: STEC (E. coli O157:H7), סיכון ל-HUS וסיבוכי Campylobacter",
-      "stem": "<p>מטופל בן 23 פונה עם שלשול דמי עז וכאב בטן עוויתי ללא חום גבוה. בדיקת PCR מצואה חיובית ל-Shiga toxin-producing <em>E. coli</em> (STEC O157:H7).</p><p>מהי הקביעה הנכונה ביותר לגבי טיפול אנטיביוטי ב-STEC ומהו הסיבוך הנוירולוגי הקלאסי של <em>Campylobacter</em>?</p>",
+      "stem": "<p>מטופל בן 23 פונה עם שלשול דמי עז וכאב בטן עוויתי ללא חום גבוה. בדיקת PCR מצואה חיובית ל-<strong>Shiga toxin-producing <em>E. coli</em> (STEC O157:H7)</strong>.</p><p>מהי הקביעה הנכונה ביותר לגבי טיפול אנטיביוטי ב-STEC ומהו הסיבוך הנוירולוגי הקלאסי של <em>Campylobacter</em>?</p>",
       "options": [
         "אין לתת אנטיביוטיקה שגרתית ב-STEC (פלואורוקינולונים כגון ciprofloxacin מעודדים ייצור Shiga toxin מקודד-פאג' ומעלים את הסיכון ל-HUS); Campylobacter הוא הזיהום הקודם השכיח ביותר ל-Guillain-Barré syndrome (1 ל-10,000)",
         "יש להתחיל מיד ciprofloxacin פומי ל-5 ימים כדי לקצר את המחלה ולמנוע HUS",
@@ -525,7 +525,7 @@
       ],
       "takeaway": "ב-STEC להימנע מאנטיביוטיקה (מעלה Shiga toxin ו-HUS); Campylobacter הוא הזיהום השכיח ביותר לפני Guillain-Barré (1:10,000); ב-Salmonella אנטיביוטיקה רק לקבוצות סיכון.",
       "gist": "STEC -> ללא אנטיביוטיקה (סיכון HUS); Campylobacter -> GBS (1:10,000) ו-reactive arthritis.",
-      "source": "שלייזינגר (מהדורה 12), פרק 112 (Infectious Enteritis and Proctocolitis), עמ׳ 1929–1932, 1940–1941"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 113 (Bacterial Enteric Infections) (PDF parts 51 & 52)"
     },
     {
       "id": "mix02-inf-15",
@@ -553,7 +553,7 @@
       ],
       "takeaway": "אבצס אמבי: metronidazole 750 mg TID × 7–10d ולאחריו (לא יחד) paromomycin; ניקוז רק אם אין תגובה ב-5–7d או באונה שמאלית ליד פריקרד. גיארדיה נשנית -> לבדוק CVID/IgA.",
       "gist": "אבצס אמבי = metronidazole ואז paromomycin (לא יחד); ניקוז רק בחוסר תגובה 5–7d או אונה שמאלית. Giardia חוזרת -> CVID/IgA.",
-      "source": "שלייזינגר (מהדורה 12), פרק 86 (Bacterial, Parasitic, and Fungal Infections of the Liver), עמ׳ 1417–1419 (Fig. 86.11); ופרק 115 (Intestinal Protozoa), עמ׳ 1980–1982"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 86 & 115 (Amebiasis & Giardiasis) (PDF parts 38, 52 & 53)"
     },
     {
       "id": "mix02-col-16",
@@ -562,7 +562,7 @@
       "difficulty": "easy",
       "lang": "he",
       "topic": "דיברטיקוליטיס חריפה לא-מסובכת — גישה סלקטיבית לאנטיביוטיקה וקולונוסקופיית מעקב",
-      "stem": "<p>מטופל בן 57, בריא ברקע ואימונוקומפטנטי, מתקבל עם כאב בבטן שמאלית תחתונה וחום קל. ב-CT בטן מודגמת דיברטיקוליטיס חריפה לא-מסובכת של הסיגמואיד ללא אבצס, ללא אוויר חופשי וללא פיסטולה. הוא לא עבר קולונוסקופיה בעשור האחרון.</p><p>מהי הגישה המומלצת ביותר לגבי אנטיביוטיקה וקולונוסקופיה לפי המחקרים האקראיים (AVOD, DIABOLO) והנחיות AGA המוצגות בשלייזינגר?</p>",
+      "stem": "<p>מטופל בן 57, בריא ברקע ואימונוקומפטנטי, מתקבל עם כאב בבטן שמאלית תחתונה וחום קל. ב-CT בטן מודגמת <strong>דיברטיקוליטיס חריפה לא-מסובכת</strong> של הסיגמואיד ללא אבצס, ללא אוויר חופשי וללא פיסטולה. הוא לא עבר קולונוסקופיה בעשור האחרון.</p><p>מהי הגישה המומלצת ביותר לגבי אנטיביוטיקה וקולונוסקופיה לפי המחקרים האקראיים (AVOD, DIABOLO) והנחיות AGA המוצגות בשלייזינגר?</p>",
       "options": [
         "חובה לתת אנטיביוטיקה תוך-ורידית רחבת-טווח לכל מקרה של דיברטיקוליטיס לא-מסובכת ולבצע קולונוסקופיה תוך 48 שעות",
         "יש להמתין 12 חודשים לפני ביצוע קולונוסקופיית מעקב",
@@ -581,7 +581,7 @@
       ],
       "takeaway": "בדיברטיקוליטיס לא-מסובכת באימונוקומפטנטי: אנטיביוטיקה סלקטיבית בלבד (AVOD/DIABOLO); ללא אנדוסקופיה בשלב החריף; קולונוסקופיה ב-6–8 שבועות לשלילת CRC.",
       "gist": "דיברטיקוליטיס לא-מסובכת -> אנטיביוטיקה סלקטיבית; קולונוסקופיה נדחית ל-6–8 שבועות.",
-      "source": "שלייזינגר (מהדורה 12), פרק 123 (Diverticular Disease of the Colon), עמ׳ 2142–2146"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 123 (Diverticular Disease of the Colon) (PDF parts 57 & 58)"
     },
     {
       "id": "mix02-col-17",
@@ -590,11 +590,11 @@
       "difficulty": "hard",
       "lang": "he",
       "topic": "Acute Colonic Pseudo-Obstruction (תסמונת Ogilvie) — Neostigmine והתוויות-נגד",
-      "stem": "<p>מטופל בן 73 המאושפז לאחר ניתוח החלפת ירך מפתח תפיחות בטנית מאסיבית ללא חסימה מכנית ב-CT, עם קוטר צקום של 11 cm. הוא אינו מגיב לטיפול שמרני (צום, זונדה, תיקון אלקטרוליטים והפסקת אופיואידים). דופק 86/min, לחץ דם 126/74 mmHg, ללא ברונכוספזם וללא פרפורציה, אך קריאטינין בסרום 3.6 mg/dL.</p><p>מהי הקביעה הנכונה ביותר לגבי מתן IV Neostigmine וניהול תסמונת Ogilvie במטופל זה?</p>",
+      "stem": "<p>מטופל בן 73 המאושפז לאחר ניתוח החלפת ירך מפתח תפיחות בטנית מאסיבית ללא חסימה מכנית ב-CT, עם <strong>קוטר צקום של 11 cm</strong>. הוא אינו מגיב לטיפול שמרני (צום, זונדה, תיקון אלקטרוליטים והפסקת אופיואידים). דופק 86/min, לחץ דם 126/74 mmHg, ללא ברונכוספזם וללא פרפורציה, אך <strong>קריאטינין בסרום 3.6 mg/dL</strong>.</p><p>מהי הקביעה הנכונה ביותר לגבי מתן IV Neostigmine וניהול תסמונת Ogilvie במטופל זה?</p>",
       "options": [
         "קוטר צקום 11 cm הוא מתחת לסף הסיכון לפרפורציה (15 cm) ואין צורך בהתערבות",
         "קריאטינין 3.6 mg/dL אינו התוויית-נגד ל-neostigmine, וניתן לתת 2 mg בולוס מהיר ללא ניטור ECG",
-        "Neostigmine תוך-ורידי (2 mg באיטיות תחת ניטור לבבי עם atropine מוכן) משיג רזולוציה ב-~90% תוך 30 דקות, אך קריאטינין &gt;3 mg/dL הוא התוויית-נגד (לצד ברדיקרדיה, SBP &lt;90, ברונכוספזם ופרפורציה) — לכן במטופל זה יש לפנות לדקומפרסיה קולונוסקופית",
+        "Neostigmine תוך-ורידי (2 mg באיטיות תחת ניטור לבבי עם atropine מוכן) משיג רזולוציה ב-~90% תוך 30 דקות, אך קריאטינין >3 mg/dL הוא התוויית-נגד (לצד ברדיקרדיה, SBP <90, ברונכוספזם ופרפורציה) — לכן במטופל זה יש לפנות לדקומפרסיה קולונוסקופית",
         "לאחר הצלחת neostigmine אין תועלת במתן PEG יומי למניעת הישנות",
         "חוקני בריום הם טיפול הבחירה בתסמונת Ogilvie"
       ],
@@ -609,7 +609,7 @@
       ],
       "takeaway": "ב-Ogilvie (צקום >9 cm): IV neostigmine 2 mg (איטי + ECG + atropine) פותר ~90% ב-30 דק' ו-PEG יומי מוריד הישנות (0% מול 33%); התוויות-נגד: Cr >3, ברדיקרדיה, SBP <90, ברונכוספזם -> דקומפרסיה קולונוסקופית.",
       "gist": "Ogilvie >9 cm: IV neostigmine (~90%) אך Cr >3 / ברדיקרדיה / SBP <90 / אסתמה = התוויית-נגד -> קולונוסקופיית דקומפרסיה.",
-      "source": "שלייזינגר (מהדורה 12), פרק 126 (Ileus and Pseudo-Obstruction Syndromes), עמ׳ 2193–2196",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 126 (Acute Colonic Pseudo-Obstruction — Ogilvie Syndrome) (PDF parts 58 & 59)",
       "vis": [
         {
           "type": "threshold",
@@ -641,7 +641,7 @@
       "difficulty": "hard",
       "lang": "he",
       "topic": "Juvenile Polyposis Syndrome (JPS) ותסמונת החפיפה SMAD4-HHT",
-      "stem": "<p>נער בן 16 פונה עקב דמם רקטלי ואפיסטקסיס חוזר. בקולונוסקופיה נמצאים 8 פוליפים היסטולוגיים מסוג juvenile polyps במעי הגס, ובבדיקה גופנית נראות טלנגיאקטזיות בשפתיים ובאצבעות. אביו סבל מ-AVM ריאתי.</p><p>איזו מוטציה גנטית היא הסבירה ביותר ומהו גיל התחלת המעקב הקולונוסקופי בתסמונת חפיפה זו?</p>",
+      "stem": "<p>נער בן 16 פונה עקב דמם רקטלי ואפיסטקסיס חוזר. בקולונוסקופיה נמצאים 8 פוליפים היסטולוגיים מסוג <strong>juvenile polyps</strong> במעי הגס, ובבדיקה גופנית נראות טלנגיאקטזיות בשפתיים ובאצבעות. אביו סבל מ-AVM ריאתי.</p><p>איזו מוטציה גנטית היא הסבירה ביותר ומהו גיל התחלת המעקב הקולונוסקופי בתסמונת חפיפה זו?</p>",
       "options": [
         "מוטציה ב-STK11; קולונוסקופיה החל מגיל 40",
         "מוטציה ב-APC; חפיפה עם HHT אופיינית ל-FAP",
@@ -660,7 +660,7 @@
       ],
       "takeaway": "JPS (≥5 פוליפים ג'ובניליים): SMAD4 (20%–25%) ו-BMPR1A (20%); בעד 20% מנשאי SMAD4 יש חפיפת HHT (AVMs), ומעקב קולונוסקופי מתחיל בגיל 15.",
       "gist": "JPS + אפיסטקסיס/טלנגיאקטזיות/AVM = מוטציה ב-SMAD4 (JPS-HHT); קולונוסקופיה מגיל 15.",
-      "source": "שלייזינגר (מהדורה 12), פרק 128 (Colonic Polyps and Polyposis Syndromes), עמ׳ 2256–2257"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 36 & 128 (Juvenile Polyposis Syndrome & SMAD4-HHT) (PDF parts 11, 15 & 60)"
     },
     {
       "id": "mix02-her-19",
@@ -669,7 +669,7 @@
       "difficulty": "medium",
       "lang": "he",
       "topic": "תסמונת קאודן (Cowden / PTEN) מול תסמונת Cronkhite-Canada",
-      "stem": "<p>מטופלת בת 34 מגיעה לייעוץ גנטי עקב מאקרוצפליה, נגעי פנים מסוג facial trichilemmomas, פפילומטוזיס בפה ופוליפים המרטומטיים במערכת העיכול (עם muscularis mucosae לא מאורגנת). בדיקה גנטית מאשרת מוטציה בגן PTEN.</p><p>מהם סיכוני הממאירות והמעקב המומלץ בתסמונת זו, ובמה היא נבדלת מתסמונת Cronkhite-Canada?</p>",
+      "stem": "<p>מטופלת בת 34 מגיעה לייעוץ גנטי עקב <strong>מאקרוצפליה, נגעי פנים מסוג facial trichilemmomas</strong>, פפילומטוזיס בפה ופוליפים המרטומטיים במערכת העיכול (עם muscularis mucosae לא מאורגנת). בדיקה גנטית מאשרת מוטציה בגן <strong>PTEN</strong>.</p><p>מהם סיכוני הממאירות והמעקב המומלץ בתסמונת זו, ובמה היא נבדלת מתסמונת Cronkhite-Canada?</p>",
       "options": [
         "הסיכון הגבוה ביותר הוא לסרטן המעי הגס (85%), ואין סיכון מוגבר לסרטן שד או בלוטת התריס",
         "מדובר בתסמונת Cowden (אוטוזומלית דומיננטית, PTEN ב-81%): סיכון לכל החיים לסרטן שד 85% (ממוגרפיה מגיל 30), תירואיד 35% (US שנתי מגיל הנעורים), רחם 28% ומעי גס 9% (קולונוסקופיה כל 5 שנים מגיל 35); בניגוד ל-Cronkhite-Canada שהיא לא-תורשתית (ספורדית) עם אלופציה, דיסטרופיה של ציפורניים, היפרפיגמנטציה ו-protein-losing enteropathy",
@@ -688,7 +688,7 @@
       ],
       "takeaway": "Cowden (AD, PTEN): trichilemmomas, מאקרוצפליה; סיכוני סרטן: שד 85%, תירואיד 35%, רחם 28%, מעי גס 9% (קולונוסקופיה q5y מגיל 35). Cronkhite-Canada: לא-תורשתית, אלופציה/ציפורניים/PLE.",
       "gist": "Cowden (PTEN): שד 85%, תירואיד 35%, מעי גס 9% (q5y מגיל 35); Cronkhite-Canada = ספורדית עם אלופציה, ציפורניים ו-PLE.",
-      "source": "שלייזינגר (מהדורה 12), פרק 128 (Colonic Polyps and Polyposis Syndromes), עמ׳ 2257–2258",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 128 (Hamartomatous Polyposis Syndromes — Cowden & Cronkhite-Canada) (PDF part 60)",
       "vis": [
         {
           "type": "table",
@@ -725,13 +725,13 @@
       "difficulty": "medium",
       "lang": "he",
       "topic": "Serrated Polyposis Syndrome (SPS) — קריטריוני WHO ומעקב קולונוסקופי",
-      "stem": "<p>מטופל בן 53 עובר קולונוסקופיית סקר שבה נכרתים 6 פוליפים משוננים (sessile serrated lesions) הממוקמים במעי הגס העולה והרוחבי (פרוקסימלית לסיגמואיד), שמתוכם שלושה בקוטר 12–15 mm.</p><p>האם המטופל עומד בקריטריוני WHO ל-Serrated Polyposis Syndrome (SPS) ומהו מרווח המעקב המומלץ?</p>",
+      "stem": "<p>מטופל בן 53 עובר קולונוסקופיית סקר שבה נכרתים 6 פוליפים משוננים (sessile serrated lesions) הממוקמים במעי הגס העולה והרוחבי (פרוקסימלית לסיגמואיד), שמתוכם שלושה בקוטר 12–15 mm.</p><p>האם המטופל עומד בקריטריוני WHO ל-<strong>Serrated Polyposis Syndrome (SPS)</strong> ומהו מרווח המעקב המומלץ?</p>",
       "options": [
         "אינו עומד בקריטריונים שכן נדרשים לפחות 50 פוליפים משוננים",
         "מומלצת פרוקטוקולקטומיה מניעתית מיידית בכל מטופל העומד בקריטריוני SPS",
         "עומד בקריטריונים, אך הסיכון ל-CRC נמוך ולכן מספיקה קולונוסקופיה כל 5–10 שנים",
         "הפוליפים המשוננים חייבים להיות מוגבלים לרקטום כדי לעמוד בקריטריון WHO הראשון",
-        "עומד בקריטריון WHO הראשון (≥5 פוליפים משוננים פרוקסימלית לסיגמואיד עם ≥2 בקוטר &gt;10 mm; או הקריטריון השני: &gt;20 פוליפים משוננים בכל גודל לאורך כל המעי הגס); עקב סיכון גבוה מאוד ל-CRC (SIR ~18.7) מומלצת קולונוסקופיה כל 1–2 שנים"
+        "עומד בקריטריון WHO הראשון (≥5 פוליפים משוננים פרוקסימלית לסיגמואיד עם ≥2 בקוטר >10 mm; או הקריטריון השני: >20 פוליפים משוננים בכל גודל לאורך כל המעי הגס); עקב סיכון גבוה מאוד ל-CRC (SIR ~18.7) מומלצת קולונוסקופיה כל 1–2 שנים"
       ],
       "answer": 4,
       "explanation": "<p>לפי הגדרת <strong>WHO</strong> המעודכנת המוצגת בשלייזינגר, אבחנת <strong>Serrated Polyposis Syndrome (SPS)</strong> נקבעת בנוכחות אחד משני הקריטריונים: <strong>(1) ≥5 פוליפים משוננים מאומתים היסטולוגית פרוקסימלית לסיגמואיד, מהם ≥2 בקוטר &gt;10 mm</strong>; או <strong>(2) &gt;20 פוליפים משוננים מכל גודל המפוזרים לאורך המעי הגס</strong>.</p><p>מטופל זה (6 פוליפים משוננים פרוקסימלית לסיגמואיד, 3 מהם &gt;10 mm) עומד בבירור בקריטריון הראשון. התסמונת נושאת סיכון מוגבר משמעותית לסרטן המעי הגס (<strong>SIR ~18.7</strong>), ולכן נדרש מעקב אנדוסקופי צפוף עם <strong>קולונוסקופיה כל 1–2 שנים</strong> וכריתת הפוליפים (ולא כריתת מעי מניעתית מיידית כל עוד ניתן לשלוט בפוליפים אנדוסקופית).</p>",
@@ -744,7 +744,7 @@
       ],
       "takeaway": "SPS (WHO): ≥5 פוליפים משוננים פרוקסימלית לסיגמואיד (≥2 >10 mm) או >20 בכל המעי; סיכון גבוה ל-CRC (SIR ~18.7) -> קולונוסקופיה כל 1–2 שנים.",
       "gist": "SPS: ≥5 פרוקסימליים לסיגמואיד (≥2 >10 mm) או >20 בכל המעי -> קולונוסקופיה כל 1–2 שנים.",
-      "source": "שלייזינגר (מהדורה 12), פרק 128 (Colonic Polyps and Polyposis Syndromes), עמ׳ 2246–2248"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 128 (Serrated Polyposis Syndrome) (PDF part 60)"
     },
     {
       "id": "mix02-ibd-21",
@@ -772,7 +772,7 @@
       ],
       "takeaway": "ב-IBD בהיריון: ממשיכים 5-ASA ו-AZA/6-MP (עם sulfasalazine -> חומצה פולית 2–5 mg/d); מפסיקים MTX ≥6 חודשים מראש; קיסרי במחלה פריאנאלית פעילה (ולעיתים IPAA).",
       "gist": "IBD בהיריון: ממשיכים 5-ASA/AZA (סולפסלזין + פולית 2–5 mg); MTX אסור (≥6 חודשים מראש); קיסרי בפריאנאלית פעילה.",
-      "source": "שלייזינגר (מהדורה 12), פרק 38 (GI and Hepatic Disorders in the Pregnant Patient), עמ׳ 580–582; ופרק 118 (Management of IBD), עמ׳ 2069–2071"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 38, 117 & 118 (IBD in Pregnancy) (PDF parts 16, 54 & 55)"
     },
     {
       "id": "mix02-ibd-22",
@@ -781,7 +781,7 @@
       "difficulty": "hard",
       "lang": "he",
       "topic": "מטבוליזם של תיופורינים — TPMT, NUDT15 וטיפול ב-Shunting עם Allopurinol",
-      "stem": "<p>מטופל בן 32 עם קוליטיס כיבית המטופל ב-azathioprine אינו משיג הפוגה ומפתח עלייה בטרנסאמינזות (ALT פי 4 מהנורמה). בבדיקת מטבוליטים נמצאו רמת 6-TGN נמוכה, רמת 6-MMP גבוהה מאוד (&gt;5,600) ויחס 6-MMP:6-TGN = 22 (&gt;10).</p><p>מהי התופעה המתוארת ומהי האסטרטגיה הטיפולית הנכונה ביותר?</p>",
+      "stem": "<p>מטופל בן 32 עם קוליטיס כיבית המטופל ב-azathioprine אינו משיג הפוגה ומפתח עלייה בטרנסאמינזות (ALT פי 4 מהנורמה). בבדיקת מטבוליטים נמצאו רמת <strong>6-TGN נמוכה</strong>, רמת <strong>6-MMP גבוהה מאוד (&gt;5,600)</strong> ויחס <strong>6-MMP:6-TGN = 22 (&gt;10)</strong>.</p><p>מהי התופעה המתוארת ומהי האסטרטגיה הטיפולית הנכונה ביותר?</p>",
       "options": [
         "אי-היענות לטיפול — יש להכפיל את מינון ה-azathioprine",
         "רעילות 6-TGN — יש להחליף ל-6-MP באותו מינון שווה-ערך",
@@ -800,7 +800,7 @@
       ],
       "takeaway": "Shunting (6-TGN נמוך, 6-MMP >5,600, יחס >10) -> להוריד תיופורין ל-25%–50% + allopurinol 100 mg/d עם ניטור WBC הדוק; לבדוק TPMT ו-NUDT15 (OR 38.2) מראש.",
       "gist": "Shunting (6-MMP:6-TGN >10) = הורדת AZA ל-25%–50% + allopurinol 100 mg/d + מעקב WBC; לפני טיפול לבדוק TPMT + NUDT15.",
-      "source": "שלייזינגר (מהדורה 12), פרק 118 (Management of Inflammatory Bowel Diseases), עמ׳ 2046–2050",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 117 & 118 (Thiopurine Pharmacology & Metabolite Monitoring) (PDF parts 54 & 55)",
       "vis": [
         {
           "type": "flowchart",
@@ -829,7 +829,7 @@
       "difficulty": "easy",
       "lang": "he",
       "topic": "ביטויים חוץ-מעיים של IBD (מקבילים מול בלתי-תלויים), Pouchitis והיצרות ב-UC",
-      "stem": "<p>מטופל בן 42 עם קוליטיס כיבית פונה עקב קשרים אדומים וכואבים בקדמת השוקיים (erythema nodosum) בזמן התלקחות שלשול דמי. במטופל שני עם קוליטיס כיבית מאובחנים PSC ו-ankylosing spondylitis.</p><p>מהי הקביעה הנכונה ביותר לגבי הקשר לפעילות המחלה המעיית ואבחון/ניהול מצבים אלו?</p>",
+      "stem": "<p>מטופל בן 42 עם קוליטיס כיבית פונה עקב קשרים אדומים וכואבים בקדמת השוקיים (<strong>erythema nodosum</strong>) בזמן התלקחות שלשול דמי. במטופל שני עם קוליטיס כיבית מאובחנים <strong>PSC</strong> ו-<strong>ankylosing spondylitis</strong>.</p><p>מהי הקביעה הנכונה ביותר לגבי הקשר לפעילות המחלה המעיית ואבחון/ניהול מצבים אלו?</p>",
       "options": [
         "Erythema nodosum בלתי-תלויה בפעילות המעי ודורשת ביופסיה עורית עמוקה לפני תחילת טיפול",
         "קולקטומיה מלאה מרפאה PSC ואנקילוזינג ספונדיליטיס",
@@ -848,7 +848,7 @@
       ],
       "takeaway": "מקבילי פעילות: Type 1 arthritis, erythema nodosum (אבחנה קלינית ללא ביופסיה), episcleritis. בלתי-תלויים: AS, PSC, uveitis. היצרות ב-UC -> קולקטומיה; pouchitis -> ciprofloxacin/metronidazole 14d.",
       "gist": "EN / Type 1 arthritis / episcleritis = מקבילים למעי; PSC / AS / uveitis = בלתי-תלויים (נשארים אחרי קולקטומיה).",
-      "source": "שלייזינגר (מהדורה 12), פרק 117 (Epidemiology, Pathogenesis, and Diagnosis of IBD), עמ׳ 2027–2030; ופרק 118 (Management of IBD), עמ׳ 2067–2068",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 117 & 118 (Extraintestinal Manifestations, Pouchitis & UC Strictures) (PDF parts 54 & 55)",
       "vis": [
         {
           "type": "table",
@@ -881,9 +881,9 @@
       "difficulty": "medium",
       "lang": "he",
       "topic": "נמק לבלבי מזוהם מגודר (Infected WON) — תזמון וגישת Step-Up אנדוסקופית מול כירורגית",
-      "stem": "<p>מטופל בן 55 לאחר דלקת לבלב נמקית קשה מפתח בשבוע ה-5 למחלתו חום, לויקוציטוזיס ואוויר בתוך אוסף נמקי בעל דופן בשלה (infected walled-off necrosis, WON) הסמוך לדופן הקיבה האחורית.</p><p>מהי הגישה הטיפולית הנתמכת ביותר במחקרים האקראיים המבוקרים המוצגים בשלייזינגר?</p>",
+      "stem": "<p>מטופל בן 55 לאחר דלקת לבלב נמקית קשה מפתח בשבוע ה-5 למחלתו חום, לויקוציטוזיס ואוויר בתוך אוסף נמקי בעל דופן בשלה (<strong>infected walled-off necrosis, WON</strong>) הסמוך לדופן הקיבה האחורית.</p><p>מהי הגישה הטיפולית הנתמכת ביותר במחקרים האקראיים המבוקרים המוצגים בשלייזינגר?</p>",
       "options": [
-        "המתנה להתבשלות דופן (≥4 שבועות; ניתוח מוקדם &lt;2 שבועות מעלה תמותה) ולאחריה גישת step-up זעיר-פולשנית; מבין שתי גישות ה-step-up, גישת step-up אנדוסקופית (ניקוז טרנס-לומנלי -> נקרוזקטומיה אנדוסקופית) משיגה תמותה דומה ל-VARD אך עם פחות פיסטולות לבלביות ואשפוז קצר יותר",
+        "המתנה להתבשלות דופן (≥4 שבועות; ניתוח מוקדם <2 שבועות מעלה תמותה) ולאחריה גישת step-up זעיר-פולשנית; מבין שתי גישות ה-step-up, גישת step-up אנדוסקופית (ניקוז טרנס-לומנלי -> נקרוזקטומיה אנדוסקופית) משיגה תמותה דומה ל-VARD אך עם פחות פיסטולות לבלביות ואשפוז קצר יותר",
         "נקרוזקטומיה כירורגית פתוחה מיידית (open surgical necrosectomy) — בעלת התמותה והתחלואה הנמוכות ביותר",
         "ניתוח נקרוזקטומיה מוקדם בשבוע הראשון למחלה משפר הישרדות",
         "לגישת step-up כירורגית (VARD) שיעור נמוך יותר של פיסטולות לבלביות לעומת הגישה האנדוסקופית",
@@ -900,7 +900,7 @@
       ],
       "takeaway": "ב-Infected WON: לדחות התערבות ל-≥4 שבועות; גישת step-up עדיפה על ניתוח פתוח, ו-step-up אנדוסקופי עדיף על VARD מבחינת פחות פיסטולות ואשפוז קצר יותר.",
       "gist": "Infected WON: לחכות ≥4 שבועות -> step-up אנדוסקופי (תמותה זהה ל-VARD, פחות פיסטולות ואשפוז קצר יותר).",
-      "source": "שלייזינגר (מהדורה 12), פרק 60 (Acute Pancreatitis), עמ׳ 975–976, 991–995",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 60 (Acute Pancreatitis — Infected Walled-Off Necrosis) (PDF part 26)",
       "vis": [
         {
           "type": "flowchart",
@@ -929,9 +929,9 @@
       "difficulty": "medium",
       "lang": "he",
       "topic": "אי-ספיקת לבלב אקסוקרינית (EPI) — מלכודת Fecal Elastase-1 ומינון PERT",
-      "stem": "<p>מטופל בן 49 פונה עקב שלשול מימי חריף (8 יציאות נוזליות ביום). בבדיקת צואה נוזלית נמצא Fecal Elastase-1 = 140 µg/g (&lt;200 µg/g). במטופל שני עם דלקת לבלב כרונית מוכחת וסטאטוריאה במשקל 70 kg מתחילים טיפול באנזימי לבלב (PERT).</p><p>מהי הקביעה הנכונה ביותר לגבי פירוש Fecal Elastase-1 ומתן PERT?</p>",
+      "stem": "<p>מטופל בן 49 פונה עקב שלשול מימי חריף (8 יציאות נוזליות ביום). בבדיקת צואה נוזלית נמצא <strong>Fecal Elastase-1 = 140 µg/g</strong> (&lt;200 µg/g). במטופל שני עם דלקת לבלב כרונית מוכחת וסטאטוריאה במשקל 70 kg מתחילים טיפול באנזימי לבלב (PERT).</p><p>מהי הקביעה הנכונה ביותר לגבי פירוש Fecal Elastase-1 ומתן PERT?</p>",
       "options": [
-        "ל-Fecal Elastase-1 מתאם אמין לשומן בצואה רק ב-EPI קשה (עלול להיות תקין במחלה קלה-בינונית) ושיעור חיובי-כוזב גבוה (&lt;200 µg/g) בשלשול מימי עקב מיהול; מינון PERT הוא 500–2,000 U lipase/kg/ארוחה הניטל עם ארוחות וחטיפים, ויעילותו נשפטת קלינית",
+        "ל-Fecal Elastase-1 מתאם אמין לשומן בצואה רק ב-EPI קשה (עלול להיות תקין במחלה קלה-בינונית) ושיעור חיובי-כוזב גבוה (<200 µg/g) בשלשול מימי עקב מיהול; מינון PERT הוא 500–2,000 U lipase/kg/ארוחה הניטל עם ארוחות וחטיפים, ויעילותו נשפטת קלינית",
         "Fecal Elastase-1 <200 µg/g בצואה מימית מאשר בוודאות EPI קשה",
         "יש ליטול PERT על קיבה ריקה שעה לפני האוכל",
         "חובה לחזור על Fecal Elastase-1 כדי לכייל את מינון ה-PERT (האנזים מהתרופה מעלה את תוצאת הבדיקה)",
@@ -948,7 +948,7 @@
       ],
       "takeaway": "Fecal Elastase-1 עלול לתת חיובי-כוזב (<200 µg/g) בשלשול מימי (מיהול) ומתאם אמין רק ב-EPI קשה; PERT ניתן 500–2,000 U lipase/kg/ארוחה עם ארוחות וחטיפים ונשפט קלינית.",
       "gist": "Elastase-1 <200 בשלשול מימי = מיהול (חיובי-כוזב); PERT 500–2,000 U/kg עם האוכל, מעקב קליני.",
-      "source": "שלייזינגר (מהדורה 12), פרק 61 (Chronic Pancreatitis), עמ׳ 1011–1014, 1020–1022"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 14 & 61 (Chronic Pancreatitis & Exocrine Pancreatic Insufficiency) (PDF parts 8 & 27)"
     },
     {
       "id": "mix02-bil-26",
@@ -957,7 +957,7 @@
       "difficulty": "hard",
       "lang": "he",
       "topic": "Sphincter of Oddi Dysfunction (SOD) — ממצאי מחקר EPISOD וגבולות קוטר CBD",
-      "stem": "<p>מטופלת בת 46 לאחר כריתת כיס מרה (לפני שנתיים) סובלת מהתקפי כאב אפיגסטרי דמוי-ביליארי. אנזימי כבד, בילירובין וליפאז תקינים לחלוטין בזמן ההתקפים, וב-MRCP צינור המרה המשותף (CBD) בקוטר 9 mm ללא אבנים או היצרות (ממצא תקין לאחר כריתת כיס מרה).</p><p>מהי ההמלצה המבוססת ביותר לגבי ביצוע ERCP עם מנומטריה (SOM) וספינקטרוטומיה במטופלת זו לפי מחקר EPISOD?</p>",
+      "stem": "<p>מטופלת בת 46 לאחר כריתת כיס מרה (לפני שנתיים) סובלת מהתקפי כאב אפיגסטרי דמוי-ביליארי. אנזימי כבד, בילירובין וליפאז תקינים לחלוטין בזמן ההתקפים, וב-MRCP צינור המרה המשותף (CBD) בקוטר 9 mm ללא אבנים או היצרות (ממצא תקין לאחר כריתת כיס מרה).</p><p>מהי ההמלצה המבוססת ביותר לגבי ביצוע ERCP עם מנומטריה (SOM) וספינקטרוטומיה במטופלת זו לפי מחקר <strong>EPISOD</strong>?</p>",
       "options": [
         "לבצע ERCP + מנומטריה של הספינקטר (SOM) וספינקטרוטומיה כטיפול מוכח ל-Type III SOD",
         "לבצע ספינקטרוטומיה ביליארית ופנקראטית כפולה בכל חולה עם כאב פוסט-כולציסטקטומיה",
@@ -976,7 +976,7 @@
       ],
       "takeaway": "מחקר EPISOD: אין לבצע ERCP/SOM/ספינקטרוטומיה בכאב פוסט-CCY ללא ממצא אובייקטיבי (Type III SOD בוטלה); קוטר CBD תקין ב-MRI עד 8 mm (<65y), 11 mm (≥65y), ועד 13–14 mm פוסט-CCY.",
       "gist": "EPISOD: אין תועלת ל-ERCP/ספינקטרוטומיה בכאב פוסט-CCY ללא ממצא אובייקטיבי (Type III SOD בוטלה).",
-      "source": "שלייזינגר (מהדורה 12), פרק 65 (Biliary Tract Motor Function and Dysfunction), עמ׳ 1084–1088"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapters 65 & 70 (Sphincter of Oddi Dysfunction & EPISOD Trial) (PDF parts 27, 31 & 32)"
     },
     {
       "id": "mix02-bil-27",
@@ -985,13 +985,13 @@
       "difficulty": "medium",
       "lang": "he",
       "topic": "פוליפים בכיס המרה — ספי כריתה וחריג ה-PSC הקריטי",
-      "stem": "<p>בבדיקת אולטרסאונד סקר של מטופל בן 44 עם Primary Sclerosing Cholangitis (PSC) מתגלה פוליפ בודד בכיס המרה בקוטר 7 mm.</p><p>מהי הגישה המומלצת לפוליפ זה ב-PSC, ומהו הסף הכללי לכריתת כיס מרה בפוליפים באוכלוסייה ללא גורמי סיכון?</p>",
+      "stem": "<p>בבדיקת אולטרסאונד סקר של מטופל בן 44 עם <strong>Primary Sclerosing Cholangitis (PSC)</strong> מתגלה פוליפ בודד בכיס המרה בקוטר <strong>7 mm</strong>.</p><p>מהי הגישה המומלצת לפוליפ זה ב-PSC, ומהו הסף הכללי לכריתת כיס מרה בפוליפים באוכלוסייה ללא גורמי סיכון?</p>",
       "options": [
         "מעקב אולטרסאונד רק אם הפוליפ יגדל מעל 15 mm, ללא הבדל בין PSC לאוכלוסייה הכללית",
         "אבחון ממאירות בפוליפ בכיס המרה נעשה באמצעות ביופסיה אנדוסקופית דרך ERCP",
         "פוליפים בקוטר 7 mm ב-PSC הם תמיד פוליפי כולסטרול שפירים ואינם דורשים מעקב",
         "בכל פוליפ >5 mm באוכלוסייה הכללית חובה לבצע כריתה פתוחה מיידית של כיס המרה וכריתת כבד",
-        "באוכלוסייה הכללית כריתת כיס מרה מומלצת בדרך-כלל בפוליפים ≥10 mm (ו-&lt;5 mm ללא גורמי סיכון אינם דורשים מעקב), אך ב-PSC הסיכון לממאירות בפוליפ בכיס המרה מגיע לעד 60% — ולכן יש לשקול כריתת כיס מרה גם עבור פוליפים &lt;10 mm"
+        "באוכלוסייה הכללית כריתת כיס מרה מומלצת בדרך-כלל בפוליפים ≥10 mm (ו-<5 mm ללא גורמי סיכון אינם דורשים מעקב), אך ב-PSC הסיכון לממאירות בפוליפ בכיס המרה מגיע לעד 60% — ולכן יש לשקול כריתת כיס מרה גם עבור פוליפים <10 mm"
       ],
       "answer": 4,
       "explanation": "<p>ניהול <strong>פוליפים בכיס המרה</strong> תלוי בגודל ובגורמי סיכון: באוכלוסייה הכללית, <strong>כריתת כיס מרה (cholecystectomy)</strong> מומלצת ככלל בפוליפים <strong>≥10 mm</strong> (ובקוטר &gt;18 mm נשקלת כריתה פתוחה). בפוליפים של <strong>6–9 mm</strong> עם גורמי סיכון לממאירות (גיל &gt;60, PSC, פוליפ ססילי, דופן &gt;4 mm) שוקלים כריתה או מעקב US צפוף; פוליפים <strong>&lt;5 mm</strong> ללא גורמי סיכון אינם דורשים מעקב.</p><p><strong>החריג הקריטי של PSC</strong> המודגש בשלייזינגר: הסיכון לממאירות בפוליפ בכיס המרה בחולי <strong>PSC מגיע לעד 60%</strong> — ולכן בחולי PSC יש לשקול <strong>כריתת כיס מרה גם עבור פוליפים הקטנים מ-10 mm</strong> (בכפוף להערכת תפקוד הכבד וסיכון הניתוחי).</p>",
@@ -1004,7 +1004,7 @@
       ],
       "takeaway": "פוליפ בכיס מרה: כריתה כללית ≥10 mm (<5 mm ללא סיכון = אין מעקב); ב-PSC הסיכון לממאירות מגיע לעד 60% -> לשקול כריתה גם ב-<10 mm.",
       "gist": "פוליפ כיס מרה: סף כללי ≥10 mm; ב-PSC סיכון ממאירות עד 60% -> לשקול כריתה גם ב-<10 mm.",
-      "source": "שלייזינגר (מהדורה 12), פרק 69 (Acalculous Biliary Pain, Acute Acalculous Cholecystitis, Cholesterolosis, Adenomyomatosis, and Gallbladder Polyps), עמ׳ 1165–1167 (Table 69.3)",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 69 (Gallbladder Polyps & PSC) (PDF parts 30 & 31)",
       "vis": [
         {
           "type": "threshold",
@@ -1036,7 +1036,7 @@
       "difficulty": "easy",
       "lang": "he",
       "topic": "אנצפלופתיה כבדית (HE) — טיפול קו ראשון ומניעה שניונית עם Rifaximin",
-      "stem": "<p>מטופל בן 61 עם שחמת אלכוהולית משתחרר לאחר אשפוז שני השנה עקב אנצפלופתיה כבדית גלויה (overt HE) שטופלה ב-lactulose ובשלילת גורמים מזרזים (דימום, זיהום/SBP ואי-היענות). הוא ממשיך ליטול lactulose עם 2–3 יציאות רכות ביום.</p><p>מהי התוספת התרופתית המומלצת למניעה שניונית של הישנות אנצפלופתיה כבדית גלויה?</p>",
+      "stem": "<p>מטופל בן 61 עם שחמת אלכוהולית משתחרר לאחר אשפוז שני השנה עקב <strong>אנצפלופתיה כבדית גלויה (overt HE)</strong> שטופלה ב-lactulose ובשלילת גורמים מזרזים (דימום, זיהום/SBP ואי-היענות). הוא ממשיך ליטול lactulose עם 2–3 יציאות רכות ביום.</p><p>מהי התוספת התרופתית המומלצת למניעה שניונית של הישנות אנצפלופתיה כבדית גלויה?</p>",
       "options": [
         "הגבלה חמורה של חלבון בתזונה (<0.5 g/kg/day) והפסקת lactulose",
         "הוספת rifaximin 550 mg פעמיים ביום (BID) ל-lactulose — מאושרת ל-HE כרונית ולמניעה שניונית של הישנות overt HE, והשילוב עדיף על lactulose בלבד גם באנצפלופתיה גלויה",
@@ -1055,7 +1055,7 @@
       ],
       "takeaway": "ב-HE: לאתר גורמים מזרזים -> קו ראשון lactulose; למניעה שניונית של הישנות overt HE להוסיף rifaximin 550 mg BID (השילוב עדיף על lactulose לבד).",
       "gist": "HE: קו ראשון lactulose; מניעה שניונית לאחר אירוע חוזר -> להוסיף rifaximin 550 mg BID.",
-      "source": "שלייזינגר (מהדורה 12), פרק 96 (Hepatic Encephalopathy, HRS, HPS, and Other Systemic Complications), עמ׳ 1599–1602"
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 92 (Hepatic Encephalopathy) (PDF parts 41 & 42)"
     },
     {
       "id": "mix02-liv-29",
@@ -1064,7 +1064,7 @@
       "difficulty": "hard",
       "lang": "he",
       "topic": "דלקת כבד אוטואימונית (AIH) — Type 1 מול Type 2 ומלכודת AIH סרונגטיבית/חריפה",
-      "stem": "<p>מטופלת בת 38 מתקבלת עם הפטיטיס חריפה קשה (ALT 1,150 U/L, בילירובין 12 mg/dL, INR 1.7) לאחר שלילת נגיפים, רעלים ווילסון. בדיקות ANA, SMA ו-anti-LKM1 שליליות ורמת IgG תקינה. ביופסיית כבד טרנס-יוגולרית מדגימה interface hepatitis עשירה בתאי פלזמה ורוזטות הפטוציטריות האופייניות ל-AIH.</p><p>מהי הקביעה המדויקת ביותר לגבי תת-סוגי AIH ומקרים סרונגטיביים או חריפים?</p>",
+      "stem": "<p>מטופלת בת 38 מתקבלת עם הפטיטיס חריפה קשה (ALT 1,150 U/L, בילירובין 12 mg/dL, INR 1.7) לאחר שלילת נגיפים, רעלים ווילסון. בדיקות <strong>ANA, SMA ו-anti-LKM1 שליליות</strong> ורמת <strong>IgG תקינה</strong>. ביופסיית כבד טרנס-יוגולרית מדגימה interface hepatitis עשירה בתאי פלזמה ורוזטות הפטוציטריות האופייניות ל-AIH.</p><p>מהי הקביעה המדויקת ביותר לגבי תת-סוגי AIH ומקרים סרונגטיביים או חריפים?</p>",
       "options": [
         "סרולוגיה שלילית (ANA/SMA/LKM1) ו-IgG תקין שוללים בוודאות AIH ואין לתת סטרואידים",
         "Type 2 AIH מופיעה כמעט אך ורק בקשישים מעל גיל 65 ומאופיינת ב-ANA ו-SMA",
@@ -1083,7 +1083,7 @@
       ],
       "takeaway": "AIH Type 1 (ANA/SMA/anti-SLA) מול Type 2 (פדיאטרי, anti-LKM1/CYP2D6, anti-LC1); עד 13% סרונגטיביים וב-AIH חריפה 29%–39% ללא ANA ו-25% IgG תקין — ועדיין מגיבים לסטרואידים.",
       "gist": "AIH חריפה יכולה להיות ללא ANA (29%–39%) ועם IgG תקין (25%) ועדיין מגיבה לסטרואידים; Type 2 = ילדים + LKM1/LC1.",
-      "source": "שלייזינגר (מהדורה 12), פרק 92 (Autoimmune Hepatitis), עמ׳ 1529–1535 (Tables 92.5–92.6)",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 92 (Autoimmune Hepatitis) (PDF part 42)",
       "vis": [
         {
           "type": "table",
@@ -1120,12 +1120,12 @@
       "difficulty": "medium",
       "lang": "he",
       "topic": "המוכרומטוזיס תורשתית (HFE C282Y) — סקר, פרוטוקול הקזות ומלכודת Compound Heterozygote",
-      "stem": "<p>מטופל בן 48 מופנה עקב עלייה קלה ב-ALT. בסקר ברזל נמצאו TSAT = 68% (&gt;45%) ו-פריטין = 890 µg/L (&gt;300 µg/L בגברים). בבדיקה גנטית הוא הומוזיגוט ל-C282Y בגן HFE (המוגלובין 15.1 g/dL).</p><p>מהו פרוטוקול הטיפול הנכון ומה חשוב לדעת על מטופל אחר שהוא הטרוזיגוט משולב (C282Y/H63D)?</p>",
+      "stem": "<p>מטופל בן 48 מופנה עקב עלייה קלה ב-ALT. בסקר ברזל נמצאו <strong>TSAT = 68%</strong> (&gt;45%) ו-<strong>פריטין = 890 µg/L</strong> (&gt;300 µg/L בגברים). בבדיקה גנטית הוא <strong>הומוזיגוט ל-C282Y בגן HFE</strong> (המוגלובין 15.1 g/dL).</p><p>מהו פרוטוקול הטיפול הנכון ומה חשוב לדעת על מטופל אחר שהוא הטרוזיגוט משולב (<strong>C282Y/H63D</strong>)?</p>",
       "options": [
         "הקזות דם שבועיות עד שהפריטין יורד מתחת ל-300 µg/L, תוך מתן תוסף ויטמין C ואיסור מוחלט על בשר אדום",
         "C282Y/H63D גורם לעודף ברזל קשה יותר מאשר C282Y הומוזיגוטי",
         "פריטין תקין ו-TSAT <45% אינם שוללים המוכרומטוזיס (NPV <50%)",
-        "הקזת דם טיפולית (phlebotomy) — מנה אחת מדי שבוע/שבועיים (כל מנה מפנה 200–250 mg ברזל), תוך בדיקת המוגלובין מראש (להימנע מ-Hb &lt;11 g/dL) עד יעד פריטין &lt;50 µg/L (ואז תחזוקה כל 1–4 חודשים) והימנעות מוויטמין C; בנוסף, C282Y/H63D לעיתים נדירות גורם לעודף ברזל לבדו ויש לחפש מחלת כבד נלווית (MASLD/אלכוהול)",
+        "הקזת דם טיפולית (phlebotomy) — מנה אחת מדי שבוע/שבועיים (כל מנה מפנה 200–250 mg ברזל), תוך בדיקת המוגלובין מראש (להימנע מ-Hb <11 g/dL) עד יעד פריטין <50 µg/L (ואז תחזוקה כל 1–4 חודשים) והימנעות מוויטמין C; בנוסף, C282Y/H63D לעיתים נדירות גורם לעודף ברזל לבדו ויש לחפש מחלת כבד נלווית (MASLD/אלכוהול)",
         "המנגנון של המוכרומטוזיס Type 1 הוא עלייה חריגה בהפרשת hepcidin"
       ],
       "answer": 3,
@@ -1139,7 +1139,7 @@
       ],
       "takeaway": "המוכרומטוזיס (ירידה ב-hepcidin; TSAT <45% + פריטין תקין = NPV 97%): ב-C282Y הומוזיגוט -> הקזות (Hb ≥11) ליעד פריטין <50 µg/L והימנעות מוויטמין C; ב-C282Y/H63D לחפש MASLD/אלכוהול.",
       "gist": "C282Y הומוזיגוט -> הקזות (Hb ≥11) ליעד פריטין <50 µg/L + ללא ויטמין C; C282Y/H63D -> לחפש MASLD/אלכוהול.",
-      "source": "שלייזינגר (מהדורה 12), פרק 77 (Hemochromatosis), עמ׳ 1269–1275, 1278",
+      "source": "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 12th Ed., Chapter 77 (Hereditary Hemochromatosis) (PDF part 35)",
       "vis": [
         {
           "type": "threshold",
