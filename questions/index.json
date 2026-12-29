@@ -95,6 +95,14 @@
       "file": "sleisenger-polyps-malignant-20q.json",
       "count": 20,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-tips-he-10q",
+      "title": "TIPS, היצרות TIPS ואנצפלופתיה כבדית — שלייזינגר (מהדורה 12, 10 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-tips-he-10q.json",
+      "count": 10,
+      "kind": "practice"
     }
   ]
 }
