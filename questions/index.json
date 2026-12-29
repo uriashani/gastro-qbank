@@ -71,6 +71,14 @@
       "file": "sleisenger-hard-06.json",
       "count": 50,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-hard-07",
+      "title": "סט 07 — רמת בחינות אמת 2024–2025 (שלייזינגר 12, 50 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-hard-07.json",
+      "count": 50,
+      "kind": "practice"
     }
   ]
 }
