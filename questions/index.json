@@ -111,6 +111,14 @@
       "file": "sleisenger-hard-08.json",
       "count": 50,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-celiac-20q",
+      "title": "צליאק (Celiac Disease) — רמת בחינות אמת (שלייזינגר 12 בלבד, 20 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-celiac-20q.json",
+      "count": 20,
+      "kind": "practice"
     }
   ]
 }
