@@ -118,7 +118,7 @@
   // numbers, ranges (12–24), inequalities+units (≥25 kPa), and ratios (22/16 mmHg)
   // as intact LTR <bdi> runs so digits/letters never invert inside RTL Hebrew text.
   const BIDI_TOKEN_RE =
-    /(?:[≤≥<>±~]\s*)?(?:(?:\d+(?:[.,]\d+)?-[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._/-]*|\d+(?:[.,]\d+)?[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._/-]*|[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._'/-]*(?:\([A-Za-z0-9;:,._+\s/-]+\))*)(?:(?:\s+|(?:\s*[\/+]\s*))(?:[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._'/-]*(?:\([A-Za-z0-9;:,._+\s/-]+\))*|[≤≥<>±~]?\d+(?:[.,]\d+)?(?:[A-Za-zΑ-Ωα-ω]+|-[A-Za-zΑ-Ωα-ω][A-Za-z0-9-]*|[%×]|(?:[\/–—-]\d+(?:[.,]\d+)?)*)?(?:\s*[%×])?))*|(?:[≤≥<>±~]\s*)?\d+(?:[.,]\d+)?(?:\s*[\/–—-]\s*\d+(?:[.,]\d+)?)*(?:\s*[%×]|\s*(?:mmHg|mm\s*Hg|mL\/kg\/h|mL\/kg|mg\/dL|mg\/L|mg\/kg|g\/dL|g\/day|g\/wk|g\/d|ng\/mL|µg\/mL|µg\/g|IU\/mL|IU\/L|U\/L|mEq\/L|mmol\/L|mOsm\/kg|kcal\/kg\/day|kcal\/day|\/µL|\/uL|µm|kPa|cm|mm|mL|mg|g|kg|L|hr|min|sec|h|d|yr|years|months|weeks|days)\b)?)/g;
+    /(?:[≤≥<>±~]\s*)?(?:(?:\d+(?:[.,]\d+)?-[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._/-]*|\d+(?:[.,]\d+)?[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._/-]*|[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._'/-]*(?:\([A-Za-z0-9;:,._+\s/-]+\))*)(?:(?:\s+|(?:\s*[\/+]\s*))(?:[A-Za-zΑ-Ωα-ω][A-Za-z0-9Α-Ωα-ω²³⁺⁻₀-₉._'/-]*(?:\([A-Za-z0-9;:,._+\s/-]+\))*|[≤≥<>±~]?\d+(?:[.,]\d+)?(?:[A-Za-zΑ-Ωα-ω]+|-[A-Za-zΑ-Ωα-ω][A-Za-z0-9-]*|[%×]|(?:[\/–—-]\d+(?:[.,]\d+)?)*)?(?:\s*[%×])?))*|(?:[≤≥<>±~]\s*)?\d+(?:[.,]\d+)?(?:\s*[\/–—-]\s*\d+(?:[.,]\d+)?)*(?:\s*[%×]|\s*(?:mmHg|mm\s*Hg|mL\/kg\/h|mL\/kg|mg\/dL|mg\/L|mg\/kg|g\/dL|g\/day|g\/wk|g\/d|ng\/mL|ng\/dL|pg\/mL|[µμ]g\/L|[µμ]g\/mL|[µμ]g\/dL|[µμ]g\/g|[µμ]g\/day|[µμ]mol\/L|mg\/kg\/day|mg\/kg\/d|g\/L|IU\/mL|IU\/L|U\/L|mEq\/L|mmol\/L|mOsm\/kg|kcal\/kg\/day|kcal\/day|mL\/min|\/[µμ]L|\/uL|\/mm³|\/mm3|[µμ]m|kPa|cm|mm|mL|mg|g|kg|L|hr|min|sec|h|d|yr|years|months|weeks|days)\b)?)/g;
 
   function applyBidiIsolation(rootEl) {
     if (!rootEl) return;
@@ -175,8 +175,15 @@
     });
   }
 
+  const _entityDecoder = document.createElement("textarea");
+  function decodeHtmlEntities(str) {
+    if (!str || str.indexOf("&") === -1) return str || "";
+    _entityDecoder.innerHTML = str;
+    return _entityDecoder.value;
+  }
+
   function setMedicalText(el, text) {
-    el.textContent = text || "";
+    el.textContent = decodeHtmlEntities(text || "");
     applyBidiIsolation(el);
   }
 
