@@ -87,6 +87,14 @@
       "file": "sleisenger-endoscopy.json",
       "count": 1,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-polyps-malignant-20q",
+      "title": "פוליפים, פוליפ מתקדם ופוליפ ממאיר — שלייזינגר (מהדורה 12, 20 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-polyps-malignant-20q.json",
+      "count": 20,
+      "kind": "practice"
     }
   ]
 }
