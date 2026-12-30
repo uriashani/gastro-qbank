@@ -199,7 +199,15 @@
       "file": "sleisenger-ercp-eus-endo-20q.json",
       "count": 20,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-aih-overlap-20q",
+      "title": "הפטיטיס אוטואימונית (AIH) ותסמונות חפיפה (AIH-PBC / AIH-PSC) — רמת בחינות אמת (שלייזינגר 12 בלבד, 20 שאלות)",
+      "date": "2026-12-30",
+      "file": "sleisenger-aih-overlap-20q.json",
+      "count": 20,
+      "kind": "practice"
     }
   ],
-  "updatedAt": "2026-12-30T22:36:00+02:00"
+  "updatedAt": "2026-12-30T22:45:00+02:00"
 }
