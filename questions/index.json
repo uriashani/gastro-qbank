@@ -119,6 +119,14 @@
       "file": "sleisenger-celiac-20q.json",
       "count": 20,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-ibd-postop-10q",
+      "title": "חזרת IBD לאחר ניתוח — גורמי סיכון, ניטור ומניעה (שלייזינגר 12 בלבד, 10 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-ibd-postop-10q.json",
+      "count": 10,
+      "kind": "practice"
     }
   ]
 }
