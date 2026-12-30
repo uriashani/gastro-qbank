@@ -2328,12 +2328,20 @@
     });
   }
 
+  function getInteractiveBlockTarget(target) {
+    if (!target || typeof target.closest !== "function") return null;
+    // Strike-out (✕) buttons, links, inputs, images, and non-option buttons always receive native taps
+    return target.closest("button:not(.option-btn), a, input, select, textarea, img");
+  }
+
   function shouldAcceptInkPointer(e) {
     if (pencilTool === "off" || !session) return false;
     // Fingers ("touch") NEVER draw — they always scroll and tap answers normally
     if (e.pointerType === "touch") return false;
-    // Apple Pencil ("pen") always draws anywhere on the question/explanation card
-    if (e.pointerType === "pen") return true;
+    // Apple Pencil ("pen"): allow native taps on strike-out & UI controls; allow tap-vs-drag on .option-btn
+    if (e.pointerType === "pen") {
+      return !getInteractiveBlockTarget(e.target);
+    }
     // Desktop mouse: allow drawing on text/blank areas without blocking buttons/inputs/images
     if (e.pointerType === "mouse" && e.button === 0) {
       const interactive = e.target && e.target.closest("button, a, input, select, textarea, img");
@@ -2341,6 +2349,8 @@
     }
     return false;
   }
+
+  const PEN_TAP_DRAG_THRESHOLD_PX = 10;
 
   function setupInkSurface(id, hostId, canvasId) {
     const host = document.getElementById(hostId);
@@ -2357,15 +2367,37 @@
       height: 0,
       dpr: 1,
       activePointerId: null,
-      activeStroke: null
+      activeStroke: null,
+      pendingTap: null,
+      suppressClickUntil: 0,
+      suppressClickBtn: null,
+      isDispatchingPenClick: false
     };
     inkSurfaces.push(surface);
 
-    // Prevent iPadOS Safari from scrolling ONLY when touch is Apple Pencil (stylus), never fingers
+    // Guard against duplicate native clicks after programmatic pen-tap selection or after dragging over an option
+    host.addEventListener(
+      "click",
+      (e) => {
+        if (surface.isDispatchingPenClick) return;
+        if (surface.suppressClickBtn && performance.now() < surface.suppressClickUntil) {
+          const optBtn = e.target && e.target.closest ? e.target.closest(".option-btn") : null;
+          if (optBtn && optBtn === surface.suppressClickBtn) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            surface.suppressClickBtn = null;
+          }
+        }
+      },
+      true
+    );
+
+    // Prevent iPadOS Safari from scrolling ONLY when touch is Apple Pencil (stylus) on drawable areas, never on strike/UI buttons or fingers
     host.addEventListener(
       "touchstart",
       (e) => {
         if (pencilTool === "off") return;
+        if (getInteractiveBlockTarget(e.target)) return;
         for (let i = 0; i < e.changedTouches.length; i++) {
           if (e.changedTouches[i].touchType === "stylus") {
             e.preventDefault();
@@ -2379,6 +2411,7 @@
       "touchmove",
       (e) => {
         if (pencilTool === "off") return;
+        if (getInteractiveBlockTarget(e.target)) return;
         for (let i = 0; i < e.changedTouches.length; i++) {
           if (e.changedTouches[i].touchType === "stylus") {
             e.preventDefault();
@@ -2388,6 +2421,23 @@
       },
       { passive: false }
     );
+
+    function commitStroke(key, ann, tool, initialPoint, pointerId) {
+      const stroke = { tool, points: [initialPoint] };
+      if (!ann.has(key)) ann.set(key, []);
+      ann.get(key).push(stroke);
+      inkHistoryStack.push({ key, stroke });
+
+      surface.activePointerId = pointerId;
+      surface.activeStroke = stroke;
+      host.classList.add("pen-drawing");
+      try {
+        host.setPointerCapture(pointerId);
+      } catch {
+        // Ignore if capture not supported
+      }
+      return stroke;
+    }
 
     host.addEventListener("pointerdown", (e) => {
       if (!shouldAcceptInkPointer(e)) return;
@@ -2402,24 +2452,60 @@
       const y = (e.clientY - rect.top) / Math.max(1, rect.height);
       const p = typeof e.pressure === "number" && e.pressure > 0 ? e.pressure : 0.5;
 
-      const stroke = { tool: pencilTool, points: [{ x, y, p }] };
-      if (!ann.has(key)) ann.set(key, []);
-      ann.get(key).push(stroke);
-      inkHistoryStack.push({ key, stroke });
+      // On active answer options with Apple Pencil (highlighter/pen), distinguish quick tap (select answer) from drag (highlight/write)
+      const optionBtn =
+        e.pointerType === "pen" && pencilTool !== "eraser" && e.target && e.target.closest
+          ? e.target.closest(".option-btn")
+          : null;
 
-      surface.activePointerId = e.pointerId;
-      surface.activeStroke = stroke;
-      host.classList.add("pen-drawing");
-      try {
-        host.setPointerCapture(e.pointerId);
-      } catch {
-        // Ignore if capture not supported
+      if (optionBtn && !optionBtn.disabled) {
+        surface.activePointerId = e.pointerId;
+        surface.activeStroke = null;
+        surface.pendingTap = {
+          btn: optionBtn,
+          pointerId: e.pointerId,
+          startClientX: e.clientX,
+          startClientY: e.clientY,
+          startPoint: { x, y, p },
+          key,
+          tool: pencilTool
+        };
+        try {
+          host.setPointerCapture(e.pointerId);
+        } catch {
+          // Ignore if capture not supported
+        }
+        return;
       }
+
+      commitStroke(key, ann, pencilTool, { x, y, p }, e.pointerId);
       redrawSurface(surface);
     });
 
     host.addEventListener("pointermove", (e) => {
-      if (surface.activePointerId !== e.pointerId || !surface.activeStroke) return;
+      if (surface.activePointerId !== e.pointerId) return;
+
+      if (surface.pendingTap && surface.pendingTap.pointerId === e.pointerId) {
+        const dist = Math.hypot(
+          e.clientX - surface.pendingTap.startClientX,
+          e.clientY - surface.pendingTap.startClientY
+        );
+        if (dist < PEN_TAP_DRAG_THRESHOLD_PX) return;
+
+        // Movement exceeded threshold — convert pending tap into a real ink stroke without selecting the option
+        const tap = surface.pendingTap;
+        const ann = getSessionAnnotations();
+        surface.pendingTap = null;
+        surface.suppressClickBtn = tap.btn;
+        surface.suppressClickUntil = performance.now() + 500;
+        if (!ann) {
+          surface.activePointerId = null;
+          return;
+        }
+        commitStroke(tap.key, ann, tap.tool, tap.startPoint, e.pointerId);
+      }
+
+      if (!surface.activeStroke) return;
       e.preventDefault();
       const rect = host.getBoundingClientRect();
       const events = typeof e.getCoalescedEvents === "function" ? e.getCoalescedEvents() : [e];
@@ -2434,6 +2520,9 @@
 
     function endStroke(e) {
       if (surface.activePointerId !== e.pointerId) return;
+
+      const tap = surface.pendingTap && surface.pendingTap.pointerId === e.pointerId ? surface.pendingTap : null;
+      surface.pendingTap = null;
       surface.activePointerId = null;
       surface.activeStroke = null;
       host.classList.remove("pen-drawing");
@@ -2441,6 +2530,18 @@
         host.releasePointerCapture(e.pointerId);
       } catch {
         // Ignore
+      }
+
+      if (tap && e.type === "pointerup" && !tap.btn.disabled) {
+        // Clean Apple Pencil tap on an answer option -> select it without leaving an ink dot
+        surface.suppressClickBtn = tap.btn;
+        surface.suppressClickUntil = performance.now() + 400;
+        surface.isDispatchingPenClick = true;
+        try {
+          tap.btn.click();
+        } finally {
+          surface.isDispatchingPenClick = false;
+        }
       }
     }
 
