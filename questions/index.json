@@ -191,7 +191,15 @@
       "file": "sleisenger-gerd-20q.json",
       "count": 20,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-ercp-eus-endo-20q",
+      "title": "ERCP, EUS וניהול אנדוסקופי (סדציה, נוגדי קרישה, סיבוכים וגופים זרים) — רמת בחינות אמת (שלייזינגר 12 בלבד, 20 שאלות)",
+      "date": "2026-12-30",
+      "file": "sleisenger-ercp-eus-endo-20q.json",
+      "count": 20,
+      "kind": "practice"
     }
   ],
-  "updatedAt": "2026-12-30T22:15:00+02:00"
+  "updatedAt": "2026-12-30T22:36:00+02:00"
 }
