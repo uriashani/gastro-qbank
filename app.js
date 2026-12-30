@@ -269,9 +269,11 @@
     questionById = new Map();
 
     let indexData;
+    let indexLastModified = null;
     try {
       const res = await fetch("./questions/index.json", { cache: "no-cache" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      indexLastModified = res.headers.get("last-modified");
       indexData = await res.json();
     } catch (err) {
       validationErrors.push(`לא ניתן לטעון את questions/index.json (${err.message}).`);
@@ -290,6 +292,7 @@
     }
 
     const sets = indexData.sets;
+    initQuestionsLastUpdated(indexData, indexLastModified);
     const totalFiles = sets.length;
     let completed = 0;
 
@@ -812,6 +815,90 @@
     });
   }
 
+  const LAST_UPDATED_CACHE_KEY = "gastro_qbank_questions_last_updated_v1";
+  let questionsLastUpdatedDate = null;
+  let questionsLastUpdatedHasTime = false;
+
+  function formatQuestionsLastUpdated(dateObj, hasTime) {
+    if (!(dateObj instanceof Date) || Number.isNaN(dateObj.getTime())) return "לא זמין";
+    try {
+      const opts = hasTime
+        ? { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }
+        : { day: "2-digit", month: "2-digit", year: "numeric" };
+      return new Intl.DateTimeFormat("he-IL", opts).format(dateObj);
+    } catch (_) {
+      return dateObj.toLocaleDateString("he-IL");
+    }
+  }
+
+  function renderQuestionsLastUpdated() {
+    const el = document.getElementById("questions-last-updated");
+    if (!el) return;
+    if (!questionsLastUpdatedDate) {
+      el.textContent = "—";
+      return;
+    }
+    el.textContent = formatQuestionsLastUpdated(questionsLastUpdatedDate, questionsLastUpdatedHasTime);
+  }
+
+  function setQuestionsLastUpdated(rawValue, hasTime) {
+    if (!rawValue) return false;
+    const parsed = new Date(rawValue);
+    if (Number.isNaN(parsed.getTime())) return false;
+    if (!questionsLastUpdatedDate || parsed.getTime() >= questionsLastUpdatedDate.getTime() || (hasTime && !questionsLastUpdatedHasTime)) {
+      questionsLastUpdatedDate = parsed;
+      questionsLastUpdatedHasTime = Boolean(hasTime);
+      renderQuestionsLastUpdated();
+      return true;
+    }
+    return false;
+  }
+
+  function initQuestionsLastUpdated(indexData, lastModifiedHeader) {
+    // 1. Latest set date fallback from index.json
+    if (indexData && Array.isArray(indexData.sets)) {
+      let maxDateStr = "";
+      indexData.sets.forEach((s) => {
+        if (s && typeof s.date === "string" && s.date > maxDateStr) maxDateStr = s.date;
+      });
+      if (maxDateStr) setQuestionsLastUpdated(`${maxDateStr}T00:00:00`, false);
+    }
+    // 2. Explicit updatedAt field in index.json (if present)
+    if (indexData && indexData.updatedAt) {
+      setQuestionsLastUpdated(indexData.updatedAt, true);
+    }
+    // 3. HTTP Last-Modified header of questions/index.json
+    if (lastModifiedHeader) {
+      setQuestionsLastUpdated(lastModifiedHeader, true);
+    }
+    // 4. Cached exact commit timestamp (for offline support)
+    try {
+      const cached = localStorage.getItem(LAST_UPDATED_CACHE_KEY);
+      if (cached) setQuestionsLastUpdated(cached, true);
+    } catch (_) {}
+    renderQuestionsLastUpdated();
+
+    // 5. Live GitHub API latest commit touching questions/ (exact date + hour:minute)
+    if (typeof navigator !== "undefined" && navigator.onLine === false) return;
+    fetch("https://api.github.com/repos/uriashani/gastro-qbank/commits?path=questions&per_page=1", {
+      headers: { Accept: "application/vnd.github+json" },
+      cache: "no-cache"
+    })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((commits) => {
+        const iso = commits && commits[0] && commits[0].commit &&
+          ((commits[0].commit.committer && commits[0].commit.committer.date) ||
+           (commits[0].commit.author && commits[0].commit.author.date));
+        if (iso) {
+          questionsLastUpdatedDate = new Date(iso);
+          questionsLastUpdatedHasTime = true;
+          renderQuestionsLastUpdated();
+          try { localStorage.setItem(LAST_UPDATED_CACHE_KEY, iso); } catch (_) {}
+        }
+      })
+      .catch(() => {});
+  }
+
   function renderHome() {
     // KPI Tiles
     const total = allQuestions.length;
@@ -831,6 +918,7 @@
     document.getElementById("tile-accuracy").textContent =
       answered > 0 ? `${Math.round((correctLast / answered) * 100)}%` : "—";
     document.getElementById("tile-today").textContent = String(todayList.length);
+    renderQuestionsLastUpdated();
 
     updateDailyBadge();
     renderResumeBanner();

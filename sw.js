@@ -4,7 +4,7 @@
    instant offline fallback) + Cache-First for images & fonts.
    ========================================================================== */
 
-const APP_VERSION = "1.5.9";
+const APP_VERSION = "1.6.0";
 const SHELL_CACHE = `gastro-qbank-shell-v${APP_VERSION}`;
 const DATA_CACHE = "gastro-qbank-data-v2";
 const MEDIA_CACHE = "gastro-qbank-media-v1";
