@@ -4,7 +4,7 @@
    instant offline fallback) + Cache-First for images & fonts.
    ========================================================================== */
 
-const APP_VERSION = "1.6.0";
+const APP_VERSION = "1.6.1";
 const SHELL_CACHE = `gastro-qbank-shell-v${APP_VERSION}`;
 const DATA_CACHE = "gastro-qbank-data-v2";
 const MEDIA_CACHE = "gastro-qbank-media-v1";
@@ -93,10 +93,10 @@ self.addEventListener("fetch", (event) => {
 
   const url = new URL(request.url);
 
-  // 1. Question JSON files: Network-first with offline cache fallback
+  // 1. Question JSON files: Network-first (bypass HTTP cache) with offline cache fallback
   if (isQuestionJsonRequest(url)) {
     event.respondWith(
-      fetch(request)
+      fetch(request, { cache: "no-cache" })
         .then((resp) => {
           if (resp && resp.ok) {
             const copy = resp.clone();
@@ -128,10 +128,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // 3. Same-origin App Shell & Navigation: Network-first with offline cache fallback
+  // 3. Same-origin App Shell & Navigation: Network-first (bypass HTTP cache) with offline cache fallback
   if (url.origin === self.location.origin) {
     event.respondWith(
-      fetch(request)
+      fetch(request, { cache: "no-cache" })
         .then((resp) => {
           if (resp && resp.ok) {
             const copy = resp.clone();
