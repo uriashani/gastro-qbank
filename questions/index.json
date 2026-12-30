@@ -135,6 +135,14 @@
       "file": "sleisenger-pud-hp-20q.json",
       "count": 20,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-hard-09-100q",
+      "title": "סט 09 — 100 שאלות מגוונות ברמת בחינות אמת (שלייזינגר 12 בלבד)",
+      "date": "2026-12-30",
+      "file": "sleisenger-hard-09-100q.json",
+      "count": 100,
+      "kind": "practice"
     }
   ]
 }
