@@ -151,6 +151,14 @@
       "file": "sleisenger-hard-10-100q.json",
       "count": 100,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-a1at-liver-10q",
+      "title": "חסר Alpha-1 Antitrypsin במחלת כבד וגנטיקה — רמת בחינות אמת (שלייזינגר 12 בלבד, 10 שאלות)",
+      "date": "2026-12-30",
+      "file": "sleisenger-a1at-liver-10q.json",
+      "count": 10,
+      "kind": "practice"
     }
   ]
 }
