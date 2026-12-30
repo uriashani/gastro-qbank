@@ -127,6 +127,14 @@
       "file": "sleisenger-ibd-postop-10q.json",
       "count": 10,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-pud-hp-20q",
+      "title": "מחלה פפטית והליקובקטר פילורי — רמת בחינות אמת (שלייזינגר 12 בלבד, 20 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-pud-hp-20q.json",
+      "count": 20,
+      "kind": "practice"
     }
   ]
 }
