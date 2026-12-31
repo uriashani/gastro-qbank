@@ -7,6 +7,239 @@
       "file": "sample-sleisenger.json",
       "count": 5,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-mixed-01",
+      "title": "סט מעורב 01 — שלייזינגר (מהדורה 12, 30 שאלות)",
+      "date": "2026-12-27",
+      "file": "sleisenger-mixed-01.json",
+      "count": 30,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-mixed-02",
+      "title": "סט מעורב 02 — שלייזינגר (מהדורה 12, 30 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-mixed-02.json",
+      "count": 30,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-mixed-03",
+      "title": "סט מעורב 03 — רמת בחינות שלב א׳ 2020–2025 (30 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-mixed-03.json",
+      "count": 30,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-mixed-04",
+      "title": "סט מעורב 04 — רמת בחינות שלב א׳ 2020–2025 (40 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-mixed-04.json",
+      "count": 40,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-mixed-05",
+      "title": "סט מעורב 05 — 90% שלייזינגר / 10% מחקרי מפתח (52 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-mixed-05.json",
+      "count": 52,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-hdv-hev",
+      "title": "הפטיטיס D ו-E (כולל גנוטיפים של HEV) — שלייזינגר (מהדורה 12, 10 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-hdv-hev.json",
+      "count": 10,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-neurogastro-motility",
+      "title": "נוירוגסטרואנטרולוגיה ותנועתיות — שלייזינגר (מהדורה 12, 20 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-neurogastro-motility.json",
+      "count": 20,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-hard-06",
+      "title": "סט 06 — רמת בחינות אמת 2024–2025 (שלייזינגר 12, 50 שאלות)",
+      "date": "2026-12-28",
+      "file": "sleisenger-hard-06.json",
+      "count": 50,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-hard-07",
+      "title": "סט 07 — רמת בחינות אמת 2024–2025 (שלייזינגר 12, 50 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-hard-07.json",
+      "count": 50,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-endoscopy",
+      "title": "שאלות אנדוסקופיה — שלייזינגר (מהדורה 12)",
+      "date": "2026-12-30",
+      "file": "sleisenger-endoscopy.json",
+      "count": 3,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-polyps-malignant-20q",
+      "title": "פוליפים, פוליפ מתקדם ופוליפ ממאיר — שלייזינגר (מהדורה 12, 20 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-polyps-malignant-20q.json",
+      "count": 20,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-tips-he-10q",
+      "title": "TIPS, היצרות TIPS ואנצפלופתיה כבדית — שלייזינגר (מהדורה 12, 10 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-tips-he-10q.json",
+      "count": 10,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-hard-08",
+      "title": "סט 08 — רמת בחינות אמת (שלייזינגר 12 בלבד, 50 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-hard-08.json",
+      "count": 50,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-celiac-20q",
+      "title": "צליאק (Celiac Disease) — רמת בחינות אמת (שלייזינגר 12 בלבד, 20 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-celiac-20q.json",
+      "count": 20,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-ibd-postop-10q",
+      "title": "חזרת IBD לאחר ניתוח — גורמי סיכון, ניטור ומניעה (שלייזינגר 12 בלבד, 10 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-ibd-postop-10q.json",
+      "count": 10,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-pud-hp-20q",
+      "title": "מחלה פפטית והליקובקטר פילורי — רמת בחינות אמת (שלייזינגר 12 בלבד, 20 שאלות)",
+      "date": "2026-12-29",
+      "file": "sleisenger-pud-hp-20q.json",
+      "count": 20,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-hard-09-100q",
+      "title": "סט 09 — 100 שאלות מגוונות ברמת בחינות אמת (שלייזינגר 12 בלבד)",
+      "date": "2026-12-30",
+      "file": "sleisenger-hard-09-100q.json",
+      "count": 100,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-hard-10-100q",
+      "title": "סט 10 — 100 שאלות מגוונות ברמת בחינות אמת (שלייזינגר 12 בלבד)",
+      "date": "2026-12-30",
+      "file": "sleisenger-hard-10-100q.json",
+      "count": 100,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-a1at-liver-10q",
+      "title": "חסר Alpha-1 Antitrypsin במחלת כבד וגנטיקה — רמת בחינות אמת (שלייזינגר 12 בלבד, 10 שאלות)",
+      "date": "2026-12-30",
+      "file": "sleisenger-a1at-liver-10q.json",
+      "count": 10,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-constipation-tx-10q",
+      "title": "טיפול בעצירות — רמת בחינות אמת (שלייזינגר 12 + AGA-ACG 2023, 10 שאלות)",
+      "date": "2026-12-30",
+      "file": "sleisenger-constipation-tx-10q.json",
+      "count": 10,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-defecography-10q",
+      "title": "דפקוגרפיה והפרעות רצפת האגן — רמת בחינות אמת (שלייזינגר 12 בלבד, 10 שאלות)",
+      "date": "2026-12-30",
+      "file": "sleisenger-defecography-10q.json",
+      "count": 10,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-barrett-20q",
+      "title": "בארט אסופגוס (Barrett Esophagus) — רמת בחינות אמת (שלייזינגר 12 בלבד, 20 שאלות)",
+      "date": "2026-12-30",
+      "file": "sleisenger-barrett-20q.json",
+      "count": 20,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-gerd-20q",
+      "title": "מחלת רפלוקס קיבתי-ושטי (GERD) — רמת בחינות אמת (שלייזינגר 12 בלבד, 20 שאלות)",
+      "date": "2026-12-30",
+      "file": "sleisenger-gerd-20q.json",
+      "count": 20,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-ercp-eus-endo-20q",
+      "title": "ERCP, EUS וניהול אנדוסקופי (סדציה, נוגדי קרישה, סיבוכים וגופים זרים) — רמת בחינות אמת (שלייזינגר 12 בלבד, 20 שאלות)",
+      "date": "2026-12-30",
+      "file": "sleisenger-ercp-eus-endo-20q.json",
+      "count": 20,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-aih-overlap-20q",
+      "title": "הפטיטיס אוטואימונית (AIH) ותסמונות חפיפה (AIH-PBC / AIH-PSC) — רמת בחינות אמת (שלייזינגר 12 בלבד, 20 שאלות)",
+      "date": "2026-12-30",
+      "file": "sleisenger-aih-overlap-20q.json",
+      "count": 20,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-masld-mash-10q",
+      "title": "כבד שומני (MASLD/MASH) — אבחנה, ריבוד סיכון, גנטיקה וטיפולים חדשים (שלייזינגר 12 בלבד, 10 שאלות)",
+      "date": "2026-12-31",
+      "file": "sleisenger-masld-mash-10q.json",
+      "count": 10,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-pregnancy-gi-liver-10q",
+      "title": "היריון במחלות GI וכבד (ICP, AFLP, HELLP, IBD, HBV ואנדוסקופיה) — שלייזינגר 12 בלבד (10 שאלות)",
+      "date": "2026-12-31",
+      "file": "sleisenger-pregnancy-gi-liver-10q.json",
+      "count": 10,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-gi-physiology-microbiota-10q",
+      "title": "פיזיולוגיה בסיסית ומיקרוביוטה של מערכת העיכול (חומצה, הורמונים, ICCs, SCFAs, SIgA ו-Paneth) — שלייזינגר 12 בלבד (10 שאלות)",
+      "date": "2026-12-31",
+      "file": "sleisenger-gi-physiology-microbiota-10q.json",
+      "count": 10,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-bariatric-anatomy-20q",
+      "title": "אנטומיה של ניתוחים בריאטריים וסיבוכיהם לגסטרואנטרולוג (10 שאלות תמונה/תרשים + 10 תרחישים) — שלייזינגר 12 (20 שאלות)",
+      "date": "2026-12-31",
+      "file": "sleisenger-bariatric-anatomy-20q.json",
+      "count": 20,
+      "kind": "practice"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-31T17:05:00Z"
 }
