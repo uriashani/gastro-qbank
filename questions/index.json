@@ -239,7 +239,15 @@
       "file": "sleisenger-bariatric-anatomy-20q.json",
       "count": 20,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-foreign-bodies-caustic-20q",
+      "title": "היתקעות מזון (Food Impaction), גופים זרים, בזוארים ובליעות קאוסטיות/טוקסיות — שלייזינגר 12 בלבד (20 שאלות)",
+      "date": "2026-12-31",
+      "file": "sleisenger-foreign-bodies-caustic-20q.json",
+      "count": 20,
+      "kind": "practice"
     }
   ],
-  "updatedAt": "2026-12-31T17:05:00Z"
+  "updatedAt": "2026-12-31T17:10:00Z"
 }
