@@ -215,23 +215,7 @@
       "file": "sleisenger-masld-mash-10q.json",
       "count": 10,
       "kind": "practice"
-    },
-    {
-      "id": "sleisenger-pregnancy-gi-liver-10q",
-      "title": "היריון במחלות GI וכבד (ICP, AFLP, HELLP, IBD, HBV ואנדוסקופיה) — שלייזינגר 12 בלבד (10 שאלות)",
-      "date": "2026-12-31",
-      "file": "sleisenger-pregnancy-gi-liver-10q.json",
-      "count": 10,
-      "kind": "practice"
-    },
-    {
-      "id": "sleisenger-gi-physiology-microbiota-10q",
-      "title": "פיזיולוגיה בסיסית ומיקרוביוטה של מערכת העיכול (חומצה, הורמונים, ICCs, SCFAs, SIgA ו-Paneth) — שלייזינגר 12 בלבד (10 שאלות)",
-      "date": "2026-12-31",
-      "file": "sleisenger-gi-physiology-microbiota-10q.json",
-      "count": 10,
-      "kind": "practice"
     }
   ],
-  "updatedAt": "2026-12-31T16:30:00+02:00"
+  "updatedAt": "2026-12-31T06:40:00+02:00"
 }
