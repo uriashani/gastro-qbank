@@ -263,6 +263,14 @@
       "count": 10,
       "date": "2026-12-31",
       "kind": "exam"
+    },
+    {
+      "id": "sleisenger-short-bowel-syndrome-10q",
+      "title": "תסמונת המעי הקצר לאחר ניתוח (Short Bowel Syndrome) — שלייזינגר בלבד (10 שאלות)",
+      "file": "sleisenger-short-bowel-syndrome-10q.json",
+      "date": "2026-12-31",
+      "kind": "practice",
+      "count": 10
     }
   ],
   "updatedAt": "2026-12-31T19:26:00Z"
