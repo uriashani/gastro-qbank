@@ -255,6 +255,14 @@
       "file": "sleisenger-gastric-cancer-20q.json",
       "count": 20,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-endoscopy-images-10q",
+      "title": "אנדוסקופיה ופוליפים — 10 שאלות תמונה (Sleisenger 12th Ed.)",
+      "file": "sleisenger-endoscopy-images-10q.json",
+      "count": 10,
+      "date": "2026-12-31",
+      "kind": "exam"
     }
   ],
   "updatedAt": "2026-12-31T19:26:00Z"
