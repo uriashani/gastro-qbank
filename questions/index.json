@@ -247,7 +247,15 @@
       "file": "sleisenger-foreign-bodies-caustic-20q.json",
       "count": 20,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-gastric-cancer-20q",
+      "title": "סרטן הקיבה וגידולי קיבה (אדנוקרצינומה, MALT, GIST ו-NET) — שלייזינגר 12 בלבד (20 שאלות)",
+      "date": "2026-12-31",
+      "file": "sleisenger-gastric-cancer-20q.json",
+      "count": 20,
+      "kind": "practice"
     }
   ],
-  "updatedAt": "2026-12-31T17:10:00Z"
+  "updatedAt": "2026-12-31T19:26:00Z"
 }
