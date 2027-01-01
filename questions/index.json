@@ -279,6 +279,14 @@
       "date": "2027-01-01",
       "kind": "practice",
       "count": 5
+    },
+    {
+      "id": "sleisenger-masld-glp1-drugs-5q",
+      "title": "טיפול תרופתי ב-MASLD/MASH בדגש על GLP-1RA (Wegovy, Mounjaro, Rezdiffra, SGLT2i, Pioglitazone, Vit E) — שלייזינגר 12 בלבד (5 שאלות)",
+      "file": "sleisenger-masld-glp1-drugs-5q.json",
+      "date": "2027-01-01",
+      "kind": "practice",
+      "count": 5
     }
   ],
   "updatedAt": "2026-12-31T19:26:00Z"
