@@ -287,6 +287,14 @@
       "date": "2027-01-01",
       "kind": "practice",
       "count": 5
+    },
+    {
+      "id": "sleisenger-bismuth-corlette-5q",
+      "title": "סיווג Bismuth-Corlette וכולנגיוקרצינומה פרי-הילרית (דרגות קושי משתנות) — שלייזינגר 12 בלבד (5 שאלות)",
+      "file": "sleisenger-bismuth-corlette-5q.json",
+      "date": "2027-01-01",
+      "kind": "practice",
+      "count": 5
     }
   ],
   "updatedAt": "2026-12-31T19:26:00Z"
