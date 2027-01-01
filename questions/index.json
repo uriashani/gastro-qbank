@@ -295,7 +295,15 @@
       "date": "2027-01-01",
       "kind": "practice",
       "count": 5
+    },
+    {
+      "id": "sleisenger-gi-vascular-anomalies-15q",
+      "title": "אנומליות וסקולריות במערכת העיכול (אנגיאקטזיה, סומטוסטטין אנלוגים, GAVE, Dieulafoy, HHT, BRBNS) + תמונות — שלייזינגר 12 בלבד (15 שאלות)",
+      "file": "sleisenger-gi-vascular-anomalies-15q.json",
+      "date": "2027-01-01",
+      "kind": "practice",
+      "count": 15
     }
   ],
-  "updatedAt": "2026-12-31T19:26:00Z"
+  "updatedAt": "2027-01-01"
 }
