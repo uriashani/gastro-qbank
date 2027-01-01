@@ -239,7 +239,47 @@
       "file": "sleisenger-bariatric-anatomy-20q.json",
       "count": 20,
       "kind": "practice"
+    },
+    {
+      "id": "sleisenger-foreign-bodies-caustic-20q",
+      "title": "היתקעות מזון (Food Impaction), גופים זרים, בזוארים ובליעות קאוסטיות/טוקסיות — שלייזינגר 12 בלבד (20 שאלות)",
+      "date": "2026-12-31",
+      "file": "sleisenger-foreign-bodies-caustic-20q.json",
+      "count": 20,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-gastric-cancer-20q",
+      "title": "סרטן הקיבה וגידולי קיבה (אדנוקרצינומה, MALT, GIST ו-NET) — שלייזינגר 12 בלבד (20 שאלות)",
+      "date": "2026-12-31",
+      "file": "sleisenger-gastric-cancer-20q.json",
+      "count": 20,
+      "kind": "practice"
+    },
+    {
+      "id": "sleisenger-endoscopy-images-10q",
+      "title": "אנדוסקופיה ופוליפים — 10 שאלות תמונה (Sleisenger 12th Ed.)",
+      "file": "sleisenger-endoscopy-images-10q.json",
+      "count": 10,
+      "date": "2026-12-31",
+      "kind": "exam"
+    },
+    {
+      "id": "sleisenger-short-bowel-syndrome-10q",
+      "title": "תסמונת המעי הקצר לאחר ניתוח (Short Bowel Syndrome) — שלייזינגר בלבד (10 שאלות)",
+      "file": "sleisenger-short-bowel-syndrome-10q.json",
+      "date": "2026-12-31",
+      "kind": "practice",
+      "count": 10
+    },
+    {
+      "id": "sleisenger-budd-chiari-primary-secondary-5q",
+      "title": "תסמונת באד-קיארי ראשונית מול שניונית (הגדרה ואטיולוגיות) — שלייזינגר 12 בלבד (5 שאלות)",
+      "file": "sleisenger-budd-chiari-primary-secondary-5q.json",
+      "date": "2027-01-01",
+      "kind": "practice",
+      "count": 5
     }
   ],
-  "updatedAt": "2026-12-31T17:05:00Z"
+  "updatedAt": "2026-12-31T19:26:00Z"
 }
