@@ -913,8 +913,23 @@
     });
 
     const todayList = (userState.dailyNew[todayKey()] || []).filter((id) => validIds.has(id));
+    const solvedPct = total > 0 ? Math.round((answered / total) * 100) : 0;
+
     document.getElementById("tile-total").textContent = String(total);
-    document.getElementById("tile-answered").textContent = String(answered);
+    const tileAnsweredEl = document.getElementById("tile-answered");
+    if (tileAnsweredEl) {
+      tileAnsweredEl.innerHTML = `<span class="ratio-num">${answered}</span><span class="ratio-sep">/</span><span class="ratio-total">${total}</span>`;
+    }
+    const tileAnsweredBar = document.getElementById("tile-answered-bar");
+    if (tileAnsweredBar) tileAnsweredBar.style.width = `${solvedPct}%`;
+    const tileAnsweredPct = document.getElementById("tile-answered-pct");
+    if (tileAnsweredPct) tileAnsweredPct.textContent = `${solvedPct}% מהמאגר`;
+
+    const homeSolvedRatio = document.getElementById("home-solved-ratio");
+    if (homeSolvedRatio) homeSolvedRatio.textContent = `${answered}/${total}`;
+    const homeSolvedPct = document.getElementById("home-solved-pct");
+    if (homeSolvedPct) homeSolvedPct.textContent = `${solvedPct}%`;
+
     document.getElementById("tile-accuracy").textContent =
       answered > 0 ? `${Math.round((correctLast / answered) * 100)}%` : "—";
     document.getElementById("tile-today").textContent = String(todayList.length);

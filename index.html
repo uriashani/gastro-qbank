@@ -18,9 +18,81 @@
   <style>
     .bank-updated-bar {
       display: flex;
+      flex-wrap: wrap;
       justify-content: flex-start;
       align-items: center;
+      gap: 8px;
       margin: 0 0 12px 0;
+    }
+    .solved-progress-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      line-height: 1.3;
+      color: var(--primary, #0d6a6a);
+      background: rgba(13, 106, 106, 0.08);
+      border: 1px solid rgba(13, 106, 106, 0.24);
+    }
+    .solved-progress-pill strong {
+      color: var(--primary, #0d6a6a);
+      font-weight: 700;
+      direction: ltr;
+      unicode-bidi: isolate;
+      font-variant-numeric: tabular-nums;
+    }
+    .solved-pct-badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(13, 106, 106, 0.14);
+      color: var(--primary, #0d6a6a);
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+    .tile-value-ratio {
+      direction: ltr;
+      unicode-bidi: isolate;
+      font-variant-numeric: tabular-nums;
+    }
+    .tile-value-ratio .ratio-sep {
+      opacity: 0.45;
+      font-weight: 500;
+      margin: 0 2px;
+    }
+    .tile-value-ratio .ratio-total {
+      font-size: 0.68em;
+      font-weight: 600;
+      opacity: 0.68;
+    }
+    .tile-sub-progress {
+      width: 100%;
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .tile-sub-track {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(13, 106, 106, 0.12);
+      overflow: hidden;
+    }
+    .tile-sub-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: var(--primary, #0d6a6a);
+      transition: width 0.35s ease;
+    }
+    .tile-sub-label {
+      font-size: 0.76rem;
+      color: var(--text-muted, #52606d);
+      font-weight: 500;
     }
     .bank-updated-pill {
       display: inline-flex;
@@ -142,8 +214,13 @@
           </div>
         </div>
 
-        <!-- Questions Bank Last Updated Meta Bar -->
+        <!-- Questions Bank Last Updated & Overall Solved Progress Meta Bar -->
         <div class="bank-updated-bar" aria-live="polite">
+          <span class="solved-progress-pill" title="סה״כ שאלות ייחודיות שנפתרו עד היום (נכונות ושגויות)">
+            <span>נפתרו עד היום:</span>
+            <strong id="home-solved-ratio" dir="ltr">0/0</strong>
+            <span id="home-solved-pct" class="solved-pct-badge" dir="ltr">0%</span>
+          </span>
           <span class="bank-updated-pill">
             <span class="bank-updated-dot" aria-hidden="true"></span>
             <span>זמן עדכון אחרון:</span>
@@ -158,8 +235,14 @@
             <strong id="tile-total" class="tile-value">0</strong>
           </div>
           <div class="tile card">
-            <span class="tile-label">שאלות שנענו</span>
-            <strong id="tile-answered" class="tile-value">0</strong>
+            <span class="tile-label">שאלות שנפתרו עד היום</span>
+            <strong id="tile-answered" class="tile-value tile-value-ratio" dir="ltr">0/0</strong>
+            <div class="tile-sub-progress" aria-hidden="true">
+              <div class="tile-sub-track">
+                <div id="tile-answered-bar" class="tile-sub-fill"></div>
+              </div>
+              <span id="tile-answered-pct" class="tile-sub-label">0% מהמאגר</span>
+            </div>
           </div>
           <div class="tile card">
             <span class="tile-label">אחוז הצלחה (ניסיון אחרון)</span>
@@ -590,6 +673,6 @@
     <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   </div>
 
-  <script src="./app.js?v=1.6.1" defer></script>
+  <script src="./app.js?v=1.6.2" defer></script>
 </body>
 </html>
